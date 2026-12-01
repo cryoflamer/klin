@@ -24,7 +24,6 @@
 \centering
 \begin{tikzpicture}[x=2.65cm,y=2.65cm,>=Stealth]
  \def\ang{30}
- \pgfmathsetmacro{\cutd}{2*cos(\ang)^2}
  \fill[blue!7] (1,0) circle[radius=2.65cm];
  \begin{scope}
   \clip (1,0) circle[radius=2.65cm];
@@ -37,10 +36,12 @@
  \draw[->,thin] (-.09,0)--(2.18,0) node[right] {$d$};
  \draw[->,thin] (0,-1.12)--(0,1.13) node[above] {$\tau$};
  \node[below left] at (0,0) {$0$};
+ \draw (0,1)--++(-.035,0) node[left] {\scriptsize $1$};
+ \draw (0,-1)--++(-.035,0) node[left] {\scriptsize $-1$};
  \foreach \j in {1,2}{\draw (\j,0)--++(0,-.035) node[below] {\scriptsize\j};}
  \node at (.72,.62) {$M_{11}$};
  \node at (1.25,-.59) {$M_{12}$};
- \node at (1,1.19) {$\alpha=30^\circ$};
+ \node at (1,1.19) {$\Omega_1:\ \alpha=30^\circ$};
 \end{tikzpicture}
 \end{minipage}\hfill
 \begin{minipage}[t]{.48\linewidth}
@@ -59,10 +60,12 @@
  \draw[->,thin] (-.09,0)--(2.18,0) node[right] {$d$};
  \draw[->,thin] (0,-1.12)--(0,1.13) node[above] {$\tau$};
  \node[below left] at (0,0) {$0$};
+ \draw (0,1)--++(-.035,0) node[left] {\scriptsize $1$};
+ \draw (0,-1)--++(-.035,0) node[left] {\scriptsize $-1$};
  \foreach \j in {1,2}{\draw (\j,0)--++(0,-.035) node[below] {\scriptsize\j};}
  \node at (.56,-.56) {$M_{22}$};
  \node at (1.25,.59) {$M_{21}$};
- \node at (1,1.19) {$\beta=140^\circ$};
+ \node at (1,1.19) {$\Omega_2:\ \beta=140^\circ$};
 \end{tikzpicture}
 \end{minipage}
 \par\centering (b)
