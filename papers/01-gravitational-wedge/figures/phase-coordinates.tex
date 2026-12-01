@@ -1,0 +1,45 @@
+% Panel (a): parametric curve nu=(1+eta)^2/4, barnu=(1-eta)^2/4.
+% S0,S1,S2: eta=2.5,.5,-1.5. Panel (b): r1=1,r2=.5.
+\begin{minipage}[t]{.48\linewidth}
+\centering
+\begin{tikzpicture}[x=1.08cm,y=1.08cm,>=Stealth]
+ \draw[->,thin] (0,0)--(5.65,0) node[right] {$\nu$};
+ \draw[->,thin] (0,0)--(0,5.65) node[above] {$\bar\nu$};
+ \node[below left] at (0,0) {$0$};
+ \foreach \j in {1,2,3,4,5}{
+  \draw (\j,0)--++(0,-.07) node[below] {\scriptsize\j};
+  \draw (0,\j)--++(-.07,0) node[left] {\scriptsize\j};
+ }
+ \draw[gray,densely dashed,line width=.35pt] (0,0)--(5.35,5.35);
+ \draw[blue!65!black,line width=.95pt,domain=-3.6:3.6,samples=121,variable=\t]
+   plot ({(1+\t)^2/4},{(1-\t)^2/4});
+ \coordinate (S0) at (3.0625,.5625);
+ \coordinate (S1) at (.5625,.0625);
+ \coordinate (S2) at (.0625,1.5625);
+ \draw[gray,densely dashed,line width=.35pt,->] (S0)--(.5625,.5625)--(S1);
+ \draw[gray,densely dashed,line width=.35pt,->] (S1)--(.0625,.0625)--(S2);
+ \fill (S0) circle(1.4pt) node[above right] {$S_0$};
+ \fill (S1) circle(1.4pt) node[above right=1pt] {$S_1$};
+ \fill (S2) circle(1.4pt) node[above right] {$S_2$};
+\end{tikzpicture}
+\par (a)
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}
+\centering
+\begin{tikzpicture}[x=2.75cm,y=2.75cm,>=Stealth]
+ \fill[blue!10] (1,0) circle[radius=2.75cm];
+ \fill[white] (.5,0) circle[radius=1.375cm];
+ \draw[black,line width=.85pt] (1,0) circle[radius=2.75cm];
+ \draw[gray,line width=.5pt] (.5,0) circle[radius=1.375cm];
+ \draw[->,thin] (-.12,0)--(2.24,0) node[right] {$d$};
+ \draw[->,thin] (0,-1.13)--(0,1.17) node[above] {$\tau$};
+ \node[below left] at (0,0) {$0$};
+ \foreach \j in {1,2}{\draw (\j,0)--++(0,-.035) node[below] {\scriptsize\j};}
+ \draw (0,1)--++(-.035,0) node[left] {\scriptsize 1};
+ \draw (0,-1)--++(-.035,0) node[left] {\scriptsize $-1$};
+ \node at (1.13,.66) {$\Omega$};
+ \node at (.51,.24) {$y_2$};
+ \node at (1.65,-.58) {$y_1$};
+\end{tikzpicture}
+\par (b)
+\end{minipage}

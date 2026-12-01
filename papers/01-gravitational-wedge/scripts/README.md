@@ -1,0 +1,3 @@
+# Verification scripts
+
+Run `node verify_wall_phase.mjs` with Node.js (no dependencies). Deterministic checks compare focus geometry, velocity projections, phase-height circles and consecutive same-wall collisions for 64 angles and 32 velocity/height combinations, excluding near-grazing cases and return times above 20 normalized units. The equivalent JavaScript loop was executed in the tool runtime: 1987 collision checks, 1055 isolated-wall returns, maximum absolute residual 8.526512829121202e-14. The script itself has not been run in Node.js. These are numerical consistency checks, not a substitute for the derivation.
