@@ -14,31 +14,45 @@ function generate(){
  function physical(i,d,t,angles){const A=angles[i],B=angles[1-i],eps=i===0?1:-1,q=-eps*Math.sqrt(d),p=-t/q,y=1-(d*d+t*t)/(2*d),x=y/Math.tan(A),vx=p*Math.cos(A)+q*Math.sin(A),vy=p*Math.sin(A)-q*Math.cos(A),nx=eps*Math.sin(B),ny=-eps*Math.cos(B),a=nx*x+ny*y,b=nx*vx+ny*vy,D=b*b+2*a*ny,T=D>0&&Math.sqrt(D)>b?2*a/(Math.sqrt(D)-b):Infinity,Ts=eps*Math.cos(A)>0?2*Math.sqrt(d)/(eps*Math.cos(A)):Infinity;if(!(y>0&&y<1&&T<Ts&&Number.isFinite(T)))throw Error("nonalternating branch");const P=vx*Math.cos(B)+(vy-T)*Math.sin(B),Q=-vx*Math.sin(B)+(vy-T)*Math.cos(B);physicalSteps++;return[Q*Q,-P*Q];}
  for(let i=-40;i<=40;i++){const a=i/500;let x=a,y=0,J=[1,0,0,1];for(let j=0;j<4;j++){J=mul(derivative(x,y,1),J);[x,y]=exact(x,y,1);}maxCycle=Math.max(maxCycle,Math.abs(x-a),Math.abs(y));maxShear=Math.max(maxShear,Math.abs(J[0]-1),Math.abs(J[1]-4*a*a/(1-a)),Math.abs(J[2]),Math.abs(J[3]-1));}
  const configs=[{a:alpha3,b:Math.PI-alpha3,n:3,title:"(a) $1:3$",kind:3},{a:alpha4,b:Math.PI-alpha4,n:4,title:"(b) $1:4$",kind:4},{a:alpha4+.3*rad,b:Math.PI-alpha4-.3*rad,n:4,title:"(c) $\\alpha=\\alpha_{1:4}+\\pi/600$",kind:0},{a:60*rad,b:beta,n:6,title:"(d) $\\alpha=\\pi/3,\\ \\beta\\simeq1.648$",kind:-3}];
+ // Time reversal on the collision section is (xi,eta) -> (xi,-eta).
+ function strobe(x,y,cfg){const {a,b,n,kind}=cfg,d0=central(a,b)[0],k=Math.cos(2*a)**2-Math.cos(2*a);
+ if(kind!==-3){for(let z=0;z<n;z++)[x,y]=exact(x,y,k);return [x,y];}
+ let [d,t]=phase(x,y,a,d0);for(let z=0;z<n;z++)[d,t]=physical(z%2,d,t,[a,b]);return local(d,t,a,d0);}
+ let maxReverse=0;
+ for(const cfg of configs)for(let j=0;j<48;j++){const x=.04*Math.cos(j),y=.04*Math.sin(j),[u,v]=strobe(x,y,cfg),[p,q]=strobe(u,-v,cfg);maxReverse=Math.max(maxReverse,Math.abs(p-x),Math.abs(q+y));}
+ // Even finite difference isolates the quadratic displacement to O(h^4).
+ const asym=configs[3],h=1e-4;
+ function angularJet(t){const x=h*Math.cos(t),y=h*Math.sin(t),[u,v]=strobe(x,y,asym),[p,q]=strobe(-x,-y,asym);const dx=(u+p)/2,dy=(v+q)/2;return {cross:(x*dy-y*dx)/h**3,radial:(x*dx+y*dy)/h**3};}
+ const asymRays=[];for(let j=0;j<720;j++){let l=j*Math.PI/360,r=(j+1)*Math.PI/360;if(angularJet(l).cross*angularJet(r).cross>=0)continue;for(let i=0;i<25;i++){const m=(l+r)/2;if(angularJet(l).cross*angularJet(m).cross<=0)r=m;else l=m;}const t=(l+r)/2;asymRays.push({degrees:t/rad,radial:angularJet(t).radial});}
  const chunks=[];
  for(const cfg of configs){const {a,b,n,title,kind}=cfg,d0=central(a,b),k=Math.cos(2*a)**2-Math.cos(2*a),sym=kind!==-3;let paths=[],count=0,escaped=0;
- const radii=kind===0?[.012,.024,.036,.048,.060,.072]:[.018,.037,.063],nangle=kind===0?1:12,limit=kind===0?350:650;
- for(const radius of radii)for(let j=0;j<nangle;j++){const angle=2*Math.PI*(j+.27)/12;let x=radius*Math.cos(angle),y=radius*Math.sin(angle),last=null,coords=[];
+ const radii=kind===0?[.012,.024,.036,.048,.060,.072]:[.018,.037,.063],nangle=kind===0?1:12,limit=kind===0?350:1400, spacing=kind===0?.0018:.00085;
+ for(const radius of radii)for(let j=0;j<nangle;j++)for(const direction of (kind===0?[1]:[1,-1])){const angle=2*Math.PI*(j+.27)/12;let x=radius*Math.cos(angle),y=direction*radius*Math.sin(angle),last=null,coords=[];
  for(let l=0;l<limit;l++){if(Math.max(Math.abs(x),Math.abs(y))>.09){exits++;escaped++;break;}
- if(!last||Math.hypot(x-last[0],y-last[1])>.0018){coords.push("("+x.toFixed(6)+","+y.toFixed(6)+")");last=[x,y];count++;points++;}
+ if(!last||Math.hypot(x-last[0],y-last[1])>spacing){coords.push("("+x.toFixed(6)+","+(direction*y).toFixed(6)+")");last=[x,y];count++;points++;}
  if(sym){for(let z=0;z<n;z++){const [d,t]=phase(x,y,a,d0[0]),[D,T]=physical(0,d,t,[a,b]),ref=local(D,-T,a,d0[0]),out=exact(x,y,k);maxMap=Math.max(maxMap,Math.abs(ref[0]-out[0]),Math.abs(ref[1]-out[1]));const J=derivative(x,y,k);maxArea=Math.max(maxArea,Math.abs((J[0]*J[3]-J[1]*J[2])*(1+out[0])-(1+x)));[x,y]=out;}}
  else{let [d,t]=phase(x,y,a,d0[0]);for(let z=0;z<n;z++)[d,t]=physical(z%2,d,t,[a,b]);[x,y]=local(d,t,a,d0[0]);}
  }
- if(coords.length)paths.push(" \\draw[blue!65!black,only marks] plot[mark=*,mark size=.28pt] coordinates {"+coords.join(" ")+"};");
+ if(coords.length)paths.push(" \\draw[blue!65!black,only marks] plot[mark=*,mark size=.25pt] coordinates {"+coords.join(" ")+"};");
  }
- const guide=kind===4?String.raw` \draw[orange!70!black,densely dashed,line width=.6pt] (-.09,0)--(.09,0) (0,-.09)--(0,.09);`:kind===3?String.raw` \draw[gray,densely dashed,line width=.45pt] (-.09,-.09)--(.09,.09) (-.09,.09)--(.09,-.09) (0,-.09)--(0,.09);`:"";
+ const guide3=kind===3?String.raw` \draw[gray,densely dashed,line width=.45pt] (0,-.09)--(0,.09);
+ \draw[gray,densely dashed,line width=.45pt] plot[domain=-.09:.09,samples=61] (\x,{\x+\x*\x/2});
+ \draw[gray,densely dashed,line width=.45pt] plot[domain=-.09:.09,samples=61] (\x,{-\x-\x*\x/2});`:"";
+ const guide4=kind===4?String.raw` \draw[orange!70!black,densely dashed,line width=.85pt] (-.09,0)--(.09,0) (0,-.09)--(0,.09);`:"";
  const panel=String.raw`\begin{minipage}[t]{.48\linewidth}
 \centering
-\begin{tikzpicture}[x=29cm,y=29cm,>=Stealth]
- \begin{scope}
- \clip (-.09,-.09) rectangle (.09,.09);
-`+guide+"\n"+paths.join("\n")+String.raw`
- \end{scope}
- \draw[thin] (-.09,-.09) rectangle (.09,.09);
+\begin{tikzpicture}[x=27cm,y=27cm,>=Stealth]
+ \path[use as bounding box] (-.12,-.12) rectangle (.125,.125);
  \draw[->,thin] (-.09,0)--(.103,0) node[right] {$\xi$};
  \draw[->,thin] (0,-.09)--(0,.103) node[above] {$\eta$};
- \foreach \j in {-.06,.06}{
-  \draw (\j,0)--++(0,-.002) node[below] {\scriptsize $\j$};
-  \draw (0,\j)--++(-.002,0) node[left] {\scriptsize $\j$};
+ \begin{scope}
+ \clip (-.09,-.09) rectangle (.09,.09);
+`+guide3+"\n"+paths.join("\n")+"\n"+guide4+String.raw`
+ \end{scope}
+ \draw[thin] (-.09,-.09) rectangle (.09,.09);
+ \foreach \j/\lab in {-.06/-0.06,.06/0.06}{
+  \draw (\j,-.09)--++(0,-.002) node[below] {\scriptsize $\lab$};
+  \draw (-.09,\j)--++(-.002,0) node[left] {\scriptsize $\lab$};
  }
  \fill (0,0) circle (1pt);
 \end{tikzpicture}
@@ -46,7 +60,7 @@ function generate(){
 \end{minipage}`;
  chunks.push({panel,count,escaped});
  }
- const stats={beta:beta/rad,K:K(60*rad,beta),physicalSteps,points,exits,maxMap,maxCycle,maxShear,maxArea,panels:chunks.map(({count,escaped})=>({count,escaped}))};if(Math.max(maxMap,maxCycle,maxShear,maxArea)>1e-9)throw Error(JSON.stringify(stats));
+ const stats={beta:beta/rad,K:K(60*rad,beta),physicalSteps,points,exits,maxMap,maxCycle,maxShear,maxArea,maxReverse,asymRays,panels:chunks.map(({count,escaped})=>({count,escaped}))};if(Math.max(maxMap,maxCycle,maxShear,maxArea,maxReverse)>1e-9)throw Error(JSON.stringify(stats));
  return {figure:"% Generated by research/scripts/verify_nonlinear_resonance.mjs --tikz\n"+chunks.map(x=>x.panel).slice(0,2).join("\\hfill\n")+"\\par\\medskip\n"+chunks.map(x=>x.panel).slice(2).join("\\hfill\n")+"\n",stats};
 }
 const result=generate(); if(process.argv.includes('--tikz')) process.stdout.write(result.figure); else console.log(JSON.stringify(result.stats,null,2));
