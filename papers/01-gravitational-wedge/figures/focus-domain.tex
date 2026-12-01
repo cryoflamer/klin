@@ -1,32 +1,71 @@
-% Exact geometry: alpha=30 deg, A1=(0,1/4), L=0.65.
-% r1=0.75, r2=0.425; common outward normals (0,1) and (cos(-30),sin(-30)).
-% Domain = convex hull of endpoint disks minus their open intersection.
-\begin{tikzpicture}[x=5.4cm,y=5.4cm,>=Stealth,
+% Both panels use alpha=30 deg, A1=(0,.25), L=.65.
+% Panel (b): choose l_-=.12 and l_+=.53; F is the upper intersection
+% of circles centered at K_-,K_+ with radii 1-y(K).
+% The cubic Bezier is the exact parabola y=(1+Y)/2-(x-X)^2/(2*(1-Y)),
+% up to rounding of coordinates to ten decimal places.
+\begin{minipage}[t]{.53\linewidth}
+\centering
+\begin{tikzpicture}[x=3.15cm,y=3.15cm,>=Stealth,
  helper/.style={gray,densely dashed,line width=.35pt}]
  \pgfmathsetmacro{\ax}{.65*cos(30)}
  \coordinate (A1) at (0,.25);
  \coordinate (A2) at (\ax,.575);
  \coordinate (T1) at ({.75*cos(-30)},{.25+.75*sin(-30)});
  \coordinate (T2) at ({\ax+.425*cos(-30)},{.575+.425*sin(-30)});
+ \coordinate (Q) at ({.75/tan(30)},1);
  \fill[blue!10] (0,1)--(\ax,1)
-   arc[start angle=90,end angle=-30,radius=2.295cm]
-   --(T1) arc[start angle=-30,end angle=-270,radius=4.05cm]--cycle;
+   arc[start angle=90,end angle=-30,radius=1.33875cm]
+   --(T1) arc[start angle=-30,end angle=-270,radius=2.3625cm]--cycle;
  \begin{scope}
-  \clip (A1) circle[radius=4.05cm];
-  \fill[white] (A2) circle[radius=2.295cm];
+  \clip (A1) circle[radius=2.3625cm];
+  \fill[white] (A2) circle[radius=1.33875cm];
  \end{scope}
- \draw[gray,line width=.5pt] (A1) circle[radius=4.05cm];
- \draw[gray,line width=.5pt] (A2) circle[radius=2.295cm];
- \draw[dashed] (-.84,1)--(1.42,1) node[above left] {$y=1$};
- \draw[helper] (.42,{-1.25+.42*sqrt(3)})--(1.35,{-1.25+1.35*sqrt(3)}) node[above left] {$\ell'$};
- \draw[black,line width=.85pt] (-.23,{.25-.23*tan(30)})--(1.36,{.25+1.36*tan(30)});
- \draw[black,line width=1.4pt] (A1)--(A2);
+ \draw[gray,line width=.5pt] (A1) circle[radius=2.3625cm];
+ \draw[gray,line width=.5pt] (A2) circle[radius=1.33875cm];
+ \draw[dashed] (-.79,1)--(1.39,1);
+ \node[above] at (.63,1) {$y=1$};
+ \draw[helper] (.42,{-1.25+.42*sqrt(3)})--(1.39,{-1.25+1.39*sqrt(3)}) node[above] {$\ell'$};
+ \draw[thin] (-.23,{.25-.23*tan(30)})--(Q);
+ \draw[black,line width=.85pt] (A1)--(A2);
  \draw[helper] (A1)--(0,1) (A2)--(\ax,1);
  \draw[helper] (A1)--(T1) (A2)--(T2);
- \fill (A1) circle(1.2pt) node[below left] {$A_1$};
- \fill (A2) circle(1.2pt) node[above right] {$A_2$};
- \node at (-.37,.66) {$\mathcal D$};
- \node at (.34,.42) {$\mathcal L$};
- \node[left] at (0,.70) {$r_1$};
- \node[right] at (\ax,.85) {$r_2$};
+ \fill (A1) circle(1.2pt) node[below left=3pt] {$A_1$};
+ \fill (A2) circle(1.2pt) node[above=3pt] {$A_2$};
+ \fill (Q) circle(1pt) node[right=2pt] {$P$};
+ \node at (-.37,.63) {$\mathcal D$};
+ \node at (.39,.27) {$\mathcal L$};
+ \node[left] at (0,.73) {$r_1$};
+ \node[right] at (\ax,.88) {$r_2$};
 \end{tikzpicture}
+\par (a)
+\end{minipage}\hfill
+\begin{minipage}[t]{.45\linewidth}
+\centering
+\begin{tikzpicture}[x=5.9cm,y=5.9cm,>=Stealth,
+ helper/.style={gray,densely dashed,line width=.35pt}]
+ \coordinate (A1) at (0,.25);
+ \coordinate (A2) at ({.65*cos(30)},.575);
+ \coordinate (Km) at (0.1039230485,0.3100000000);
+ \coordinate (Kp) at (0.4589934640,0.5150000000);
+ \coordinate (F) at (0.2974478718,0.9723051734);
+ \draw[dashed] (-.15,1)--(.83,1) node[above left] {$y=1$};
+ \draw[thin] (-.10,{.25-.10*tan(30)})--(.79,{.25+.79*tan(30)});
+ \draw[black,line width=.85pt] (A1)--(A2);
+ \draw[helper] (F)--(Km) (F)--(Kp);
+ \draw[blue!65!black,line width=.95pt] (Km) .. controls (0.2222798536,1.1370490430) and (0.3406366588,1.2053823764) .. (Kp);
+ \fill[orange!70!black] (F) circle(1.4pt) node[below left=2pt] {$F$};
+ \fill (A1) circle(1.2pt) node[above left=2pt] {$A_1$};
+ \fill (A2) circle(1.2pt) node[above right=2pt] {$A_2$};
+ \fill (Km) circle(1.2pt) node[above left=2pt] {$K_-$};
+ \fill (Kp) circle(1.2pt) node[below right=2pt] {$K_+$};
+ % Parallel dimension lines: distances from A1 along the wall.
+ \draw[helper] (A1)--++(.10,-.17320508);
+ \draw[helper] (Km)--++(.045,-.07794229);
+ \draw[helper] (Kp)--++(.10,-.17320508);
+ \draw[<->,thin] (.035,.18937822)--++({.12*cos(30)},.06)
+   node[midway,below left=1pt] {$l_-$};
+ \draw[<->,thin] (.10,.07679492)--++({.53*cos(30)},.265)
+   node[midway,below right=1pt] {$l_+$};
+\end{tikzpicture}
+\par (b)
+\end{minipage}
