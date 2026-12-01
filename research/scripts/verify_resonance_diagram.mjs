@@ -39,9 +39,9 @@ function generate(){
  \node[gray!80!black] at (19,75) {$\gamma>\pi/2$};
  \draw[metalA] (3,-13)--(12,-13) node[right,black] {\scriptsize $A_1=0$};
  \draw[metalB] (47,-13)--(56,-13) node[right,black] {\scriptsize $A_2=0$};
- \draw[rthree] (3,-19)--(12,-19) node[right,black] {\scriptsize $1:3$};
- \draw[rfour] (32,-19)--(41,-19) node[right,black] {\scriptsize $1:4$};
- \draw[rsix] (62,-19)--(71,-19) node[right,black] {\scriptsize $1:6$};
+ \draw[rthree] (3,-19)--(12,-19) node[right,black] {\scriptsize $(1:3)_{\mathrm{ret}}$};
+ \draw[rfour] (32,-19)--(41,-19) node[right,black] {\scriptsize $(1:4)_{\mathrm{ret}}$};
+ \draw[rsix] (62,-19)--(71,-19) node[right,black] {\scriptsize $(1:6)_{\mathrm{ret}}$};
 \end{tikzpicture}
 `;
  const stats={points,maxFactor,maxGeom,maxContour,maxMetal,maxPower};
