@@ -26,15 +26,14 @@
 
  \end{scope}
  \draw[thin] (0,0) rectangle (90,90);
- \foreach \j in {0,15,30,45,60,75,90}{
-  \draw (\j,0)--++(0,-1.4) node[below] {\scriptsize $\j^\circ$};
-  \pgfmathtruncatemacro{\bval}{90+\j}
-  \draw (0,\j)--++(-1.4,0) node[left] {\scriptsize $\bval^\circ$};
+ \foreach \j/\alab/\blab in {0/0/{\pi/2},15/{\pi/12}/{7\pi/12},30/{\pi/6}/{2\pi/3},45/{\pi/4}/{3\pi/4},60/{\pi/3}/{5\pi/6},75/{5\pi/12}/{11\pi/12},90/{\pi/2}/\pi}{
+  \draw (\j,0)--++(0,-1.4) node[below] {\scriptsize $\alab$};
+  \draw (0,\j)--++(-1.4,0) node[left] {\scriptsize $\blab$};
  }
  \node[below=16pt] at (45,0) {$\alpha$};
- \node[left=28pt] at (0,45) {$\beta$};
+ \node[left=34pt] at (0,45) {$\beta$};
  \fill[black] (64.086354,25.913646) circle[radius=1.6pt] node[above right=2pt,fill=white,inner sep=1pt] {$G$};
- \node[gray!80!black] at (19,75) {$\gamma>90^\circ$};
+ \node[gray!80!black] at (19,75) {$\gamma>\pi/2$};
  \draw[metalA] (3,-13)--(12,-13) node[right,black] {\scriptsize $A_1=0$};
  \draw[metalB] (47,-13)--(56,-13) node[right,black] {\scriptsize $A_2=0$};
  \draw[rthree] (3,-19)--(12,-19) node[right,black] {\scriptsize $1:3$};
