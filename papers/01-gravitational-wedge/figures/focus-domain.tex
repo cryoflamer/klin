@@ -1,0 +1,32 @@
+% Exact geometry: alpha=30 deg, A1=(0,1/4), L=0.65.
+% r1=0.75, r2=0.425; common outward normals (0,1) and (cos(-30),sin(-30)).
+% Domain = convex hull of endpoint disks minus their open intersection.
+\begin{tikzpicture}[x=5.4cm,y=5.4cm,>=Stealth,
+ helper/.style={gray,densely dashed,line width=.35pt}]
+ \pgfmathsetmacro{\ax}{.65*cos(30)}
+ \coordinate (A1) at (0,.25);
+ \coordinate (A2) at (\ax,.575);
+ \coordinate (T1) at ({.75*cos(-30)},{.25+.75*sin(-30)});
+ \coordinate (T2) at ({\ax+.425*cos(-30)},{.575+.425*sin(-30)});
+ \fill[blue!10] (0,1)--(\ax,1)
+   arc[start angle=90,end angle=-30,radius=2.295cm]
+   --(T1) arc[start angle=-30,end angle=-270,radius=4.05cm]--cycle;
+ \begin{scope}
+  \clip (A1) circle[radius=4.05cm];
+  \fill[white] (A2) circle[radius=2.295cm];
+ \end{scope}
+ \draw[gray,line width=.5pt] (A1) circle[radius=4.05cm];
+ \draw[gray,line width=.5pt] (A2) circle[radius=2.295cm];
+ \draw[dashed] (-.84,1)--(1.42,1) node[above left] {$y=1$};
+ \draw[helper] (.42,{-1.25+.42*sqrt(3)})--(1.35,{-1.25+1.35*sqrt(3)}) node[above left] {$\ell'$};
+ \draw[black,line width=.85pt] (-.23,{.25-.23*tan(30)})--(1.36,{.25+1.36*tan(30)});
+ \draw[black,line width=1.4pt] (A1)--(A2);
+ \draw[helper] (A1)--(0,1) (A2)--(\ax,1);
+ \draw[helper] (A1)--(T1) (A2)--(T2);
+ \fill (A1) circle(1.2pt) node[below left] {$A_1$};
+ \fill (A2) circle(1.2pt) node[above right] {$A_2$};
+ \node at (-.37,.66) {$\mathcal D$};
+ \node at (.34,.42) {$\mathcal L$};
+ \node[left] at (0,.70) {$r_1$};
+ \node[right] at (\ax,.85) {$r_2$};
+\end{tikzpicture}
