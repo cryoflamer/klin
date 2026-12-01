@@ -6,6 +6,15 @@
 *.log
 *.out
 *.pdf
+!archive/2021-02-13/main.pdf
 *.synctex
+*.synctex.gz
 *.pdfsync
 *.tex.bak
+*.fls
+*.fdb_latexmk
+*.toc
+*.lof
+*.lot
+__pycache__/
+.pytest_cache/
