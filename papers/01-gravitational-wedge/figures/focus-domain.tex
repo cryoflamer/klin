@@ -1,5 +1,5 @@
 % Both panels use alpha=30 deg, A1=(0,.25), L=.65.
-% Panel (b): choose l_-=.12 and l_+=.53; F is the upper intersection
+% Panel (b): choose l_-=.22 and l_+=.90; F is the upper intersection
 % of circles centered at K_-,K_+ with radii 1-y(K).
 % The cubic Bezier is the exact parabola y=(1+Y)/2-(x-X)^2/(2*(1-Y)),
 % up to rounding of coordinates to ten decimal places.
@@ -29,43 +29,43 @@
  \draw[black,line width=.85pt] (A1)--(A2);
  \draw[helper] (A1)--(0,1) (A2)--(\ax,1);
  \draw[helper] (A1)--(T1) (A2)--(T2);
- \fill (A1) circle(1.2pt) node[below left=3pt] {$A_1$};
- \fill (A2) circle(1.2pt) node[above=3pt] {$A_2$};
+ \fill (A1) circle(1.2pt) node[below=4pt] {$A_1$};
+ \fill (A2) circle(1.2pt) node[above left=3pt] {$A_2$};
  \fill (Q) circle(1pt) node[right=2pt] {$P$};
  \node at (-.37,.63) {$\mathcal D$};
  \node at (.39,.27) {$\mathcal L$};
  \node[left] at (0,.73) {$r_1$};
- \node[right] at (\ax,.88) {$r_2$};
+ \node[right] at (\ax,.78) {$r_2$};
+ \fill[orange!70!black] (0.5479777410,0.8908747111) circle(1.4pt) node[right=3pt] {$F$};
 \end{tikzpicture}
 \par (a)
 \end{minipage}\hfill
 \begin{minipage}[t]{.45\linewidth}
 \centering
-\begin{tikzpicture}[x=5.9cm,y=5.9cm,>=Stealth,
+\begin{tikzpicture}[x=5.0cm,y=5.0cm,>=Stealth,
  helper/.style={gray,densely dashed,line width=.35pt}]
  \coordinate (A1) at (0,.25);
  \coordinate (A2) at ({.65*cos(30)},.575);
- \coordinate (Km) at (0.1039230485,0.3100000000);
- \coordinate (Kp) at (0.4589934640,0.5150000000);
- \coordinate (F) at (0.2974478718,0.9723051734);
- \draw[dashed] (-.15,1)--(.83,1) node[above left] {$y=1$};
- \draw[thin] (-.10,{.25-.10*tan(30)})--(.79,{.25+.79*tan(30)});
+ \coordinate (Km) at (0.1905255888,0.3600000000);
+ \coordinate (Kp) at (0.7794228634,0.7000000000);
+ \coordinate (F) at (0.5479777410,0.8908747111);
+ \coordinate (Dm) at (0.1905255888,1.0000000000);
+ \coordinate (Dp) at (0.7794228634,1.0000000000);
+ \draw[dashed] (-.12,1)--(1.04,1) node[above left] {$y=1$};
+ \draw[gray,densely dotted] (-.09,{.25-.09*tan(30)})--(A1);
+ \draw[gray,densely dotted] (A2)--(1.02,{.25+1.02*tan(30)});
  \draw[black,line width=.85pt] (A1)--(A2);
- \draw[helper] (F)--(Km) (F)--(Kp);
- \draw[blue!65!black,line width=.95pt] (Km) .. controls (0.2222798536,1.1370490430) and (0.3406366588,1.2053823764) .. (Kp);
- \fill[orange!70!black] (F) circle(1.4pt) node[below left=2pt] {$F$};
+ \draw[helper] (F)--(Km) (F)--(Kp) (Km)--(Dm) (Kp)--(Dp);
+ \draw[blue!65!black,line width=.95pt] (Km) .. controls (0.3868246804,1.0029997432) and (0.5831237719,1.1163330765) .. (Kp);
+ \fill[orange!70!black] (F) circle(1.4pt) node[below=3pt] {$F$};
  \fill (A1) circle(1.2pt) node[above left=2pt] {$A_1$};
- \fill (A2) circle(1.2pt) node[above right=2pt] {$A_2$};
+ \fill (A2) circle(1.2pt) node[below right=2pt] {$A_2$};
  \fill (Km) circle(1.2pt) node[above left=2pt] {$K_-$};
- \fill (Kp) circle(1.2pt) node[below right=2pt] {$K_+$};
- % Parallel dimension lines: distances from A1 along the wall.
- \draw[helper] (A1)--++(.10,-.17320508);
- \draw[helper] (Km)--++(.045,-.07794229);
- \draw[helper] (Kp)--++(.10,-.17320508);
- \draw[<->,thin] (.035,.18937822)--++({.12*cos(30)},.06)
-   node[midway,below left=1pt] {$l_-$};
- \draw[<->,thin] (.10,.07679492)--++({.53*cos(30)},.265)
-   node[midway,below right=1pt] {$l_+$};
+ \fill (Kp) circle(1.2pt) node[right=3pt] {$K_+$};
+ % Dimension lines parallel to the wall, normal offsets .08 and .19.
+ \draw[helper] (A1)--(0.0950000000,0.0854551733) (Km)--(0.2305255888,0.2907179677) (Kp)--(0.8744228634,0.5354551733);
+ \draw[<->,thin] (0.0400000000,0.1807179677)--(0.2305255888,0.2907179677) node[midway,below=3pt] {$l_-$};
+ \draw[<->,thin] (0.0950000000,0.0854551733)--(0.8744228634,0.5354551733) node[midway,below=3pt] {$l_+$};
 \end{tikzpicture}
 \par (b)
 \end{minipage}
