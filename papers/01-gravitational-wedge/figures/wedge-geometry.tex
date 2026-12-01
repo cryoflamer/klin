@@ -1,0 +1,42 @@
+% Dimensionless g=1, E/(mgH)=1. Angles 20 and 70 degrees.
+% Initial collision point (1,tan(20 deg)); outgoing angle 125 deg.
+% Each cubic Bezier exactly represents a constant-acceleration quadratic
+% path (up to rounding of coordinates to nine decimal places).
+% Collision times are the first positive roots on the wall rays.
+\begin{tikzpicture}[x=4.6cm,y=4.6cm,>=Stealth,
+ wall/.style={black,line width=.85pt},
+ orbit/.style={blue!65!black,line width=.95pt,
+ postaction={decorate},decoration={markings,mark=at position .52 with {\arrow{Stealth}}}},
+ focus/.style={orange!70!black},
+ helper/.style={gray,densely dashed,line width=.35pt}]
+ \draw[->,thin] (-.23,0)--(2.91,0) node[right] {$x$};
+ \draw[->,thin] (0,-.09)--(0,1.20) node[above] {$y$};
+ \node[below left] at (0,0) {$O$};
+ \draw[wall] (0,0)--(2.82,{2.82*tan(20)}) node[right] {$1$};
+ \draw[wall] (0,0)--({1.12/tan(70)},1.12) node[above right] {$2$};
+ \draw[dashed] (-.21,1)--(2.87,1) node[above left] {$y=1$};
+ \draw[thin] (.32,0) arc[start angle=0,end angle=20,radius=1.472cm];
+ \node at (.39,.064) {$\alpha$};
+ \draw[thin] (.22,0) arc[start angle=0,end angle=70,radius=1.012cm];
+ \node at (.19,.20) {$\beta$};
+ \draw[->] (2.23,.80)--(2.23,.56) node[midway,right] {$\mathbf g$};
+ \coordinate (W1) at (1.67,{1.67*tan(20)});
+ \draw[->] (W1)--++({.24*cos(20)},{.24*sin(20)}) node[right] {$\mathbf e_1$};
+ \draw[->] (W1)--++({-.24*sin(20)},{.24*cos(20)}) node[above] {$\mathbf n_1$};
+ \coordinate (W2) at ({.46/tan(70)},.46);
+ \draw[->] (W2)--++({.19*cos(70)},{.19*sin(70)}) node[left] {$\mathbf e_2$};
+ \draw[->] (W2)--++({.19*sin(70)},{-.19*cos(70)}) node[right] {$\mathbf n_2$};
+ \coordinate (P0) at (1.000000000,0.363970234);
+ \coordinate (P1) at (0.281457335,0.773297673);
+ \coordinate (P2) at (0.527584990,0.192025232);
+ \coordinate (F1) at (0.402327523,0.581505226);
+ \coordinate (F2) at (0.071589758,0.859027162);
+ \draw[helper] (F1)--(P1)--(F2);
+ \draw[orbit] (P0) .. controls (0.760485778,0.706031992) and (0.520971557,0.842474472) .. (P1);
+ \draw[orbit] (P1) .. controls (0.363499887,0.651160163) and (0.445542439,0.457402682) .. (P2);
+ \fill (P0) circle (1.2pt) node[below right] {$P_0$};
+ \fill (P1) circle (1.2pt) node[above right] {$P_1$};
+ \fill (P2) circle (1.2pt) node[below] {$P_2$};
+ \fill[focus] (F1) circle (1.4pt) node[right] {$F_1$};
+ \fill[focus] (F2) circle (1.4pt) node[left] {$F_2$};
+\end{tikzpicture}
