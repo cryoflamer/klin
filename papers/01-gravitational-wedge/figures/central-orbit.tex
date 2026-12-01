@@ -1,0 +1,27 @@
+% Calculated retracing orbit, normalized energy 1, alpha=65, beta=130 degrees.
+% Cubic Bezier controls are exact degree elevation of the ballistic quadratic.
+\begin{tikzpicture}[x=7cm,y=7cm,>=Stealth]
+ \coordinate (K1) at (0.3054968023,0.6551400068);
+ \coordinate (K2) at (-0.4340578396,0.5172899898);
+ \coordinate (F) at (0.0413187209,0.4334682761);
+ \draw[black,line width=.85pt] (0,0)--({cot(65)},1);
+ \draw[black,line width=.85pt] (0,0)--({cot(130)},1);
+ \draw[black,densely dashed,line width=.55pt] (-.94,1)--(.57,1) node[right] {$y=1$};
+ \draw[->,thin] (-.12,0)--(.60,0) node[right] {$x$};
+ \draw[->,thin] (0,-.035)--(0,1.10) node[above] {$y$};
+ \draw[gray,densely dashed,line width=.35pt] (K1)--(F)--(K2);
+ \draw[blue!65!black,line width=.95pt,postaction={decorate},decoration={markings,
+ mark=at position .27 with {\arrow{Stealth}},
+ mark=at position .73 with {\arrowreversed{Stealth}}}]
+ (K1) .. controls (0.0589785884,0.7700933379) and (-0.1875396256,0.7241433322) .. (K2);
+ \fill (K1) circle (1.6pt) node[right=2pt] {$K_1$};
+ \fill (K2) circle (1.6pt) node[left=2pt] {$K_2$};
+ \fill[orange!70!black] (F) circle (1.7pt) node[below=3pt] {$F$};
+ \draw[thin,->] (K1)--++({-.16*sin(65)},{.16*cos(65)}) node[above right] {$\mathbf n_1$};
+ \draw[thin,->] (K2)--++({.16*sin(130)},{-.16*cos(130)}) node[below right] {$\mathbf n_2$};
+ \node[below left] at (0,0) {$O$};
+ \draw[thin] (.17,0) arc[start angle=0,end angle=65,radius=1.19cm];
+ \node at (.20,.13) {$\alpha$};
+ \draw[thin] (.11,0) arc[start angle=0,end angle=130,radius=.77cm];
+ \node at (-.045,.15) {$\beta$};
+\end{tikzpicture}
