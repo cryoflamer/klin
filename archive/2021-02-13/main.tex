@@ -1,0 +1,1077 @@
+\documentclass[a4paper]{article}
+
+%% Language and font encodings
+\usepackage[utf8x]{inputenc}
+%\usepackage[T1,T2A]{fontenc}
+\usepackage[english, russian]{babel}
+
+%% Sets page size and margins
+%\usepackage[a4paper,top=3cm,bottom=2cm,left=3cm,right=3cm,marginparwidth=1.75cm]{geometry}
+
+\usepackage {amssymb}
+\usepackage{amsmath}
+\usepackage{floatrow, graphicx, calc}
+\usepackage{subcaption}
+%\usepackage[dvips]{graphicx}
+%\usepackage[colorinlistoftodos]{todonotes}
+%\usepackage[colorlinks=true, allcolors=blue]{hyperref}
+\graphicspath{{figures/}} %Setting the graphicspath
+%\bibliographystyle{ugost2003}
+%\bibliographystyle{abbrv}
+
+%\newcommand{\colvec}[2][.8]{
+%  \scalebox{#1}{
+%    \renewcommand{\arraystretch}{.8}
+%    $\begin{bmatrix}#2\end{bmatrix}$
+%      }
+%}
+
+\sloppy
+
+\topmargin =-10mm \textwidth =170mm \textheight =230mm
+\oddsidemargin =-3mm
+
+
+\title{Клиновидный биллиард в постоянном поле}
+\author{Ю.Н. Масловcкий, В.В. Яновский}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Рассмотрено движение заряженной частицы в постоянном поле в клине при упругом отражении ее от границ. Введено естественное фазовое пространство и выяснены его свойства. Аналитически получено динамическое отображение, определяющее движение точки в фазовом пространстве. Установлены типичные свойства траекторий и общие характерные особенности фазовых портретов.
+\end{abstract}
+
+\section{Введение}
+
+В работе рассматривается движение массивной материальной точки в плоском клиновидном биллиарде под действием постоянного гравитационного поля (либо заряженной массивной частицы под действием постоянного электрического поля). Основное внимание сосредоточено на случае общего положения -- несимметричного клина. Ось симметрии такого клина (биссектриса) расположена произвольным образом относительно направления поля (см. Рис. \ref{fig:in1}), а не параллельно, как в симметричном случае.  Раннее симметричный случай был рассмотрен в работах \cite{Lehtihet1986,Sepulchre2003}.  К биллиарду в клине сводится одномерная задача о трех гравитирующих  плоскостях, которая упоминается в \cite{Lehtihet1986}. В статье \cite{Sepulchre2003} рассматривается стабилизация периодических орбит в клиновидном биллиарде.  Однако обе статьи ограничиваются симметричным случаем.
+
+В статье \cite{Yanovskii2013}  рассматривалось поведение массивной частицы в треугольнике в гравитационном/электрическом поле. Был применен новый геометрический подход, который мы разовьем в данной статье.
+
+
+\section{ Клиновидный биллиард }\label{klin_billiard}
+
+Рассмотрим равноускоренное движение частицы в $R^{2} $. При этом частица упруго сталкивается с границей, образованной двумя пересекающимися прямыми.
+%\begin{figure}[ht]
+%  \centering
+% \includegraphics[width=.4]{in3n}\\
+%  \caption{Показано расположение клина и пример части траектории в нем. Также показано расположение директрисы парабол. Направление поля вертикально вниз как и ранее.}\label{image4}
+%\end{figure}
+
+%\begin{figure}
+%  \includegraphics[width=\linewidth]{in3n}
+%  \caption{Показано расположение клина и пример части траектории в нем. Также показано расположение директрисы парабол. Направление поля вертикально вниз как и ранее.}
+%  \label{image4}
+%\end{figure}
+
+\begin{figure}[h]
+\center{\includegraphics[width=0.5\linewidth]{wedge_billiard2}}
+\caption{Показано расположение клина и пример части траектории в нем. Также показано расположение директрисы параболических траекторий, векторы направления сторон и нормалей	к ним. Направление поля вертикально вниз.}
+\label{image4}
+\end{figure}
+На Рис.\ref{image4} изображен один из вариантов такого клина, соответствующего условию для стенок $0<\alpha <\beta <{\raise0.7ex\hbox{$ \pi  $}\!\mathord{\left/ {\vphantom {\pi  2}} \right. \kern-\nulldelimiterspace}\!\lower0.7ex\hbox{$ 2 $}} $. Углы отсчитываются стандартно от оси $y$ против часовой стрелки. Пронумеруем стенки с углами наклона $\alpha $ и $\beta $ как 1 и 2, соответственно.
+
+
+% Рис.1
+Как известно, траектория свободной равноускоренной частицы в общем случае представляет собой параболу. Поэтому траектория в клине или в любой другой ограниченной области, представляет собой последовательность сегментов парабол, которые \textit{полностью} лежат внутри этой области. Каждый из сегментов имеет точку пересечения, как с предыдущим, так и с последующим сегментами, и эти точки пересечения для всех сегментов лежат на границе области. В рассматриваемом случае -- на стенках клина. Поскольку парабола задается фокусом и директрисой, то представляется естественным, при наличии общей постоянной директрисы, рассмотреть эволюцию именно фокусов парабол, соответствующих сегментам траекторий. Назовем такое отображение фокусным.
+
+
+Движение такой частицы будет ограничено двумя наклонными стенками (клином), а сверху общей директрисой всех возможных траекторий частицы с заданной полной энергией (см. Рис.\ref{image4}). Без ограничения общности можно положить директрису равной единице.
+
+
+ Если оставим одну бесконечную стенку, то в получим два варианта отражения. В одном случае частица   падает на нее снова, а во втором уходит на бесконечность (кроме частного случая вертикальной стенки, где всегда не больше одного отражения).
+%  Это связано с особенностью пересечения параболы с прямой, которая делит параболу на три сегмента. Средний сегмент начинается и заканчивается на той же прямой и при отражении тип сегмента поменяться не может. 
+ Назовем первый вариант падения - нижней стенкой, а второй - верхней. Если мы определим вектор нормали к стенке как совпадающий с направлением нормальной составляющей скорости отраженной частицы, то для любого клиновидного биллиарда это направление для каждой из стенок будет фиксированным. При этом легко показать, что для нижней стенки вертикальная составляющая нормали всегда $n_y>0$ и соответственно для верхней $n_y<0$. На  Рис.\ref{image4} изображен вариант где 1 стенка является нижней, а 2 - верхней. При этом ясно, что в случае падения на 2 стенку, следующее падение будет обязательно на 1-ю стенку, тогда как падение на 1-ю не гарантирует столкновение со 2-й.
+% Особенностью данного расположения стенок является то, что частица \textit{всегда} после столкновения со 2-й стенкой далее падает на 1-ю. Тогда как после падения на 1-ю стенку частица может, как столкнуться со 2-й, так и снова столкнутся с 1-й. Т.е. вообще говоря существует два разных варианта падения на одну и ту же стенку.
+
+
+\section{Фокусное отображение наклонной стенки}
+
+Рассмотрим фокусное отображение при падении частицы на наклонную стенку на заданном ограниченном участке $A_{1} A_{2} $ (см. Рис.~\ref{image5}). Уравнение стенки задается уравнением $y=x\; tg{\kern 1pt} \alpha +b$, а директриса $y=1$. Фокус начального сегмента траектории обозначим как $F$. Введем естественный параметр $l$ для любой точки ограничивающего отрезка, как расстояние от точки $A_{1} \left(x_{1} ,y_{1} \right)$ до точки отрезка $K\left(x,y\right)$. Тогда легко найти в естественной параметризации $x=x_{1} +l\cos \, \alpha ,\quad y=x_{1} \, tg\, \alpha +l\sin \, \alpha +b$. Таким образом, $l\in \left[0,\, l_{2} \right]$, где $l_{2} $ соответствует точке $A_{2} $. Исходя из условия, что парабола $F$ должна обязательно пересекать отрезок $A_{1} A_{2} $, мы можем построить область определения фокусного отображения на отрезке. Для этого найдем точки пересечения параболы с направляющей прямой отрезка. Это легко сделать из геометрического определения параболы как геометрического места точек равноудаленного от фокуса и директрисы, а также условия пересечения параболы с наклонной стенкой
+
+\begin{equation} \label{GrindEQ__1_} \left(X-x\right)^{2} +\left(Y-y\right)^{2} =\left(1-y\right)^{2}  , y=x\; tg{\kern 1pt} \alpha +b \end{equation}
+
+Решая совместно эти уравнения, и переходя далее к естественной параметризации $l$, получим точки пересечения.
+
+\begin{equation} \label{GrindEQ__2_}  l_{\pm } =\frac{1}{\cos ^{2} \alpha } \left(\left(X-x_{1} \right)\cos \, \alpha -\left(1-Y\right)\sin \, \alpha \pm \sqrt{\left(1-Y\right)d\left(X,Y,\alpha ,b\right)} \right)\end{equation}
+
+\[d\left(X,Y,\alpha ,b\right)={\rm 1\; -\; b\; -\; (b\; -\; Y)\; cos}\, {\rm 2}\alpha {\rm \; -\; X\; sin}\, {\rm 2}\alpha \]
+
+На Рис. 2 значения $l_{\pm } $ соответствуют точкам $K_{+} $и $K_{-} $.
+
+%\begin{figure}[ht]
+%  \centering
+% \includegraphics[width=143.6mm, height=80.7mm, viewport=3mm 4mm 205mm 292mm]{image5}\\
+%  \caption{}\label{image5}
+%\end{figure}
+
+\begin{figure}[h]
+\center{\includegraphics[width=.7\linewidth]{image5}}
+\caption{Изображена область определения с лакуной для фокусного отображения на стенке в виде отрезка.}
+\label{image5}
+\end{figure}
+
+Из \eqref{GrindEQ__2_} ясно, что подкоренное выражение должно быть не меньше нуля. Учитывая далее, что $Y\le 1$, т.е. фокус должен лежать ниже директрисы, получаем первые два условия области определения
+
+\begin{equation} \label{GrindEQ__3_} Y\le 1,  1-b+\left(Y-b\right)\cos \, 2\alpha -X\sin \, 2\alpha \ge 0 \end{equation}
+
+Чтобы понять чему соответствует вторая область, проведем дополнительные построения (см. Рис.\ref{image5}). Проведем из точек $A_{1} $ и $A_{2}$ окружности касательные  к директрисе. Из точки пересечения $P$ директрисы с наклонной стенкой, проведем вторую касательную (первая -- это сама директриса по построению) к построенным окружностям. Область, лежащая выше этой прямой, и будет искомой. Отметим простой геометрический смысл $d\left(X,Y,\alpha ,b\right)$ из \eqref{GrindEQ__2_} есть просто расстояние от фокуса до этой касательной, $1-Y$ -- расстояние до директрисы.
+
+Также можно показать, что неравенства $l_{+} \ge 0$ и  $l_{-} \le l_{2} $, соответствуют дополнительной области определения фокусов возможных парабол. Кроме того, в полученной области определения может присутствовать лакуна (см. Рис.\ref{image5}) когда одновременно выполняются условия  $l_{-} \le 0$ и $l_{+} \ge l_{2} $, что соответствует пересечению окружностей  $A_{1} $ и $A_{2} $, когда $l_{2} $ меньше суммы радиусов упомянутых окружностей. Т.е. $l_{2} \le \left(1-y_{1} \right)+\left(1-y_{2} \right)=2\left(1-b\right)-2x_{1} \, tg\, \alpha -l_{2} \sin \, \alpha $. Отсюда, приравнивая левую и правую части неравенства находим длину отрезка, которая соответствует появлению лакуны (окружности $A_{1}$ и $A_{2}$ касаются друг друга на стенке).
+
+\begin{equation} \label{GrindEQ__4_} l_{2} =2\frac{1-b-x_{1} tg\, \alpha }{1+\sin \, \alpha }  \end{equation}
+
+%Особый интерес представляет область определения для двух и более отрезков. Обозначим области соответствующие отрезкам $A_{1} A_{2} $ и $B_{1} B_{2} $ как $A$ и$B$, соответственно (см. Рис.\ref{image6_7}а). Ясно, что область определения в этом случае представляет собой объединение областей каждого из них и, как видно на Рис. 2а, эти области не пересекаются. Далее, сближая отрезки  параллельным переносом вдоль оси $x$, области начинают перекрываться (Рис.~\ref{image6_7}б).
+%
+%\begin{figure}[ht]
+%  \centering
+%  \includegraphics[width=100.5mm, height=52.2mm, viewport=3mm 4mm 205mm 292mm]{image6} а)\\
+%%   \caption{}\label{image6}
+%  \includegraphics[width=100.5mm, height=52.2mm, viewport=3mm 4mm 205mm 292mm]{image7} б)\\
+%  \caption{}\label{image6_7}
+%\end{figure}
+%
+%Это означает, что в этой области $Q=A\cap B$ (на Рис.~\ref{image6_7}б обозначена желтым цветом) для любого фокуса существует сегмент параболы с концами, лежащими на \textit{разных} отрезках. Если же фокус не принадлежит $A-Q$ или $B-Q$, то конец любого сегмента траектории лежит на одном и том же отрезке. Подобные соображения могут быть распространены и на большее количество отрезков.
+
+%Интересно отметить, что различные отношения отрезков, на которые разбивает данная точка «лакуны» зависит только от угла наклона $\alpha$
+%
+%\begin{equation} \label{GrindEQ__5_} \frac{A_{1} L}{LA_{2} } =\frac{1-y_{1} }{1-y_{2} } =\frac{2}{1-\sin \, \alpha } -1 , \frac{l_{2} }{A_{1} L} =\frac{2}{1+\sin \, \alpha }  \end{equation}
+%
+%Откуда можно найти значение угла $\alpha $, которому соответствует появление лакуны при золотом сечении отрезков. Т.е. из
+%
+%\[\frac{2}{1-\sin \, \alpha } -1=\frac{2}{1+\sin \, \alpha } =\varphi =\frac{1+\sqrt{5} }{2} , \sin \alpha =\sqrt{5} -2\]
+
+Теперь перейдем собственно к фокусному отображению. Обозначим через $\bar{F}^{\pm } $ фокусы траекторий после отражения от точек $K^{\pm } $. Поскольку, как было показано ранее \cite{Yanovskii2013}, эти фокусы должны лежать на прямой, проходящей через $F$ под углом $2\alpha $, то отображение можно переписать следующим образом.
+
+\begin{equation} \label{GrindEQ__6_} \bar{X}^{\pm } =X+t_{\pm } \cos \, 2\alpha ,  \bar{Y}^{\pm } =Y+t_{\pm } \sin \, 2\alpha  \end{equation}
+
+И далее находим
+
+\begin{equation} \label{GrindEQ__7_}t_{\pm } =\frac{2}{\cos \, \alpha } \left(\sigma \sqrt{\left(1-Y\right)d\left(X,Y,\alpha ,b\right)} -d\left(X,Y,\alpha ,b\right)\sin \, \alpha \right) \end{equation}
+
+где $d\left(X,Y,\alpha ,b\right)$ то же расстояние от фокуса что и в \eqref{GrindEQ__2_}, $\sigma =\pm 1$ в определенном смысле задает направление «движения» фокуса в конфигурационном пространстве. Поскольку $\bar{F}^{\pm } $ также должно лежать на прямой параллельной $B1_{2} B2_{2} $, и она также наклонена на угол $2\alpha$ относительно оси $Ox$ , то ясно что $d\left(\bar{X},\bar{Y},\alpha ,b\right)=d\left(X,Y,\alpha ,b\right)$, как расстояние между параллельными прямыми. Учитывая это, можем перейти к новым координатам
+
+\begin{equation} \label{GrindEQ__8_} \begin{array}{l} {\tilde{X}=1-b+\left(Y-b\right)\cos \, 2\alpha -X\sin \, 2\alpha ,} \\ {\tilde{Y}=1-Y} \end{array} \end{equation}
+
+И подставляя в \eqref{GrindEQ__6_} и \eqref{GrindEQ__7_}, получим отображение
+
+\begin{equation} \label{GrindEQ__9_} \begin{array}{l} {\bar{\tilde{X}}=\tilde{X},} \\ {\bar{\tilde{Y}}=f^{\sigma } \left(\tilde{X},\tilde{Y}\right)=\tilde{Y}-4\tilde{X}\sin ^{2} \alpha \left(\frac{\sigma }{\sin \, \alpha } \sqrt{\frac{\tilde{Y}}{\tilde{X}} } -1\right)} \end{array} \end{equation}
+
+Но само по себе оно не является полным, пока мы не записали отображение для  $\bar{\sigma }\left(\sigma ,\tilde{X},\tilde{Y}\right)$. Здесь нам поможет условие обратимости траектории частицы по времени. Ясно, что общий вид \eqref{GrindEQ__9_} должен оставаться верным если заменить $\tilde{Y}\leftrightarrow \bar{\tilde{Y}},\tilde{X}\leftrightarrow \bar{\tilde{X}}$. Существуют четыре возможных комбинации $\left(\sigma ,\bar{\sigma }\right)$для которых. $f^{\sigma } \circ f^{\bar{\sigma }} =1$. Однако из них могут реализоваться только следующие: $f^{\pm } \circ f^{\mp } =1$ и $f^{+} \circ f^{+} =1$. Это легко видно из графиков для $f^{\pm } $, представляющих собой совместно параболу (Рис.2). Ветвь$f^{-} $-- строго возрастающая функция, с началом в точке $B$, а поэтому $f^{-} \circ f^{-} =1$ невозможно. На Рис.2 видно, что единственный участок убывания имеет ветвь $f^{+} $на участке $\tilde{Y}\in \left(0,4\tilde{X}\sin ^{2} \, \alpha \right)$(т.е. между точками $A$ и $B$). Только на этом участке возможно отображение $f^{+} \circ f^{+} =1$.
+
+%\begin{figure}[ht]
+%  \centering
+%  \includegraphics[width=96.8mm, height=67.7mm, viewport=3mm 4mm 205mm 292mm]{image8}\\
+%  \caption{}\label{image8}
+%\end{figure}
+
+\begin{figure}[h]
+\center{\includegraphics[width=.5\linewidth]{image8}}
+\caption{ Показана траектория и ее направление для отображения \eqref{GrindEQ__9_} }
+\label{image8}
+\end{figure}
+
+Траектория частицы на наклонной стороне не имеет зацикливаний (здесь мы предполагаем, что частица падает сверху на стенку). Поэтому, если мы возьмем в качестве начальной ветвь $f^{-} $ , то при дальнейшей эволюции ее знак уже не меняется (иначе было бы зацикливание). Для $f^{+}$ ситуация несколько иная. На участке $\tilde{Y}>4d\sin ^{2} \, \alpha $ при эволюции, по той же причине, что и выше, мы также должны брать $f^{+} $. Поскольку, при этом будет выполняться условие $\bar{\tilde{Y}}<\tilde{Y}$, то в какой-то момент выполнится условие $\bar{\tilde{Y}}_{n} \le 4d\sin ^{2} \, \alpha $. И если мы не изменим знак отображения, то произойдет указанное раннее зацикливание $f^{+} \circ f^{+} =1$, чего не должно быть. Поэтому далее мы должны изменить знак отображения и его эволюция пойдет по предыдущему «минусовому» сценарию. Иными словами, эволюция траектории всегда идет в направлении стрелок как показано на Рис.\ref{image8}.
+
+Парабола, состоящая из ветвей $f^{\pm } $ может быть параметризована следующим образом.
+
+\begin{equation} \label{GrindEQ__10_} \begin{array}{l} {\tilde{Y}=\frac{\left(4\tilde{X}\sin \alpha +\tau \csc \alpha \right)^{2} }{16\tilde{X}} ,} \\ {\bar{\tilde{Y}}=\frac{\left(4\tilde{X}\sin \alpha -\tau \csc \alpha \right)^{2} }{16\tilde{X}} } \end{array} \end{equation}
+
+В этом случае $\tau $ соответствует двум сопряженным значениям $\left(\tilde{Y},\bar{\tilde{Y}}\right)$. Соответственно, $\bar{\tau }$ должно соответствовать значениям$\left(\bar{\tilde{Y}},\bar{\bar{\tilde{Y}}}\right)$, т.к. конец одного сегмента траектории соответствует началу следующего. Поэтому из
+
+\begin{equation} \label{GrindEQ__10_1_} \bar{\tilde{Y}}=\frac{\left(4\tilde{X}\sin \alpha +\bar{\tau }\csc \alpha \right)^{2} }{16\tilde{X}} =\frac{\left(4\tilde{X}\sin \alpha -\tau \csc \alpha \right)^{2} }{16\tilde{X}}  \end{equation}
+
+получаем
+
+\begin{equation} \label{GrindEQ__11_} \bar{\tau }=\tau -8\tilde{X}\sin ^{2} \alpha  \end{equation}
+
+Переходя теперь к переменным $\left(\tilde{X},\tau \right)$,  мы получаем не только очень простое линейное отображение, но и избавляемся от неоднозначности, которая нам мешала в «чисто» фокусном отображении \eqref{GrindEQ__7_} (имеется в виду $\sigma$).
+
+Кроме того, из \eqref{GrindEQ__10_} мы можем выразить $\tau $ через $t$
+
+\begin{equation} \label{GrindEQ__11_1_} \tau _{\pm } =4\tilde{X}\sin \alpha \left(\pm \sqrt{\frac{\tilde{Y}}{\tilde{X}} } -\sin \alpha \right)=t_{\pm } \sin 2\alpha  \end{equation}
+
+Где $t_{\pm } $ -- это расстояние между фокусами из \eqref{GrindEQ__7_}. Таким образом, $\tau $ имеет простой геометрический смысл -- это изменение $y$-координаты фокуса сегмента траектории при отражении от стенки
+
+\begin{equation} \label{GrindEQ__11_2_} \tau =\Delta Y=\bar{Y}-Y \end{equation}
+
+Дополнительно можно  отметить, что разделив обе части уравнения \eqref{GrindEQ__9_} на $d=4\tilde{X}\sin ^{2} \alpha $ и сделав замену $\nu =\frac{\tilde{Y}}{4\tilde{X}\sin ^{2} \alpha } $ получим безразмерное отображение для $\nu $, не зависящее от угла наклона $\alpha $
+
+\begin{equation} \label{GrindEQ__11_2_1_}\bar{d}=d,\; \bar{\nu }=\nu \pm 2\sqrt{\nu } +1 \end{equation}
+
+%\begin{figure}[ht]
+%  \centering
+%  \includegraphics[width=71.2mm, height=106.7mm, viewport=3mm 4mm 205mm 292mm]{image9.eps}\\
+%  \caption{Представлены две типичные траектории отображения \eqref{GrindEQ__11_}.}\label{image9}
+%\end{figure}
+
+% \includegraphics[width=71.2mm, height=106.7mm, viewport=3mm 4mm 205mm 292mm]{image9}
+Это отображение также параметризуется, поскольку в неявном виде также представляет собой параболу. Теперь \eqref{GrindEQ__10_} можно переписать как
+
+\begin{equation} \label{GrindEQ__11_2_2_}\nu =\frac{\left(1+\tau '\right)^{2} }{4} ,\bar{\nu }=\frac{\left(1-\tau '\right)^{2} }{4} \end{equation}
+
+А отображение \eqref{GrindEQ__11_} переходит в
+
+\begin{equation} \label{GrindEQ__11_2_3_}\bar{\tau }'=\tau '-2 \end{equation}
+и далее
+\begin{equation} \label{GrindEQ__11_2_4_} d=4\tilde{X}\sin ^{2} \alpha ,\; \quad \tau '=\frac{\tau }{d} =\frac{\tau }{4\tilde{X}\sin ^{2} \alpha } ,\quad \nu =\frac{1-Y}{d} =\frac{\tilde{Y}}{4\tilde{X}\sin ^{2} \alpha } \end{equation}
+
+ Выше мы рассматривали отображение для бесконечной стенки. Теперь вернемся к отрезку и рассмотрим уже в новых координатах $\left(\tilde{X},\tau \right)$ область определения данного отображения. Воспользуемся выражением \eqref{GrindEQ__2_} для $l_{\pm } $. Для сегментов траекторий попадающих на конец отрезка должно выполняться условие $l_{\pm } =0$. Выражая теперь $\left(X,Y\right)$ через $\left(\tilde{X},\tau \right)$ получим выражение
+
+\begin{equation} \label{GrindEQ__12_} \tau _{i} =\pm 2\sin 2\alpha \sqrt{\tilde{X}\left(2\left(1-b-x_{i} tg\, \alpha \right)-\tilde{X}\right)} =\pm 2\sin 2\alpha \sqrt{\tilde{X}\left(2\left(1-y_{i} \right)-\tilde{X}\right)}  \end{equation}
+
+где $i=1,2$ нумерует концы отрезка $A_{i} $ (см. Рис.~\ref{image5}). Соответственно, $\tau _{i} $ -- это такие значения параметра, при котором парабола пройдет через точки $A_{i} $. Переписывая \eqref{GrindEQ__12_} в неявном виде
+
+\begin{equation} \label{GrindEQ__13_} \frac{1}{\left(1-y_{i} \right)^{2} } \left(\frac{\tau ^{2} }{4\sin ^{2} 2\alpha } +\left(\tilde{X}-\left(1-y_{i} \right)\right)^{2} \right)=1 \end{equation}
+
+Gолучим уравнение эллипса. 
+% как показано на Рис.~\ref{image9}. 
+Таким образом, область определения представляет собой внутреннюю область эллипса исключая эллиптическую лакуну. Лакуна соответствует точке отрезка \textit{i} с большей $y$ координатой. Если какой либо из $y_{i} \ge 1$, то лакуна исчезает (в уравнение \eqref{GrindEQ__13_} тогда нужно подставить $y_{i} \to 1$).
+
+\section{ Отображение в наклонном клине}
+
+Вернемся к Рис.\ref{image4} и построим теперь отображение в наклонном клине (наклонным клином назовем клин, в котором выполняются условия $0<\alpha <\beta <{\raise0.7ex\hbox{$ \pi  $}\!\mathord{\left/ {\vphantom {\pi  2}} \right. \kern-\nulldelimiterspace}\!\lower0.7ex\hbox{$ 2 $}} $. В этом случае мы также можем применить фокусный подход аналогичный тому, который мы использовали при исследовании отражения от наклонной стенки.
+
+\begin{figure}[h]
+\center{\includegraphics[width=0.5\linewidth]{image10}}
+\caption{Показано соответствие нескольких сегментов траектории в клине с точками фокусного отображения для наклонного клина. }
+\label{image10}
+\end{figure}
+
+%\begin{figure}[ht]
+%  \centering
+%  \includegraphics[width=123.3mm, height=88.8mm, viewport=3mm 4mm 205mm 292mm]{image10}\\
+%  \caption{}\label{image10}
+%\end{figure}
+
+Ясно, что отображение \eqref{GrindEQ__9_} 
+%или \eqref{GrindEQ__11_2_1_} 
+ применимо при каждом отражении от соответствующей наклонной стенки клина. При этом добавляется еще один параметр -- текущий номер (или угол) стенки. Тогда в общем виде отображение будет формально 3-мерным с дополнительным дискретным параметром $i$ -- номером стенки (не путать с $i$ для концов отрезка в предыдущем разделе). В общем виде это отображение можно записать так:
+
+\begin{equation} \label{GrindEQ__20_}
+ \begin{array}{l}
+  {\bar{i}=i_{+} \left(d,\tau ,i\right),} \\ {\bar{d}=d_{+} \left(d,\tau ,i,\bar{i}\right),} \\ {\bar{\tau }=\tau _{+} \left(d,\tau ,i,\bar{i}\right),}
+   \end{array}
+    \end{equation}
+
+Здесь «$+$» в нижнем индексе означает функцию отображение соответствующего переменной, $d =\tilde{X} $ и $\tau '=\frac{\tau }{2 \sin (2 \alpha )}$ (для краткости здесь и далее мы будем опускать штрих при $\tau$), а $\alpha _{i} $ -- соответствующие углы стенок (в данном случае и в дальнейшем $\alpha _{1} =\alpha$, $\alpha _{2} =\beta $ на Рис.\ref{image4} и Рис.\ref{image10}).
+Из \eqref{GrindEQ__13_} мы можем получить неявное уравнение в этих переменных для семейства всех траекторий, падающих на наклонную стенку в точку на высоте $y$.
+
+\begin{equation} \label{GrindEQ__21_4} R\left(d,\tau,y\right)=(1-y-d)^2+\tau ^2-(1-y)^2=0 \end{equation}
+Здесь и далее мы подразумеваем одинаковые индексы для $\tau$, $d$ и $y$ если они не указаны явно. 
+
+Откуда находим область определения для клина
+
+ \begin{equation} \label{GrindEQ__21_5} R\left(d,\tau,0\right)<0 \end{equation}
+
+
+%\begin{equation} \label{GrindEQ__21_} R\left(d ,\tau _{i} ,\alpha _{i} ,b\right)=\frac{\tau _{i} ^{2} d_{i} ^{2} }{4\left(1-b\right)^{2} \sin ^{2} 2\alpha _{i} } +\left(\frac{d_{i} }{4\left(1-b\right) \sin ^{2} \alpha _{i} } -1\right)^{2} <1 \end{equation}
+
+%\begin{equation} \label{GrindEQ__21_} R\left(d,\tau\right)=(d-1)^2+\tau ^2<1 \end{equation}
+
+Т.е. круг единичного радиуса с центром в точке $(1,0)$ (см. Рис. \ref{fig:phaseAB}) не зависящий от угла наклона, что представляет определенные удобства для исследования. 
+% Слева обе области ограничены прямой $d=0$, а справа кривыми соответствующих цветов. Синий -- это для первой, «нижней» стенки, а голубой -- для второй, «верхней» стенки.
+%\begin{figure}[ht]
+%  \centering
+%  \includegraphics[width=91.0mm, height=80.7mm, viewport=3mm 4mm 205mm 292mm]{image11}\\
+%  \caption{}\label{image11}
+%\end{figure}
+
+%\begin{figure}[h]
+%\begin{minipage}[h]{0.49\linewidth}
+%\center{\includegraphics[width=.7\linewidth]{phaseA} \\ а)}
+%\end{minipage}
+%\hfill
+%\begin{minipage}[h]{0.49\linewidth}
+%\center{\includegraphics[width=.7\linewidth]{phaseB} \\ б)}
+%\end{minipage}
+%\caption{Несколько точек фазового портрета для клина, изображенного на Рис. \ref{image10} с указанием области соответствующих квадратичных форм из \eqref{EQ_quadratic}. Рис. (а) соответствует нижней стороне клина, а (б) соответственно верхней. Легко заметить, что на левом рисунке если точка попадает в область эллипса, то далее обязательно попадает на ту же сторону с неизменным значением $d$. Пунктиром обозначены главные оси квадратичных форм}.  
+%\label{phaseAB}
+%\end{figure}
+
+\begin{figure}[h!]
+  \centering
+  \begin{subfigure}[b]{0.4\linewidth}
+    \includegraphics[width=\linewidth]{phaseA}
+    \caption{Соответствует нижней стороне клина. Если точка попадает в область эллипса, то далее обязательно попадает на ту же сторону с неизменным значением $d$.}
+    \label{fig:phaseA}
+  \end{subfigure}
+  \quad\quad\quad\quad
+  \begin{subfigure}[b]{0.4\linewidth}
+    \includegraphics[width=\linewidth]{phaseB}
+    \caption{Соответствует верхней стороне клина. Квадратичная форма здесь представляет собой гиперболу.}
+    \label{fig:phaseB}
+  \end{subfigure}
+  \caption{Несколько точек фазового портрета для клина, изображенного на Рис. \ref{image10} с указанием области соответствующих квадратичных форм из \eqref{EQ_quadratic}.}
+  \label{fig:phaseAB}
+\end{figure}
+
+%\begin{figure}[ht]
+%  \centering
+%  \includegraphics[width=100.5mm, height=52.2mm, viewport=3mm 4mm 205mm 292mm]{phaseA} а)\\
+%%   \caption{}\label{image6}
+%  \includegraphics[width=100.5mm, height=52.2mm, viewport=3mm 4mm 205mm 292mm]{phaseB} б)\\
+%  \caption{}\label{phaseAB}
+%\end{figure}
+
+Найдем  отображение для переменных $d ,\tau$. Это отображение имеет два варианта в зависимости от областей, которые буду определены далее. Если после отражения частица падает на ту же сторону, то согласно \eqref{GrindEQ__11_} отображение переходит в 
+\begin{equation}
+ \label{GrindEQ__21_6} \bar{\tau }=\tau -2 d \tg \alpha_{i},\:\bar{d}=d
+\end{equation}
+
+В случае падения на другую сторону будет несколько сложнее. Поскольку, после первого соударения $d_{i} $ не меняется (вспоминаем «квазиодномерность» при отражении от наклонной стенки), а становится $d_{j} $ \textit{только} в момент второго соударения, то из \eqref{GrindEQ__8_} полагая $b=0$ и учитывая \eqref{GrindEQ__11_2_4_} должны выполняться следующие соотношения:
+%Пусть после столкновения с одной из стенок, частица затем сталкивается с другой. Это область фокусов помечена желтым цветом на Рис.\ref{image10} и как это следует из общего принципа показанного раннее на Рис.\ref{image6_7}(б) является пересечением областей определения для каждой из стенок. Интересно отметить, что на Рис.\ref{image10}. отсутствует красная область, поскольку область определения для 2-й (верхней) стенки лежит полностью внутри области для 1-й стенки, что определяет невозможность дважды подряд столкнуться со верхней стенкой. Поскольку, после первого соударения $d_{i} $ не меняется (вспоминаем «квазиодномерность» при отражении от наклонной стенки), а становится $d_{j} $ \textit{только} в момент второго соударения, то из \eqref{GrindEQ__8_} и учитывая \eqref{GrindEQ__11_2_4_} должны выполняться следующие соотношения:
+
+%\begin{equation} \label{GrindEQ__21_2} \begin{array}{l} {d_{i} =4\left(1-b+\left(Y-b\right)\cos \, 2\alpha _{i} -X\sin \, 2\alpha _{i} \right)\sin ^{2} \alpha _{i} ,} \\ {d_{j} =4\left(1-b+\left(Y-b\right)\cos \, 2\alpha _{j} -X\sin \, 2\alpha _{j} \right)\sin ^{2} \alpha _{j} } \end{array} \end{equation}
+
+\begin{equation} \label{GrindEQ__21_2} \begin{array}{l} {d_i=1-X \sin 2 \alpha _i+Y \cos 2 \alpha _i ,} \\ {d_j=1-X \sin 2 \alpha_j+Y \cos 2 \alpha _j } \end{array} \end{equation}
+
+Где $\left(X,Y\right)$ - координаты фокуса параболы \textit{между} столкновениями, a $i\ne j$ . Применяя рассуждения подобные тем, которые мы проделали для получения \eqref{GrindEQ__10_1_}, мы можем переписать это уравнение так
+
+%\begin{equation} \label{GrindEQ__22_} Y=1-d_{i} \nu _{i} =1-d_{j} \nu _{j}  \end{equation}
+
+\begin{equation} 
+ \label{GrindEQ__22_} 
+1-Y=\frac{(\tau_{i}  \cos \alpha_{i} +d_{i} \sin \alpha_{i} )^2}{d_{i}}=\frac{(\tau_{j}  \cos \alpha_{j} -d_{j} \sin \alpha_{j} )^2}{d_{j}}
+\end{equation}
+%
+%Поскольку, $\nu _{i} $ в данном случае соответствует траектории сразу \textit{до }и \textit{после} первого столкновения, а $\nu _{j} $ \textit{до} и \textit{после }второго, то согласно \eqref{GrindEQ__11_2_2_} и аналогично \eqref{GrindEQ__10_1_}
+%
+%\begin{equation} \label{GrindEQ__23_} \nu _{i} =\frac{\left(1-\tau _{i} \right)^{2} }{4} ,\; \nu _{j} =\frac{\left(1+\tau _{j} \right)^{2} }{4}  \end{equation}
+
+Решая совместно \eqref{GrindEQ__21_2} и \eqref{GrindEQ__22_} получим
+
+%\begin{equation} \label{GrindEQ__24_}\begin{array}{l} {d_{j} =D\left(d_{i} ,\tau _{i} ,\alpha _{i} ,\alpha _{j} ,b\right)=} \\ {4\left(1-b-\frac{\sin 2\alpha _{j} }{\sin 2\alpha _{i} } \left(1-b-\frac{d_{i} }{4\sin ^{2} \alpha _{i} } \right)-\left(1-b-d_{i} \frac{\left(1-\tau _{i} \right)^{2} }{4} \right)\frac{\sin 2\left(\alpha _{j} -\alpha _{i} \right)}{\sin 2\alpha _{i} } \right)\sin ^{2} \alpha _{j} } \end{array} \end{equation}
+\begin{equation} 
+ \label{GrindEQ__24_}
+{d_j} =D\left(d_{i} ,\tau _{i} ,\alpha _{i} ,\alpha _{j}\right)= 1 + \frac{{\sin 2{\alpha _j}}}{{\sin 2{\alpha _i}}}\left( {{d_i} - 1} \right) + \frac{{\sin 2\left( {{\alpha _j} - {\alpha _i}} \right)}}{{\sin 2{\alpha _i}}}\left( {\frac{{{{\left( {d_i\sin {\alpha _i} - {\tau _i}\cos {\alpha _i}} \right)}^2}}}{{{d_i}}} - 1} \right) 
+\end{equation}
+
+%\begin{equation} \label{GrindEQ__25_} \tau _{j} =T\left(d_{i} ,\tau _{i} ,d_{j} \right)=-1\pm \left(1-\tau _{i} \right)\sqrt{\frac{d_{i} }{d_{j} } }\end{equation}
+\begin{equation} 
+ \label{GrindEQ__25_} {\tau _j} = T^{\pm }\left(d_{i} ,\tau _{i} ,d_{j},\alpha_i,\alpha_j \right)= - {d_j}\tan {\alpha _j} \pm \frac{{{d_i}\sin {\alpha _i} - {\tau _i}\cos {\alpha _i}}}{{\cos {\alpha _j}}}\sqrt {\frac{{{d_i}}}{{{d_j}}}}
+\end{equation}
+
+
+%Теперь разделим обе части на $4(1-b)$ и переопределим $d = 4(1-b) d$
+%
+%\begin{equation} \label{GrindEQ__25_1} {d_j} = D\left(d_{i} ,\tau _{i} ,\alpha _{i} ,\alpha _{j} \right)={\sin ^2}{\alpha _j}\left( {1 + \frac{{\sin \left( {{\alpha _i} - 2{\alpha _j}} \right)}}{{\sin {\alpha _i}}} + \frac{{{d_i}}}{{\sin 2{\alpha _i}}}\left( {\frac{{\sin 2{\alpha _j}}}{{{{\sin }^2}{\alpha _i}}} + \sin 2\left( {{\alpha _j} - {\alpha _i}} \right){{\left( {1 - \tau } \right)}^2}} \right)} \right)\end{equation}
+%таким образом избавляясь от параметра $b$ в отображении \eqref{GrindEQ__24_}, а \eqref{GrindEQ__25_} не меняет своего вида.
+ 
+При этом оказывается, что в \eqref{GrindEQ__25_} при выборе знака допустим \textit{только} «+», если мы хотим получить именно правильную траекторию частицы в рассматриваемом клине. Это можно качественно понять устремив $\beta \to \alpha $ (очень узкий клин) . При  почти точном равенстве, траектория частицы будет «биться» между двумя фокусами. И соответственно не может быть траектории, при которой бы частица дважды подряд попала на одну сторону. Т.е. положив в \eqref{GrindEQ__25_} $d_{i} =d_{j} $ корень со знаком «$-$» даст нам соотношение \eqref{GrindEQ__21_6}, чего не должно быть (соответствует попадание на ту же стенку),  и потому нужно выбирать знак «$+$». Оказывается, это остается верным для любого соотношения наклонов стенок. Интересно отметить, что $D\left(d_{i} ,\tau _{i},\alpha _{i}+\pi ,\alpha _{i} \right) = d_j=d_i$ и $=T^{+}\left(d_i,\tau_i,d_j,\alpha_i+\pi,\alpha_i\right)=\tau_j=\tau_i-2 d_i \tg \alpha_{i}$ и совпадает с отображением \eqref{GrindEQ__21_6}.
+
+Теперь рассмотрим условия, при которых частица после \textit{первого }соударения не сталкивается с другой стенкой, а снова падает на нее же. На Рис.\ref{image10} эта зона отмечена темно серым цветом. В результате отображение должно выглядеть согласно \eqref{GrindEQ__21_6}.
+%$\bar{d}_{i} =d_{i} ,\quad \bar{\tau }_{i} =\tau _{i} -2$.
+Такой вариант возможен в двух случаях: либо из \eqref{GrindEQ__24_} $d_{j} \le 0$, либо для $\left(d ,\tau \right)$ не выполняется соотношение \eqref{GrindEQ__21_5}. В первом случае, чтобы найти границу области мы должны приравнять нулю левую часть уравнения \eqref{GrindEQ__24_}. В результате получим уравнение квадратичной  формы, которое запишем сразу в каноничной форме
+\begin{equation} \label{EQ_quadratic}
+A{\left( {\left( {d - {d_0}} \right)\cos \left( {\alpha  - \beta } \right) + \left( {\tau  - {\tau _0}} \right)\sin \left( {\alpha  - \beta } \right)} \right)^2} + B{\left( {\left( {d - {d_0}} \right)\sin \left( {\alpha  - \beta } \right) - \left( {\tau  - {\tau _0}} \right)\cos \left( {\alpha  - \beta } \right)} \right)^2} = 1
+\end{equation}
+где 
+\begin{equation} \label{GrindEQ__26_2}
+\{ A,B\}  = \frac{{\sin \beta }}{{\cos \alpha \sin \left( {\beta  - \alpha } \right)}}\{ \frac{{{\mathop{\rm tg}\nolimits} \beta }}{{tg\left( {\beta  - \alpha } \right)}},\;1\} ,\;\{ {d_0},{\tau _0}\}  = \frac{{\sin \left( {\beta  - \alpha } \right)}}{{\sin \beta }}\{ \cos \alpha ,\sin \alpha \}
+\end{equation}
+\begin{figure}[h]
+\center{\includegraphics[width=0.25\linewidth]{quadratic}}
+\caption{На диаграмме показаны в виде пар варианты квадратичной формы \eqref{EQ_quadratic} для обеих сторон в зависимости от соотношения углов. Здесь $0<\alpha<\pi/2$ и $\alpha<\beta<\pi$}
+\label{fig:quadratic}
+\end{figure}
+откуда видно, что оси квадратичной формы повернуты на угол $\beta-\alpha$ относительно системы отсчета и ее геометрический центр находится в точке с координатами $\left(d_{0},\:\tau_{0}\right)$ (см. Рис. \ref{fig:phaseAB})
+% и точка выходит за соответствующие зоны показанные на Рис.\ref{image11}. 
+%Кривая, соответствующая касанию c {верхней} стенкой и изображенной синим пунктиром (Рис. \ref{image11}) можно найти из уравнения $d_{2} =0=D\left(d ,\tau ,\alpha _{1} ,\alpha _{2}\right)=D\left(d ,\tau ,\alpha ,\beta \right)$:
+%
+%\begin{equation} \label{EQ_quadratic}d=\frac{2 \sin 2 \alpha  \sin \alpha \cos \beta \sin (\alpha -\beta )}{(1-\tau )^2 \sin ^2\alpha  \sin 2 (\alpha -\beta )-\sin 2 \beta }\end{equation}
+%т.е. если точка на Рис.\ref{image11} справа от этой кривой, то частица снова сталкивается с нижней стенкой.
+
+Таким образом, окончательно получаем отображение:
+
+\begin{equation} \label{GrindEQ__26_}\bar{i}=\left[\begin{array}{c} {i,\quad D\left(d_{i} ,\tau _{i} ,\alpha _{i} ,\alpha _{inc\left(i\right)} \right)<0\vee R\left(D_{i\; inc(i)} ,T^{+}_{i\; inc(i)},0\right)>0} \\ {inc\left(i\right)} \end{array}\right. \end{equation}
+
+\begin{equation} \label{GrindEQ__27_}\bar{d}=\left[\begin{array}{c} {d,\; \bar{i}=i} \\ {D\left(d_{i} ,\tau _{i} ,\alpha _{i} ,\alpha _{\bar{i}}\right)} \end{array}\right. \end{equation}
+
+\begin{equation} \label{GrindEQ__28_}\bar{\tau }=\left[\begin{array}{c} {\tau -2 d \tg \alpha_{i},\; \bar{i}=i} \\ {T^{+}\left(d_{i} ,\tau _{i} ,\bar{d},\alpha_i,\alpha_{\bar{i}} \right)} \end{array}\right. \end{equation}
+
+Где $inc\left(i\right)=\left[\begin{array}{c} {1,\; \; i=2} \\ {2,\; \; i=1} \end{array}\right. $ , $D_{i\; inc(i)} =D\left(d_{i} ,\tau _{i} ,\alpha _{i} ,\alpha _{inc\left(i\right)}\right),\; T^{\pm }_{i\; inc(i)} =T^{\pm }\left(d_{i} ,\tau _{i} ,d_{i\; inc\left(i\right)},\alpha _{i} ,\alpha _{inc\left(i\right)} \right)$. Фактически, $inc\left(i\right)$ -- это циклический инкремент стороны.
+
+%\begin{figure}[h]
+%\center{\includegraphics[width=0.8\linewidth]{obtuse}}
+%\caption{Типичный фазовый портрет для тупоугольного клина. Полностью хаотичный с отсутствием остойчивых областей.}
+%\label{obtuse}
+%\end{figure}
+
+\begin{figure}
+    \centering
+    \begin{subfigure}[b]{0.3\textwidth}
+        \includegraphics[width=\textwidth]{right_angle_a}
+%        \caption{}
+        \label{fig:right_angle_a}
+    \end{subfigure}
+    ~ %add desired spacing between images, e. g. ~, \quad, \qquad, \hfill etc. 
+      %(or a blank line to force the subfigure onto a new line)
+    \begin{subfigure}[b]{0.3\textwidth}
+        \includegraphics[width=\textwidth]{right_angle_b}
+%        \caption{A tiger}
+        \label{fig:right_angle_b}
+    \end{subfigure}
+    ~ %add desired spacing between images, e. g. ~, \quad, \qquad, \hfill etc. 
+    %(or a blank line to force the subfigure onto a new line)
+    \begin{subfigure}[b]{0.3\textwidth}
+        \includegraphics[width=\textwidth]{right_angle}
+%        \caption{A mouse}
+        \label{fig:right_angle_c}
+    \end{subfigure}
+    \caption{Типичные фазовые портреты для каждой из сторон прямоугольного клина и соответствующая траектория в нем. Как видно, все точки расположенные на вертикальной линии.}\label{fig:right_angle}
+\end{figure}
+
+
+Это отображение уже является однозначным. На Рис.\ref{fig:phaseAB} изображено несколько точек фазового портрета, соответствующие траектории частицы, изображенной на Рис.\ref{image10}. Существенную роль в качественном анализе фазового портрета играет квадратичная форма \eqref{EQ_quadratic}, а именно отношение $\dfrac{A}{B}=\dfrac{tg\beta}{tg\left(\beta-\alpha\right)}$. При $|\beta-\alpha|=\pi/2$, т.е. при прямоугольном клине независимо от наклона центральной оси клина, квадратичная форма вырождается в две прямые c уравнением $\left(d-1\right)^2=1$. При этом из \eqref{GrindEQ__24_} следует, что $d_j=2-d_i$ и такой портрет представляет собой точки, лежащие на двух вертикальных линиях (см. Рис. \ref{fig:right_angle}).
+
+ При тупоугольном клине ($|\beta-\alpha|>\pi/2$) отсутствуют устойчивые точки и фазовый портрет является полностью хаотическим (см. Рис. \ref{obtuse}). Квадратичная форма при этом представляет собой эллипсы описанные вокруг единичного круга области определения. 
+ 
+ При остроугольных клиньях возможны различные варианты хаоса. 
+Варианты всех возможных квадратичных форм представлены на Рис. \ref{fig:quadratic}.\
+
+%В результате, мы можем обобщить диаграмму Рис.\ref{fig:angle_diagram}, вписав туда знаки отображения \eqref{GrindEQ__25_} для обеих сторон в зависимости от типа клина (см. Рис. \ref{fig:angle_diagram2}). Как видим, это отображение является универсальным для любых углов в клине с вершиной, лежащей ниже директрисы.
+
+%\begin{figure}[ht]
+%  \centering
+%  \includegraphics[width=.4\linewidth]{angle_diagram2}\\
+%  \caption{Типы биллиардов со знаками отображения \eqref{GrindEQ__25_} в зависимости от типа клина.}\label{fig:angle_diagram2}
+%\end{figure}
+
+
+\begin{figure}
+    \centering
+    \begin{subfigure}[b]{0.3\textwidth}
+        \includegraphics[width=\textwidth]{dumb_angle_a}
+%        \caption{}
+        \label{fig:dumb_angle_a}
+    \end{subfigure}
+    ~ %add desired spacing between images, e. g. ~, \quad, \qquad, \hfill etc. 
+      %(or a blank line to force the subfigure onto a new line)
+    \begin{subfigure}[b]{0.3\textwidth}
+        \includegraphics[width=\textwidth]{dumb_angle_b}
+%        \caption{A tiger}
+        \label{fig:dumb_angle_b}
+    \end{subfigure}
+    ~ %add desired spacing between images, e. g. ~, \quad, \qquad, \hfill etc. 
+    %(or a blank line to force the subfigure onto a new line)
+    \begin{subfigure}[b]{0.3\textwidth}
+        \includegraphics[width=\textwidth]{dumb_angle}
+%        \caption{A mouse}
+        \label{fig:dumb_angle_c}
+    \end{subfigure}
+    \caption{Изображены типичные фазовые портреты для каждой из сторон прямоугольного клина и соответствующая траектория в нем. Как видно, все точки расположенные на вертикальной линии.}\label{obtuse}
+\end{figure}
+
+%Как видим, точки $E_{3}$ и $E_{4}$ попадают в левую область, ограниченную \eqref{EQ_quadratic} и соответствуют попаданию дважды на одну и ту же стенку.
+%Простой анализ \eqref{EQ_quadratic} показывает, что существует два существенных разделения 
+
+%Теперь введем следующие переменные
+%
+%\begin{equation} \label{GrindEQ__XY} X_i=\sqrt{d_i}(\tau +1), \;\quad Y_i=\sqrt{d_i}(\tau -1) \end{equation}
+%откуда
+%
+%\begin{equation} \label{GrindEQ__d_tau} d_i=\frac{1}{4} (X_i-Y_i)^2,\; \quad \tau =\frac{X_i+Y_i}{X_i-Y_i} \end{equation}
+%подставляя теперь \eqref{GrindEQ__d_tau} в \eqref{GrindEQ__24_} и \eqref{GrindEQ__25_1} получим 
+%
+%  \begin{equation} \label{GrindEQ_35} X_j=\pm Y_i,\;\quad Y_j=X_j\pm \sin {{\alpha }_{j}}\sqrt{\frac{1}{\sin 2{{\alpha }_{i}}}\left( \frac{\sin 2{{\alpha }_{j}}}{\sin {{\alpha }_{i}}^{2}}{{\left( X_i-Y_i \right)}^{2}}-4\sin \left[ 2\left( {{\alpha }_{i}}-{{\alpha }_{j}} \right) \right]{{{Y_i}}^{2}}+16\cos {{\alpha }_{i}}\cos {{\alpha }_{j}}\sin \left( {{\alpha }_{i}}-{{\alpha }_{j}} \right) \right)} \end{equation}
+% Если теперь положить ${\alpha }_{j} = {\alpha }_{i} = \alpha$ то \eqref{GrindEQ_35} сведется к 
+% \begin{equation} \label{GrindEQ_36} X_j=\pm Y_i,\;\quad Y_j=\pm \left( 2Y_i-X_i \right) \end{equation}
+% \begin{equation} \label{GrindEQ_37} X_j=\pm Y_i,\;\quad Y_j=\pm X_i \end{equation}
+
+\section{Ориентация клиновидного биллиарда}
+
+Обобщим полученное отображение на клиновидный биллиард произвольной ориентации. Ее можно определить через направление нормалей к сторонам как было описано в разделе \ref{klin_billiard} (см. Рис. \ref{image4}). Для любой стороны можно всегда определить два вектора нормали с противоположными направлениями. Обозначим радиус вектор стороны через $\vec{e}_{i} = \vec{e}_{x}\cos \alpha_i +\vec{e}_{y} \sin\alpha_i $. Тогда векторы нормали будут $\overset{\rightharpoonup }{n}_i^{\pm } = \pm(\vec{e}_{x}\sin \alpha_i -\vec{e}_{y} \cos\alpha_i)$, где $\vec{n}^+$ всегда направлен против часовой стрелки, а $\vec{n}^-$ - по часовой стрелке (если вектор прилагать, скажем, к концу вектора соответствующей стороны). Легко заметить, что для существования клиновидного биллиарда, нормали к разным сторонам должны быть ``закручены'' в противоположных направлениях (см. Рис. \ref{image4}).
+
+ Примем теперь, что $\alpha_1<\alpha_2$, тогда весь диапазон возможных ориентаций будет лежать в пределах $-3\pi/2<\alpha_1<\pi/2$ и $-\pi/2<\alpha_2<3\pi/2$, включая невыпуклые клинья. В этом случае мы можем обозначить для каждой стороны закрученость ее вектора нормали как $\vec{n}_1=\overset{\rightharpoonup }{n}_1^+$, а $\vec{n}_2=\overset{\rightharpoonup }{n}_2^-$. Откуда легко получить является ли сторона верхней или нижней. Знак $(-1)^i\cos\alpha_i$ определяет, что $i$-я сторона является верхней -- "$+$" или нижней -- "$-$". Также легко показать, что знак $\sin\alpha_i$ определяет область определения относительно окружности \eqref{GrindEQ__21_4}. Если больше нуля, то внутри, а иначе -- вне окружности.  При таком выборе диапазона параметров углов также можно показать, что в отображении \eqref{GrindEQ__25_} остается только знак $+$. Это связано с тем, что $T^+(\alpha_i)=T^-(\alpha_i\pm\pi)$.
+
+Область определения для углов изображена на Рис. \ref{fig:alpha_beta_diagram}
+%Теперь можно легко классифицировать возможные биллиарды. Прежде всего, можно разделить на финитные и инфинитные. В перовом случае точка находиться в ограниченной области пространства. В наших фазовых координатах это соответствует,  расположению внутри характерного единичного круга. Иначе биллиард является инфинитным. Также можно разделить 
+
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=.4\linewidth]{alpha_beta_diagram}\\
+  \caption{Серым обозначена область определения углов для всех возможных нетривиальных биллиардов в клине.}\label{fig:alpha_beta_diagram}
+\end{figure}
+%\eqref{GrindEQ__26_}, \eqref{GrindEQ__27_}, \eqref{GrindEQ__28_}
+ 
+Отображение \eqref{GrindEQ__25_} также будет работать и для клина, вершина которого лежит выше директрисы. В этом случае область определения будет $d_{i,j}<0$. Как легко видеть, в этом случае подкоренное выражение остается положительным для данного отображения.
+ 
+Таким образом можно утверждать, что полученное отображение работает для всех возможных бильярдов в клине любой ориентации и расположения.
+ 
+
+%Рассмотрим движение массивной материальной точки в плоском клиновидном биллиарде под действием постоянного гравитационного поля (либо заряженной массивной частицы под действием постоянного электрического поля). Основное внимание сосредоточим на случае общего положения -- несимметричного клина. Ось симметрии такого клина (биссектриса) расположена произвольным образом относительно направления поля, а не параллельно, как в симметричном случае. Пусть стенки клина зафиксированы относительно направления поля. Обозначим угол отклонения оси клина от направления поля как $\phi $, а угол отклонения стенки от оси клина через $\theta $ (см. Рис.\ref{fig:in1}). Величина углов варьируются в диапазонах ${\rm 0}\le \theta \le \pi $ и ${\rm 0}<\phi \le \pi$.
+
+%\begin{figure}[ht]
+%  \centering
+%  \includegraphics[width=6 cm]{in1.eps}\\
+%  \caption{Показана ориентация клиновидного биллиарда по отношению к направлению поля.}\label{image1}
+%\end{figure}
+
+%\begin{figure}[h!]
+%  \centering
+%  \begin{subfigure}[b]{0.3\linewidth}
+%    \includegraphics[width=\linewidth]{in1}
+%    \caption{Показана ориентация клиновидного биллиарда по отношению к направлению поля.}
+%    \label{fig:in1}
+%  \end{subfigure}
+%  \quad\quad\quad\quad
+%  \begin{subfigure}[b]{0.35\linewidth}
+%    \includegraphics[width=\linewidth]{angle_diagram}
+%    \caption{Серым показаны области углов $\phi$ и $\theta$  с разным типом движения в формате (u|d)-(u|d)/(fin|inf), где u|d - верхняя/нижняя стороны, а fin|inf - финитный/инфинитный характер движения.}
+%    \label{fig:angle_diagram}
+%  \end{subfigure}
+%  \caption{ }
+%  \label{fig:wedge}
+%\end{figure}
+
+%От указанных углов зависит характер движения. Траектория частицы может быть финитной или инфинитной. При $\theta+\phi<\pi /{\rm 2}$ движение частицы ограничено конечной областью в клине ограниченном сверху общей директрисой всех параболических сегментов траектории. В случае $\theta +\phi \ge \pi /{\rm 2}$ частица уходит на бесконечность, поскольку одна (или обе) из сторон клина имеют отрицательный наклон и движение частицы не имеет ограничения снизу. Кроме того, от углов также зависит какая из стенок клина является \textit{верхней}/\textit{нижней}. С \textit{верхней} стенкой частица не может столкнуться дважды подряд.  Соответственно, возможны три случая: обе стенки \textit{нижние}, обе \textit{верхние} или одна \textit{нижняя}, а вторая \textit{верхняя}. Теперь можно составить диаграмму областей углов в зависимости от этих характеристик (см. \ref{fig:angle_diagram}). В белую область попадает диапазон углов, где не существует траекторий, попадающих на разные стороны клина. Такие биллиарды являются тривиальными и мы их далее не рассматриваем. 
+
+%, где колонки - это финитное/инфинитное движение, а строки - соотношение \textit{верхних}  и \textit{нижних} стенок.
+
+%\begin{tabular}{|p{1.3in}|p{1.4in}|p{2.in}|} \hline 
+% & финитное & инфинитное \\ \hline
+%н/н & $\phi + \theta \le \pi /{\rm 2}\wedge \phi < \theta $ & $\pi /{\rm 2}\le \phi +\theta \le \pi\wedge  \phi<\theta$ \\ \hline
+%н/в & $\phi + \theta \le \pi /{\rm 2} \wedge \phi >\theta $ & $\pi /{\rm 2}\le \phi +\theta \le \pi \wedge  \phi >\theta$ \\ \hline 
+%в/в & --- & $\pi \le \phi +\theta \le 3\pi/{\rm 2} \wedge  \phi >\theta $ \\ \hline
+%\end{tabular}
+%
+%Следует отметить, что среди семейства н/н инфинитных биллиардов также присутствуют и невыпуклые клинья (т.е. когда $\theta>\pi/{\rm 2}$).
+
+% \begin{figure}[ht]
+% \centering
+% \includegraphics[width=6 cm]{in2.eps}
+% \includegraphics[width=6 cm]{in3.eps} \\
+% \caption{Другой способ классификации клиновидных биллиардов.}
+% \label{image2_3}
+% \end{figure}
+
+% Еще один способ классификации клиновидных биллиардов может быть по направляющим стенок. Т.е. любые две прямые делят плоскость на четыре секции, каждая из которых соответствует такому биллиарду. Тогда каждому <<финитному>> билллиарду  соответствует три <<инфинитных>>: два смежных и один вертикальный. Исключая случай, когда одна из стенок перпендикулярна направлению поля. Тогда все бильярды будут инфинитными. Под смежными клиньями мы будем понимать клинья, образующие углы  которых являются \textit{смежными.} Соответственно, образующие \textit{вертикальных} клиньев являются \textit{вертикальными} углами (см. Рис.\ref{image2_3}). С этой точки зрения мы можем рассматривать семейство из четырех выпуклых и четырех невыпуклых клиньев. Под {выпуклостью} понимается величина  углов между образующими клина. При этом, нетривиальным движением в невыпуклом клине будет только в одном случае (см. п. V ниже) и всегда является инфинитным. В свою очередь, выпуклые семейства можно разделить на два вида по финитным биллиардам - либо с двумя <<нижними>> сторонами (Рис.\ref{image2_3}(б)), либо с одной \textit{нижней} и одной \textit{верхней} (Рис.\ref{image2_3}(а)). Назовем их, соответственно, \textit{открытый} и \textit{закрытый}. Здесь римскими цифрами обозначены следующие клинья:
+% \begin{description}
+%   \item[I] финитный клин
+%   \item[II] левый смежный инфинитный клин
+%   \item[II] вертикальный инфинитный клин
+%   \item[IV] правый смежный инфинитный клин
+%   \item[V] невыпуклый инфинитный клин соответствует верхней области клина IV на Рис.\ref{image2_3}(а) и клина III на Рис.\ref{image2_3}(б)
+% \end{description}
+% Начнем с биллиарда \textit{u-d/fin} типа.
+
+\section{Соответствие с биллиардом без поля в коружности}
+ Как можно заметить отображения \eqref{GrindEQ__21_6} совпадает с отображением обычного биллиарда без поля в окружности или в круглой плоской спирали с упругой радиальной стенкой (см. Рис.~\ref{ciercle_billiard2_image}). 
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=.5\linewidth]{ciercle_billiard2_image2}\\
+  \caption{Биллиард в полуограниченной по радиусу плоской спирали}\label{ciercle_billiard2_image}
+\end{figure}
+
+ Попробуем найти  параметры окружности биллиарда без поля для сопоставления с биллиардом в поле на наклонной стенке. Для удобства воспользуемся методом Шварца спрямления траектории (см. Рис.~\ref{circle5_image}).
+ \begin{figure}[ht]
+  \centering
+  \includegraphics[width=.5\linewidth]{circle5_image.eps}\\
+%   \includegraphics[width=1\linewidth]{circles1_image.eps}\\
+  \caption{Спрямленный биллиард в полуограниченной спирали }\label{circle5_image}
+\end{figure}
+ Возьмем в качестве радиуса $\sin \alpha$ (этот выбор параметра  станет понятен позднее), где $\alpha$ тот самый угол наклона. Теперь мы легко можем построить отображение. В качестве одного из параметров возьмем половину длины хорды окружности, образованную двумя последовательными соударениями со стенкой окружности. Ясно, что при упругом отражении этот параметр (обозначим его через $v$) останется константой, а вторым параметром пусть будет условно безразмерное время $t$ с интервалом между соседними соударениями с окружностью равным 2 (без ограничения общности это всегда можно сделать). Тогда в этих переменных отображение в окружности будет выглядеть тривиально:
+\begin{equation} \label{GrindEQ_38} \bar{v}=v,\;\quad \bar{t}=t+2 \end{equation}
+Очевидно, что это фактически  то же самое отображение из \eqref{GrindEQ__11_2_3_} и  \eqref{GrindEQ__11_2_4_} только обращенное по времени, что непринципиально. Откуда мы можем легко найти аналогию c биллиардным отображением от наклонной плоскости в поле 
+\begin{equation} \label{GrindEQ_39} v = \sqrt{d},\;\quad t=-\tau \end{equation}
+Рассмотрим \eqref{GrindEQ_38} более детально. Обозначим через $\theta$ половину угла раствора хорды, тогда если $r=\sin\alpha$, то $v=\sin\theta\sin\alpha=\sqrt{d} = \sqrt{4 \tilde{X}\sin^2\alpha}$ (см. Рис.~\ref{circle5_image}). 
+Откуда $\sin\theta=2\sqrt{\tilde{X}}$. Запомним этот результат. Из общих соображений можно предположить, что если биллиард на наклонной плоскости в поле сводится к биллиарду в круглой спирали без поля, то биллиард в клине в поле мог бы так же свестись к биллиарду в пересечении двух спиралей без поля. Поэтому рассмотрим теперь биллиард в пересечении двух спиралей без поля и попробуем сопоставить его параметры с биллиардом в поле. В дальнейшем будем обозначать исходный тип биллиарда в поле через $F$ (field), а сопоставляемый без поля через $C$ (circle).
+Если мы возьмем два круглых биллиарда и исключим элементарные преобразования на масштаб, повороты и сдвиги, то очевидно что мы будем иметь всего два существенных параметра. Это отношение радиусов и расстояние между центрами окружностей биллиардов (см. Рис. ~\ref{two-circle4}).
+% ~\ref{circles1_image}). 
+
+% \begin{figure}[ht]
+%   \centering
+%   \includegraphics[width=0.9\linewidth]{circles1_image2.eps}\\
+%   \caption{Пересечение биллиардов типа $C$}\label{circles1_image}
+% \end{figure}
+
+\begin{figure}[h]
+\begin{minipage}[h]{0.49\linewidth}
+\center{\includegraphics[width=.8\linewidth]{circles1_image2} \\ а)}
+\end{minipage}
+\hfill
+\begin{minipage}[h]{0.49\linewidth}
+\center{\includegraphics[width=.8\linewidth]{two-circle4} \\ б)}
+\end{minipage}
+\caption{Пересечение биллиардов типа $C$}.  
+\label{two-circle4}
+\end{figure}
+
+%\begin{figure}[ht]
+%  \centering
+%  \includegraphics[width=0.55\linewidth]{circles1_image2.eps} а)\\
+%%   \caption{}\label{circles1_image2}
+%  \includegraphics[width=0.55\linewidth]{two-circle4.eps} б)\\
+%  \caption{Пересечение биллиардов типа $C$}\label{two-circle4}
+%\end{figure}
+Если в качестве параметров взять углы как показано на Рис.~\ref{two-circle4}a, то тогда без ограничения общности можно найти $r_A=\sin\alpha$, $r_B=\sin\beta$, $l=\sin(\alpha-\beta)$. Либо, что асимптотически более близко (т.е. при $\alpha=\pi/2$ радиус кривизны должен становиться бесконечным, чтобы была только одна точка пересечения с окружностью, которая выродилась в прямую), $r_A=\frac{1}{\cos\alpha}$, $r_B=\frac{1}{\cos\beta}$, $l=\tg\alpha-\tg\beta$. Если мы начнем качественно рассматривать такой биллиард пересечения двух биллиардов типа $C$, то кажется, что должна быть связь с отображением для биллиарда в угле типа $F$. Например, как показано на Рис.~\ref{two-circle4}б. И действительно, при $\alpha=0$, $r_A=1$ перегородка должна выродиться в абсолютно упругую окружность в центре бесконечно малого радиуса, и при радиальном отражении (угол отражения равен нулю) траектория будет приходить в одну и ту же точку. Это легко сопоставляется с биллиардом типа $F$ с таким же углом - траектория свободно может перемещается на одинаковые расстояния и если угол падения равен нулю, то фокус такой вырожденной траектории остается на том же месте на директрисе. 
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=.7\linewidth]{static_circles_point3.eps}\\
+  \caption{стационарная точка в случае $C$}\label{static_circles_point3}
+\end{figure}
+При рассмотрении пересечения биллиардов типа $C$ в самом простом случае мы считаем, что радиальные перегородки обеих окружностей лежат на оси, соединяющей их центры. И хотя качественно все вроде бы хорошо с траекториями и казалось бы, что должна быть эквивалентность отображений в этом случае, это все же не так. Чтобы это показать достаточно увидеть несовпадение хотя бы качественно фазовых портретов в каком-нибудь частном случае. И такой случай можно найти. 
+
+При $\tau=0$, $\beta=\pi-\alpha$ из \eqref{GrindEQ__25_} и \eqref{GrindEQ__24_} следует, что при отображении $d_i=d_j$. Это стационарная точка, которая есть при любых значениях параметра наклона $\alpha$ в биллиарде типа $F$. Аналогичное отображение есть и в пересечении биллиардов типа $C$ на Рис. \ref{static_circles_point3}. Но эта точка есть только для параметра $\alpha=\pi-\beta>\pi/4$ (Рис. ~\ref{two-circle4}б). Поэтому можно утверждать, что в случае радиальных перегородок лежащих на одной оси, отображения типа $C$ и $F$ не эквивалентны. Для других случаев вопрос остается открытым и может быть решен, если будет найдено отображение для случая $C$ в общем виде как для типа $F$. Пока аналитически этого сделать не удалось. 
+
+
+% Возвращаясь к выбору знака в \eqref{GrindEQ__25_}, следует отметить, что знак «+» также будет и для клина $0<\alpha <{\raise0.7ex\hbox{$ \pi  $}\!\matho\left/ {\vphantom {\pi  2}} \right. \kern-\nulldelimiterspace}\!\lower0.7ex\hbox{$ 2 $}} <\beta <\pi $. Вообще, можно составить общее правило для любого из возможных клиньев, в том числе и развернутых. В выражение \eqref{GrindEQ__24_} для $d_{j} $ входит как множитель $\sin ^{2} \alpha _{j} $, и если его вынести из-под корня в \eqref{GrindEQ__25_}, то фактически знак для каждого вида клиньев условно будет зависеть от $\alpha _{j} $. Т.е. «+», при $0<\alpha _{j} <\pi $ и «--» при $-\pi <\alpha _{j} <0$. Тогда \eqref{GrindEQ__25_} можно переписать так
+
+
+% \begin{equation} \label{GrindEQ__29_} \tau _{j} =-1+\frac{1-\tau _{i} }{\sin \alpha _{j} } \sqrt{\frac{d_{i} }{{1 + \frac{{\sin \left( {{\alpha _i} - 2{\alpha _j}} \right)}}{{\sin {\alpha _i}}} + \frac{{{d_i}}}{{\sin 2{\alpha _i}}}\left( {\frac{{\sin 2{\alpha _j}}}{{{{\sin }^2}{\alpha _i}}} + \sin 2\left( {{\alpha _j} - {\alpha _i}} \right){{\left( {1 - \tau } \right)}^2}} \right)} } }  \end{equation}
+
+% Где для $\tau _{j} $ уже не будет выбора знака. Сразу отметим, что замена $\alpha _{j} \to \alpha _{j} -\pi $ подкоренное выражение не меняет, а меняет только знак перед корнем, т.е. меняет $\tau _{j}^{+} \to \tau _{j}^{-} $.
+
+% Поэтому выбирая разные значения углов в диапазоне $\left[-\pi ,\pi \right]$, мы будем иметь разные типы клиньев (см. Рис.\ref{image2_3}). Оказывается, мы не только можем описать все виды клиньев, перечисленные в таблице во введении, но и дополнить таковыми с невыпуклым углом раствора, т.е. $\pi >\phi >{\raise0.7ex\hbox{$ \pi  $}\!\mathord{\left/ {\vphantom {\pi  2}} \right. \kern-\nulldelimiterspace}\!\lower0.7ex\hbox{$ 2 $}} $. Например, $-\pi <\alpha _{1,2} <0$ в \eqref{GrindEQ__29_} соответствует «боковым» клиньям II и IV на Рис.\ref{image2_3}(а,б) и внешней части клина IV на \ref{image2_3}(б). И далее разные соотношения знаков углов будут соответствовать разным клиньям.
+
+% \begin{figure}[ht]
+%   \centering
+%   \includegraphics[width=95.7mm, height=125mm, viewport=3mm 4mm 205mm 292mm]{image13}\\
+%   \caption{}\label{image13}
+% \end{figure}
+
+% Теперь удобно переписать  \eqref{GrindEQ__24_}, \ref{GrindEQ__25_} в терминах $\theta $ и $\varphi $, где ${{\alpha }_{1}}=\theta -\varphi $, ${{\alpha }_{2}}=\theta +\varphi $ и, соответственно, переименовывая индекс «1» и «2» как «$-$» и «$+$». Тогда
+% \begin{equation} \label{GrindEQ__30_} \begin{array}{l}{d_ \pm } = \\4{\sin ^2}\left( {\theta  \pm \varphi } \right)\left( {1 - b \mp \left( {1 - b - {d_ \mp }\frac{{{{\left( {1 - {\tau _ \mp }} \right)}^2}}}{4}} \right)\frac{{\sin 4\varphi }}{{\sin 2\left( {\theta  \mp \varphi } \right)}} - \left( {1 - b - \frac{{{d_ \mp }}}{{4{{\sin }^2}\left( {\theta  \mp \varphi } \right)}}} \right)\frac{{\sin 2\left( {\theta  \pm \varphi } \right)}}{{\sin 2\left( {\theta  \mp \varphi } \right)}}} \right)\end{array} \end{equation}
+
+% \begin{equation} \label{GrindEQ__31_}{\tau _ \pm } =  - 1 + \left( {1 - {\tau _ \mp }} \right)\frac{{\sin \left( {\theta  \pm \varphi } \right)}}{{\left| {\sin \left( {\theta  \pm \varphi } \right)} \right|}}\sqrt {\frac{{{d_ \mp }}}{{{d_ \pm }}}} \end{equation}
+% Если теперь положить, что $-\pi \le \theta \le \pi$ и $0\le \varphi \le \pi$, то \eqref{GrindEQ__30_}, \eqref{GrindEQ__31_} также годится и для невыпуклых клиньев при ${\pi }/{2}\;\le \varphi \le \pi $ (см. Рис.\ref{image13})
+
+\section{Дышащий хаос}
+
+%Рассмотрим явление дышащего хаоса, которое было описано в статье [?] в симметричном случае для случая асимметричного клина.
+Рассмотрим теперь фазовый портрет вблизи стационарной точки $(x_0,y_0)$ в общем случае двумерного отображения. Предположим, что все точки траектории должны лежать на некоей гладкой кривой, заданной в неявном виде $f(x,y)=const$, где $f(x_0,y_0)=0$, что по сути  соответствует общему случаю Гамильтоновых систем. Пусть отображение задается следующим образом и не меняется при итерациях в простейшем случае (соответствует симметричному случаю биллиарда в клине):
+
+\begin{equation} \label{GrindEQ_b_kh_1} \left(
+\begin{array}{c}
+ \bar{x} \\
+ \bar{y} \\
+\end{array}
+\right)=\left(
+\begin{array}{c}
+ \xi (x,y) \\
+ \eta (x,y) \\
+\end{array}
+\right) \end{equation}
+
+Из определения стационарной точки должно быть
+\begin{equation} \label{GrindEQ_b_kh_2} \left(
+\begin{array}{c}
+ x_0 \\
+ y_0 \\
+\end{array}
+\right)=\left(
+\begin{array}{c}
+ \xi (x_0,y_0) \\
+ \eta (x_0,y_0) \\
+\end{array}
+\right) \end{equation}
+Тогда по определению $f(x,y)=f(\bar{x},\bar{y})$. Предположим, что $f(x,y)$ бесконечно гладкая функция. Тогда вблизи стационарной точки мы можем разложить в степенной ряд.
+\begin{equation} \label{GrindEQ_b_kh_3} 
+f(x,y)=f(x_0+\Delta x,y_0+\Delta y)=f(x_0,y_0)+f'_x\Delta x+f'_y\Delta y+ \dfrac{1}{2}f''_{x^2}\Delta x^2+f''_xy\Delta x\Delta y+\dfrac{1}{2}f''_{y^2}\Delta y^2+...
+\end{equation}
+где $\Delta x=x-x_0$ и $\Delta y=y-y_0$, а $f'_{...}$ - соответствующие частные производные в стационарной точке (в дальнейшем штрихи будем опускать). 
+
+Учитываем теперь из \eqref{GrindEQ_b_kh_1} и \eqref{GrindEQ_b_kh_2}, что 
+\begin{equation} \label{GrindEQ_b_kh_3_1}
+\left(
+\begin{array}{c}
+ \bar{x} \\
+ \bar{y} \\
+\end{array}
+\right)=\left(
+\begin{array}{c}
+ \xi (x_0+\Delta x,y_0+\Delta y) \\
+ \eta (x_0+\Delta x,y_0+\Delta y) \\
+\end{array}\right)=\left(
+\begin{array}{c}
+ x_0+\xi_x\Delta x+\xi_y \Delta y+... \\
+ y_0+\eta_x\Delta x+\eta_y \Delta y+... \\
+\end{array}
+\right)
+\end{equation}
+проделываz аналогично для точки отображения и подставляя \eqref{GrindEQ_b_kh_3_1} имеем
+\begin{equation} \label{GrindEQ_b_kh_4}
+%f(x_0+\Delta \bar{x},y_0+\Delta \bar{y})
+%f(\bar{x},\bar{y})=f(\xi (x_0+\Delta x,y_0+\Delta y), \eta (x_0+\Delta x,y_0+\Delta y))=f(x_0,y_0)+f_x\Delta \bar{x}+f_y\Delta \bar{y}+ \dfrac{1}{2}f_{x^2}\Delta \bar{x}^2+f_x\Delta \bar{x}\Delta \bar{y}+\dfrac{1}{2}f_{y^2}\Delta \bar{y}^2+...
+f(\bar{x},\bar{y})=(f_x \xi_x+f_y \eta_x)\Delta x+(f_x \xi_y+f_y \eta_y)\Delta y+\ldots
+\end{equation}
+По определении функции $f$ и учитывая \eqref{GrindEQ_b_kh_4} мы можем записать
+\begin{equation} \label{GrindEQ_b_kh_5}
+f(\bar{x},\bar{y})-f(x,y)=(f_x \xi_x+f_y \eta_x-f_x)\Delta x+(f_x \xi_y+f_y \eta_y-f_y)\Delta y+\ldots=0
+\end{equation}
+где многоточием обозначены члены большего порядка малости. Из \eqref{GrindEQ_b_kh_5} ясно, что этот степенной ряд может быть равен нулю для любых $\Delta x$ и $\Delta y$ если все коэффициенты при соответствующих степенях будут равны нулю. Т.е. для первых степеней мы имеем систему двух однородных линейных уравнений относительно $f_x$ и $f_y$
+\begin{equation} \label{GrindEQ_b_kh_6}
+\begin{cases} f_x(\xi_x-1) +f_y \eta_x=0\\
+f_x \xi_y+f_y(\eta_y-1)=0
+\end{cases}
+\end{equation}
+В общем случае эта система имеет только тривиальные решения $f_x=f_y=0$ и потому в дальнейшем мы линейные члены для функции $f$ считаем нулевыми. Исключением будет лишь если определитель из коэффициентов при $f_x$ и $f_y$ будут равным нулю. В случае биллиарда в клине это условие  выполняется при $\alpha=\pi/4$ в симметричном случае. Таким образом, первыми ненулевыми степенями можно считать квадратичные. 
+	Воспользуемся тем же методом приравнивания нулю коэффициентов при разложении в \eqref{GrindEQ_b_kh_5}  для квадратичных членов. Получим уже систему трех линейных однородных уравнений с тремя неизвестными (т.е. для каждого из $\Delta x^2$, $\Delta x\Delta y$ и $\Delta y^2$)
+\begin{equation} \label{GrindEQ_b_kh_7}
+\begin{cases} \dfrac{1}{2} (\xi _x^2-1)f_{x^2}+\eta_x \xi_x f_{xy}+\dfrac{1}{2}\eta _x^2 f_{y^2}=0\\
+\dfrac{1}{2} \xi _y^2 f_{x^2} + \eta_y \xi_y f_{xy}+\dfrac{1}{2}(\eta _y^2-1)f_{y^2}=0 \\
+\xi_x \xi_y f_{x^2}+(\xi_x \eta_y+\eta_x \xi_y-1)f_{xy}+\eta_x \eta_y f_{y^2} =0
+\end{cases}
+\end{equation}
+Поскольку линейные члены отсутствуют, то вторых производных для отображений $\xi$ и $\eta$ здесь не будет. Из общих соображений понятно, что в общем случае всегда можно через поворот перейти в систему координат, при которой $f_{xy}=0$. Тогда у нас останется три уравнения с двумя неизвестными ($f_{x^2}$, $f_{y^2}$) и для нетривиальных решений ранг матрицы системы должен быть равен единице. Таким образом, для нетривиальных решений квадратичной формы должны всегда выполняться следующие соотношения для первых производных отображения в стационарной точке:
+\begin{equation} \label{GrindEQ_b_kh_8}
+\frac{f_{y^2}}{f_{x^2}}=\frac{1-\xi _x^2}{\eta_x^2}=\frac{\xi_y^2}{1-\eta_y^2}=-\frac{\xi_x \xi_y}{\eta_x \eta_y}
+\end{equation}
+ И далее решая систему уравнений \eqref{GrindEQ_b_kh_8} следует, что только две  производные отображения оказываются независимыми и в общем случае должно выполняться
+\begin{equation} \label{GrindEQ_b_kh_10}
+\eta _x= \pm\frac{1-\xi _x^2}{\xi _y},\eta_y= \mp\xi_x
+\end{equation}
+Однако, если при определенных параметрах коэффициент при $f_{xy}$ оказывается равным нулю, то мы будем иметь другую ситуацию. В этом случае будет $f_{xy}\neq0$, а $f_{x^2}=f_{y^2}=0$ и точка будет гиперболической (т.е. $f(x,y)=xy=const$).
+Это должно выполняться при таком условии исходя из \eqref{GrindEQ_b_kh_7}:
+%Откуда теперь можем записать и коэффициенты при $f_{xy}$ из \eqref{GrindEQ_b_kh_7} подставляя \eqref{GrindEQ_b_kh_10}
+%Однако, если при определенных параметрах коэффициент при $f_{xy}$ оказывается равным нулю, т.е.
+\begin{equation} \label{GrindEQ_b_kh_9}
+0=\eta_x \xi_x=\eta _y \xi _y=\xi _x \eta_y+\eta_x \xi_y-1
+\end{equation}
+подставляя значения $\eta_x$, $\eta_y$ с верхним знаком из \eqref{GrindEQ_b_kh_10} в \eqref{GrindEQ_b_kh_7} получаем
+\begin{equation} \label{GrindEQ_b_kh_9_1}
+\left\{\xi _x \eta _y+\eta _x \xi _y-1,\eta _y \xi _y,\eta _x \xi _x\right\}\rightarrow\left\{-2 \xi _x^2,-\xi _x \xi _y,\xi _x\frac{1-\xi _x^2}{\xi _y}\right\}
+\end{equation}
+откуда вытекает условие для выполнения \eqref{GrindEQ_b_kh_9}
+\begin{equation}
+\xi _x=0
+\end{equation} \label{GrindEQ_b_kh_9_2}
+Если мы подставим решение из \eqref{GrindEQ_b_kh_10} с нижним знаком, то получим
+\begin{equation}
+\left\{\xi _x \eta _y+\eta _x \xi _y-1,\eta _y \xi _y,\eta _x \xi _x\right\}\rightarrow\left\{2 \left(\xi _x^2-1\right),\xi _x \xi _y,\frac{\xi _x \left(\xi _x^2-1\right)}{\xi _y}\right\}
+\end{equation}
+и мы не находим такого значения $\xi _x$, $\xi _y$, при котором бы выполнялось условие \eqref{GrindEQ_b_kh_9}.
+ По всей видимости, именно верхний знак в  \eqref{GrindEQ_b_kh_10} является критерием для наличия такого явления как дышащий хаос.
+ 
+Теперь перейдем непосредственно к рассмотрению биллиарда в клине. Сначала рассмотрим симметричный клин при $\beta = \pi-\alpha$ и $0<\alpha<\pi/2$. Тогда отображение из \eqref{GrindEQ__24_}, \eqref{GrindEQ__25_} примет вид:
+\begin{equation} \label{GrindEQ_b_kh_11}
+\begin{array}{c}
+ D(d,\tau,\alpha)=\dfrac{2\cos 2 \alpha  \left(d-(\tau  \cos \alpha-d \sin\alpha)^2\right)}{d }-d+2, \\
+ T(d,\tau ,\alpha )=D(d,\tau,\alpha)\tg \alpha +(\tau -d \tg \alpha)\sqrt{\dfrac{D(d,\tau,\alpha)}{d}}  \\
+\end{array}
+%D(d,\tau,\alpha)=\frac{2\cos 2 \alpha  \left(d-(\tau  \cos \alpha-d \sin\alpha)^2\right)}{d }-d+2, T(d,\tau ,\alpha )=D(d,\tau,\alpha)\tg \alpha +\sqrt{\frac{D(d,\tau,\alpha)}{d}} (\tau -d \tg \alpha)
+\end{equation}
+
+%\begin{equation} \label{GrindEQ_b_kh_12}
+%T(d,\tau ,\alpha )=D(d,\tau,\alpha)\tg \alpha +\sqrt{\frac{D(d,\tau,\alpha)}{d}} (\tau -d \tg \alpha)
+%\end{equation}
+
+Для удобства в дальнейшем переобозначим $(d,\tau)\rightarrow(x,y)$ и $(D,T)\rightarrow(\xi,\eta)$. Сначала находим стационарную точку из \eqref{GrindEQ_b_kh_2}
+\begin{equation} \label{GrindEQ_b_kh_13}
+(x_0,y_0)=\left(\dfrac{2}{2-\cos 2\alpha},0\right)
+\end{equation}
+Вычислим первые производные для \eqref{GrindEQ_b_kh_11} в этой точке.
+%Вычисляя первые производные в этой точке для \eqref{GrindEQ_b_kh_11}
+\begin{equation}
+\begin{array}{lr}
+\xi _x=-\sin ^2 2 \alpha-\cos 2 \alpha, \\
+\xi _y=\sin 4\alpha, \\
+\eta _x=\dfrac{1}{2} \sin 2 \alpha (\cos 2 \alpha-2), \\
+\eta _y=\sin ^2 2 \alpha+\cos 2\alpha
+\end{array}
+\end{equation}
+ Легко проверить, что в этом случае соотношения \eqref{GrindEQ_b_kh_10} выполняются с верхним знаком. Из \eqref{GrindEQ_b_kh_8} находим отношение диагональных коэффициентов квадратичной формы:
+% \eqref{GrindEQ_b_kh_12} получим из \eqref{GrindEQ_b_kh_8}:
+
+\begin{equation} \label{GrindEQ_b_kh_14}
+E=\dfrac{f_{y^2}}{f_{x^2}}=\dfrac{4\cos 2\alpha}{\cos 2\alpha-2}
+\end{equation}
+Видно, что при $0<\alpha<\pi/4$ имеем $E<0$ и квадратичная форма является гиперболической, а при $\pi/4<\alpha<\pi/2$ -- эллипс, поскольку $E>0$. И действительно, в области до $0<\alpha<\pi/4$ наблюдается полный хаос и стационарная точка является гиперболической.
+
+Что касается углов больше $45^{\circ}$, то все точки одной траектории вблизи стационарной точки лежат на эллипсах с соответствующими эксцентриситетами согласно \eqref{GrindEQ_b_kh_14}. Кроме случаев, которые обсудим далее.
+
+Поскольку соотношение \eqref{GrindEQ_b_kh_10} выполняется с верхним знаком, то условием $f_{xy}\neq0$ будет \eqref{GrindEQ_b_kh_9_2}. Т.е. значение угла определяется уравнением
+
+\begin{equation} \label{GrindEQ_b_kh_15}
+\xi _x=-\sin ^2 2 \alpha-\cos 2 \alpha=0
+\end{equation}
+делая замену $t=\cos2\alpha$ и подставляя в \eqref{GrindEQ_b_kh_15} получим уравнение золотого сечения $t^2-t+1=0$. Т.е. 
+\begin{equation} \label{GrindEQ_b_kh_16}
+\cos2\alpha^{*}=-\dfrac{1}{\phi}=\dfrac{1-\sqrt{5}}{2}
+\end{equation}
+где $\phi$ - золотое сечение (значение $\cos2\alpha=\phi>1$ отбрасываем). 
+В статье \cite{Richter1990} вычисляются значения углов симметричного клина, при которых появляются локальные максимумы показателя Ляпунова, соответствующие явлению дышащего хаоса. Значения этих углов в наших обозначениях будут 
+\begin{equation} \label{GrindEQ_b_kh_17}
+\cos2\alpha^{*}_{n}=\dfrac{1}{2}-\dfrac{1}{2}\sqrt{5+4\cos\dfrac{2\pi}{n}}
+\end{equation}
+Найденное нами значение из \eqref{GrindEQ_b_kh_16} соответствует $\alpha^*=\alpha^*_4$. Отметим, что все значения $\alpha^*_n$ можно найти из уравнения золотого сечения только приравнивая левую сторону не нулю, а $\cos\dfrac{2\pi}{n}$. Т.е.
+\begin{equation}\label{GrindEQ_b_kh_18}
+	\xi_x=\cos ^2 2\alpha^*-\cos 2\alpha^*-1=\cos \frac{2 \pi }{n}
+\end{equation}
+Зная все это, можно предположить, что гиперболические точки соответствующие \eqref{GrindEQ_b_kh_17} должны появляться в более высоких степенях разложения $f$ аналогично тому как мы нашли для второго порядка.
+
+%***********Далее закомментированное нуждается в дальнейшем изучении для 3-го и высших порядков***********
+%Найдем теперь уравнения для коэффициентов $f$ 3-го прядка. Воспользовавшись разложением  \eqref{GrindEQ_b_kh_5} и \eqref{GrindEQ_b_kh_10} с верхним знаком. После упрощения получим два однородных независимых уравнения:
+%\begin{equation} \label{GrindEQ_b_kh_19}
+%\begin{cases}
+%-\frac{ \left(2 \xi _x+1\right) \xi _y^3}{\left(1-\xi _x\right) \left(\xi _x+1\right){}^3}f_{x^3}+\frac{3 \xi _x \xi _y^2}{\left(1-\xi _x\right) \left(\xi _x+1\right){}^2}f_{x^2y}+f_{y^3}=0 \\
+%-\frac{\xi _x \xi _y^2}{\left(1-\xi _x\right) \left(\xi _x+1\right){}^2}f_{x^3}-\frac{\left(1-2 \xi _x\right) \xi _y}{1-\xi _x^2}f_{x^2y}+f_{\text{xy}^2}=0
+%\end{cases}
+%\end{equation}
+%Следует отметить, что в эти уравнения не вошли вторые производные $\xi$ и $\eta$. Т.е. коэффициенты для $f$ 3-го порядка (как и для более высокого порядка) зависят только от производных 1-го порядка. Это существенно упрощает расчеты и позволяет легко находить уравнения и для более высоких порядков. Например, для 4-го порядка
+%\begin{equation} \label{GrindEQ_b_kh_20}
+%\begin{cases}
+%-\frac{ \left(3 \xi _x^2-1\right) \xi _y^4}{\left(\xi _x^2-1\right){}^3}f_{x^4}-\frac{6 \xi _x^2 \xi _y^2 }{\left(\xi _x^2-1\right){}^2}f_{x^2 y^2}+\frac{4 \xi _x \left(2 \xi _x^2-1\right) \xi _y^3}{\left(\xi _x^2-1\right){}^3}f_{yx^3}+f_{y^4}=0 \\
+%-\frac{ \xi _x \xi _y^3}{\left(\xi _x^2-1\right){}^2}f_{x^4}-\frac{3 \xi _x \xi _y }{\xi _x^2-1}f_{x^2 y^2}+f_{x y^3}+\frac{\left(3 \xi _x^2-1\right) \xi _y^2}{\left(\xi _x^2-1\right){}^2}f_{yx^3}=0
+%\end{cases}
+%\end{equation}
+%и для 5-го
+%\begin{equation} \label{GrindEQ_b_kh_21}
+%\begin{cases}
+%\frac{ \left(-6 \xi _x^3-2 \xi _x^2+2 \xi _x+1\right) \xi _y^5}{\left(\xi _x-1\right){}^3 \left(\xi _x+1\right){}^5}f_{x^5}+\frac{5 \xi _x \left(3 \xi _x^2-\xi _x-1\right) \xi _y^4 }{\left(\xi _x-1\right){}^3 \left(\xi _x+1\right){}^4}f_{x^4 y}-\frac{10 \xi _x^2 \xi _y^3 }{\left(\xi _x-1\right){}^2 \left(\xi _x+1\right){}^3}f_{x^3 y^2}+f_{y^5}=0 \\
+%\frac{\xi _x \left(-3 \xi _x^2+\xi _x+1\right) \xi _y^4}{\left(\xi _x-1\right){}^3 \left(\xi _x+1\right){}^4}f_{x^5} +\frac{\left(8 \xi _x^3-8 \xi _x^2+1\right) \xi _y^3 }{\left(\xi _x^2-1\right){}^3}f_{x^4 y}+\frac{2 \xi _x \left(2-3 \xi _x\right) \xi _y^2 }{\left(\xi _x^2-1\right){}^2}f_{x^3 y^2}+f_{x y^4}=0 \\
+%-\frac{f_{x^5} \xi _x^2 \xi _y^3}{\left(\xi _x-1\right){}^2 \left(\xi _x+1\right){}^3}f_{x^5}+\frac{\xi _x \left(3 \xi _x-2\right) \xi _y^2 }{\left(\xi _x^2-1\right){}^2}f_{x^4 y}+\frac{\left(1-3 \xi _x\right) \xi _y }{\xi _x^2-1}f_{x^3 y^2}+f_{x^2 y^3}=0
+%\end{cases}
+%\end{equation}
+%******************************************
+
+Рассмотрим теперь асимметричный случай биллиарда в клине при $\beta\neq\pi-\alpha$, где $0<\alpha<\beta<\pi$. Аналогично переобозначим $(D(\alpha,\beta),T(\alpha,\beta))\rightarrow (\xi,\eta)$ и с переставленными параметрами $(D(\beta,\alpha),T(\beta,\alpha))\rightarrow (\xi^*,\eta^*)$ . Стационарные точки для каждой из сторон определяем как
+\begin{equation} \label{eq:asym_1}
+ \left(
+\begin{array}{c}
+ x_0^* \\
+ y_0^* \\
+\end{array}
+\right)=\left(
+\begin{array}{c}
+ \xi (x_0,y_0) \\
+ \eta (x_0,y_0) \\
+\end{array}
+\right),
+ \left(
+\begin{array}{c}
+ x_0 \\
+ y_0 \\
+\end{array}
+\right)=\left(
+\begin{array}{c}
+ \xi^* (x_0^*,y_0^*) \\
+ \eta^* (x_0^*,y_0^*) \\
+\end{array}
+\right)
+%(x_0^*,y_0^*)=(\xi(x_0,y_0),\eta(x_0,y_0)),(x_0,y_0)=(\xi(x_0^*,y_0^*),\eta(x_0^*,y_0^*))
+\end{equation}
+
+Обозначим суперпозицию отображений как $(\xi^+, \eta^+)=(\xi\circ\xi^*,\eta\circ\eta^*)$. В результате мы получим некое "суперотображение", где будет выполняться \eqref{GrindEQ_b_kh_1} и \eqref{GrindEQ_b_kh_2}. И вообще говоря для цикла любой кратности можно построить такое "суперотображение". Тогда для него применима логика описанная выше.
+
+Вычислим значение стационарной точки для этого "суперотображения"
+\begin{equation}\label{eq:asym_2}
+\left(
+\begin{array}{c}
+ x_0 \\
+ y_0 \\
+\end{array}
+\right)=\left(
+\begin{array}{c}
+ \dfrac{8 \sin ^2\beta}{\cos 2 (\alpha -\beta )-3 (\cos 2 \alpha+\cos 2 \beta)+5} \\
+ 0 \\
+\end{array}
+\right)
+ \end{equation} 
+и первые производные в ней
+\begin{equation} \label{eq:asym_3}
+\begin{array}{lr}
+\xi^+_x=\xi _x \xi ^*_x+\xi _y\eta ^*_x=-\dfrac{\left( 3 \sin (\alpha -2 \beta )-\sin (3 \alpha -2 \beta )\right)  \left( 3 \sin (2 \alpha -\beta )-\sin (2 \alpha -3 \beta )\right) }{8 \sin \alpha \sin \beta}-1 \\
+\xi^+_y=\xi _x \xi ^*_y+\xi _y\eta ^*_y=\dfrac{(3 \sin (\alpha -2 \beta )-\sin (3 \alpha -2 \beta )) \sin (\alpha -\beta ) \cos (\alpha -\beta )}{\sin \alpha} \\
+\eta^+_x=\eta_x \xi ^*_x+\eta_y\eta ^*_x=\dfrac{\sin (\alpha -\beta ) (3 \sin (2 \alpha -\beta-\sin (2 \alpha -3 \beta )) (\cos 2 (\alpha -\beta )-3 \cos 2 \alpha-3 \cos 2 \beta )+5)}{16 \sin \alpha \sin ^2\beta}\\
+\eta^+_y=\eta _x \xi ^*_y+\eta_y\eta ^*_y=-\dfrac{(3 \sin (\alpha -2 \beta )-\sin (3 \alpha -2 \beta )) (3 \sin (2 \alpha -\beta )-\sin (2 \alpha -3 \beta ))}{8 \sin \alpha \sin\beta}-1
+\end{array}
+\end{equation}
+
+Легко проверить, что \eqref{GrindEQ_b_kh_8} выполняется и в этом случае, но уже с нижним знаком. Т.е. для асимметричного случая \eqref{GrindEQ_b_kh_9} выполняться уже не будет. В результате 
+\begin{equation} \label{eq:asym_4}
+E^+=\dfrac{f^+_{y^2}}{f^+_{x^2}}=\dfrac{\xi_y^{+2}}{\xi_x^{+2}-1}=\dfrac{16 \sin ^2\beta  \cos (\alpha -\beta )(3 \sin (\alpha -2 \beta )-\sin (3 \alpha -2 \beta ))}{(3 \sin (2 \alpha -\beta )-\sin (2 \alpha -3 \beta )) (3 (\cos 2 \alpha+\cos 2 \beta)-\cos 2 (\alpha -\beta )-5)}
+\end{equation}
+где подставляя для проверки $\beta=\pi-\alpha$ получим \eqref{GrindEQ_b_kh_14}. Но в отличие от симметричного случая $E^+$ может обращаться в нуль еще и при
+\begin{equation} \label{eq:asym_5}
+3 \sin (\alpha -2 \beta )-\sin (3 \alpha -2 \beta )=0
+\end{equation}
+%и 
+%\begin{equation}
+%\beta=\alpha+\pi/2
+%\end{equation}
+Для $E^{+*}$ в выражении \eqref{eq:asym_4} при этом в нуль обращается знаменатель. Откуда следует, что в окрестности стационарной точки $f^+(x,y)=x^2=C$, и $f^{+*}(x,y)=y^2=C$, что действительно и наблюдается (например, см. Рис.\ref{fig:phase_port_line12}).
+
+Если $\beta=\alpha+\pi/2$, то $E^+=0$ и это соответствует полностью интегрируемому случаю, где будут наблюдаться только вертикальные линии на обоих фазовых портретах (см.  Рис. \ref{fig:right_angle}).
+
+\begin{figure}[h!]
+  \centering
+  \begin{subfigure}[b]{0.4\linewidth}
+    \includegraphics[width=\linewidth]{phase_port_line1}
+%    \caption{Соответствует нижней стороне клина. Если точка попадает в область эллипса, то далее обязательно попадает на ту же сторону с неизменным значением $d$.}
+%    \label{fig:phase_port_line1}
+  \end{subfigure}
+  \quad\quad\quad\quad
+  \begin{subfigure}[b]{0.4\linewidth}
+    \includegraphics[width=\linewidth]{phase_port_line2}
+%    \caption{Соответствует верхней стороне клина. Квадратичная форма здесь представляет собой гиперболу.}
+%    \label{fig:phase_port_line2}
+  \end{subfigure}
+  \caption{Изображен фазовый портрет для углов $\alpha=70^{\circ}$, $\beta\approx 124.47^{\circ}$, удовлетворяющие \eqref{eq:asym_5}}
+  \label{fig:phase_port_line12}
+\end{figure}
+
+
+%Возвращаясь теперь к \eqref{GrindEQ_b_kh_7}, воспользовавшись \eqref{GrindEQ_b_kh_10} и полагая $f_{xy}=0$ получаем 
+%\begin{equation}\label{eq:asym_6}
+%f_{x^2} \xi _y^2+f_{y^2} \left(1-\xi _x^2\right)=0
+%\end{equation}
+%Приравнивая к нулю коэффициенты при $f$ получим условие для неустойчивой стационарной точки
+%\begin{equation} \label{eq:asym_7}
+%\xi_y=0, \xi_x^2=1
+%\end{equation}
+%В случае биллиарда в клине при $\alpha$ и $\beta$ удовлетворяющими \eqref{eq:asym_5} выполняются одновременно оба условия \eqref{eq:asym_7}, но при упрощении получается, что 
+%Найдем теперь значения углов, соответствующие дышащему хаосу в этом случае. Из общих соображений. Как мы уже отметили, глядя на первое уравнение из \eqref{GrindEQ_b_kh_7} коэффициент при $f_{xy}$ в нуль не обращается, однако в нуль могут теперь обращаться коэффициенты при $f_{x^2}$ и $f_{y^2}$. Подставим \eqref{GrindEQ_b_kh_10} в первое уравнение из  \eqref{GrindEQ_b_kh_7} сразу полагая $f_{xy}=0$ и упростим
+%\begin{equation}
+%\xi_y^2 f_{x^2}+(1-\xi_x^2)f_{y^2}=0
+%\end{equation}
+%
+%\begin{equation}
+%\xi_x^{+2}=1
+%\end{equation}
+
+Найдем теперь коэффициенты $f$ для кубических членов (т.е. для $\Delta x^3$, $\Delta x^2 \Delta y$ и т.д.) в случае верхнего знака из \eqref{GrindEQ_b_kh_10}. Аналогично тому как мы проделали для \eqref{GrindEQ_b_kh_7} получим систему линейных уравнений. Без ограничения общности для простоты полагаем $f_{x^2}=1$, а также $f_{xy}=0$ в общем случае.
+\begin{equation} \label{eq:third_1}
+\begin{cases}
+\frac{1}{6} f_{x^3} \xi _y^3-\frac{1}{2} f_{x^2 y}\xi _x \xi _y^2 +\frac{1}{2} f_{\text{xy}^2} \xi _x^2 \xi _y+\frac{1}{6} f_{y^3} \left(-\xi _x^3-1\right)-\frac{1}{2} f_{y^2} \xi _x \eta _{y^2}+\frac{1}{2} \xi _{y^2} \xi _y=0\\
+\frac{1}{2} f_{x^3} \xi _x \xi _y^2+\frac{1}{2}f_{x^2 y} \left(1-3 \xi _x^2\right) \xi _y +\frac{1}{2} f_{xy}^2 \left(3 \xi _x^3-2 \xi _x-1\right)+\\
+\quad\quad+f_{y^2} \left(\frac{\left(1-\xi _x^2\right) \eta _{y^2}}{2 \xi _y}-\xi _x \eta _{\text{xy}}\right)+f_{y^3}\frac{ \left(1-\xi _x^2\right) \xi _x^2}{2 \xi _y}+\frac{1}{2} \xi _x \xi _{y^2}+\xi _{\text{xy}} \xi _y = 0\\
+\frac{1}{2} f_{x^3} \xi _x^2 \xi _y+f_{y^2} \left(\frac{\left(1-\xi _x^2\right) \eta _{\text{xy}}}{\xi _y}-\frac{1}{2} \eta _{x^2} \xi _x\right)-\frac{1}{2}f_{x^2 y} \left(3 \xi _x^3-2 \xi _x+1\right) +\\
+\quad\quad+f_{xy^2}\frac{ \left(1-\xi _x^2\right) \left(1-3 \xi _x^2\right)}{2 \xi _y}-f_{y^3}\frac{ \left(1-\xi _x^2\right){}^2 \xi _x}{2 \xi _y^2}+\frac{\xi_y  \xi _{x^2}}{2}+\xi _x \xi _{\text{xy}}=0\\
+\frac{1}{6} f_{x^3} \left(\xi _x^3-1\right)+f_{y^2}\frac{ \eta _{x^2} \left(1-\xi _x^2\right)}{2 \xi _y}+f_{x^2 y}\frac{\xi _x^2 \left(1-\xi _x^2\right) }{2 \xi _y}+f_{xy^2}\frac{ \xi _x \left(1-\xi _x^2\right){}^2}{2 \xi _y^2}+f_{y^3}\frac{ \left(1-\xi _x^2\right){}^3}{6 \xi _y^3}+\frac{1}{2} \xi _x \xi _{x^2}=0
+\end{cases}
+\end{equation}
+
+
+где мы также воспользовались соотношениями с верхним знаком из \eqref{GrindEQ_b_kh_10}. Далее подставляя $f_{y^2}$ из \eqref{GrindEQ_b_kh_8} получаем систему 4-х неоднородных линейных уравнений. Ранг матрицы этой системы коэффициентов $f$ третьего порядка равен 2, поэтому, чтобы уравнения были совместными должно выполняться соотношение
+
+\begin{equation} \label{eq:third_2}
+\begin{array}{lr}
+\eta _{x^2}=\frac{\xi _y \xi _x \left(\xi _x+1\right) \left(2 \left(\xi _x-1\right) \xi _{xy}-\xi _y \xi _{x^2}\right)-\xi _{y^2} \left(\xi _x^2-1\right){}^2}{\xi _y^3},\\
+\eta _{y^2}=\frac{2 \eta _{xy} \xi _y^2+\left(\xi _x+1\right) \xi _{x^2} \xi _y^2+\left(\xi _x^2-1\right) \left(\xi _{y^2} \xi _x-2 \xi _y \xi _{xy}\right)}{\xi _y \left(\xi _x-1\right)}
+\end{array}
+\end{equation}
+
+А также мы должны положить два кубических коэффициента $f$ равными нулю. В случае отображения биллиарда в клине мы знаем, что $f(x,y)=f(x,-y)$, а потому должны приравнять коэффициенты при нечетных степенях по $y$, т.е. $f_{y^3}$ и $f_{x^2y}$. Производные  второго порядка в стационарной точке для отображения в симметричном случае будут такими
+
+\begin{equation} \label{eq:third_3}
+\begin{array}{lr}
+\xi _{x^2}=0,\\
+\xi _{\text{xy}}=0,\\
+\xi _{y^2}=2 \cos ^2\alpha  \cos 2 \alpha (\cos 2 \alpha-2),\\
+\eta _{x^2}=\frac{1}{2} \sin \alpha \cos ^3\alpha  (2-\cos 2 \alpha)^3,\\
+\eta _{xy}=\frac{1}{4} \cos ^2\alpha  (\cos 2 \alpha -2)^2 (\cos 4 \alpha-2 \cos 2 \alpha -1),\\
+\eta _{y^2}=\frac{1}{16} (\sin 6 \alpha -4 \sin 4 \alpha+ \sin 2 \alpha )(\cos 4 \alpha -2 \cos 2 \alpha -1)
+\end{array}
+\end{equation}
+Легко проверить, что \eqref{eq:third_2} действительно будет выполняться. 
+
+И далее находим
+\begin{equation} \label{eq:third_4}
+\begin{array}{lr}
+f_{x^3}=\frac{3 \eta _{x^2} \left(1-2 \xi _x^2\right) \xi _y^2-6 \xi _{x^2}\xi _y \xi _x^3 +6 \xi _x\left(\xi _x^2-1\right)  \left(\xi _x \xi _{\text{xy}}+\eta _{\text{xy}} \xi _y\right)}{\xi _y\left(\xi _x-1\right){}^2 \left(2 \xi _x+1\right) },\\
+f_{xy^2}=\frac{\xi _y \left(-\xi _y \left(\xi _x+1\right) \left(2 \left(\xi _x^3-1\right) \eta _{\text{xy}}-\left(2 \xi _x^3+1\right) \xi _{x^2}\right)+\xi _y^2\eta _{x^2} \xi _x \left(2 \xi _x^2+2 \xi _x-1\right) -2 \xi _x \xi _{xy}\left(\xi _x^4+\xi _x^3-\xi _x-1\right) \right)}{\left(\xi _x-1\right){}^3 \left(\xi _x+1\right){}^2 \left(2 \xi _x+1\right)}
+\end{array}
+\end{equation}
+
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=.4\linewidth]{3-hyperbolic.eps}\\
+  \caption{Фазовый портрет в районе стационарной симметричном в случае биллиарда в клине при $\alpha = \alpha^*_3$ из \eqref{GrindEQ_b_kh_17}} \label{3-hyperbolic}
+\end{figure}
+
+Теперь можем записать выражение для $f(x,y,\alpha)$ ограничиваясь 3-м порядком в  симметричном случае биллиарда в клине
+\begin{equation} \label{eq:third_5}
+f(x,y,\alpha)=x^2+\frac{ 4 \cos 2 \alpha }{\cos 2 \alpha-2}y^2+\frac{3}{2}\frac{\sin ^2\alpha \cos 2 \alpha(\cos 2 \alpha -2) }{2 \cos 2 \alpha -\cos 4 \alpha}x^3 +\frac{3}{2}  \cos 2 \alpha  \frac{2 \cos 2 \alpha -\cos 4 \alpha +1}{2 \cos 2 \alpha -\cos 4 \alpha }x y^2=C
+\end{equation}
+Как видим, одним из значений для \eqref{eq:third_4}, в которых знаменатель обращается в нуль  является $\xi_x=-1/2$ или $n=3$ из \eqref{GrindEQ_b_kh_18}.  В этом случае умножая  \eqref{eq:third_5} на $2\xi_x+1$ коэффициенты $f_{x^2}$ и $f_{y^2}$ должны обращаться в нуль. Далее подставляя $\alpha^*_3$ из \eqref{GrindEQ_b_kh_17} получим
+\begin{equation} \label{eq:third_6}
+f(x,y, \alpha^*_3)=\left(\sqrt{3}+3\right) x^3-4 \left(\sqrt{3}-1\right) x y^2=C
+\end{equation}
+Т.е. стационарная точка является гиперболической 3-го порядка, что можно наблюдать непосредственно на фазовом портрете (см. Рис. \ref{3-hyperbolic}).
+
+А теперь рассмотрим кубические коэффициенты в случае нижнего знака для \eqref{GrindEQ_b_kh_10}, что соответствует асимметричному случаю биллиарда в клине. Поступая аналогично предыдущему случаю получим систему линейных уравнений. Ранг матрицы для коэффициентов 3-го порядка уже будет равен 4-м. Опуская промежуточные вычисления получим следующее решение системы.
+\begin{equation} \label{eq:third_7}
+\begin{array}{lr}
+f_{x^3}^+=\frac{3 \left(\left(\xi _x-1\right) \left(\xi _x \xi _y \left(\xi _x \left(\xi _{x^2} \xi _y-2 \left(\xi _x+1\right) \xi _{\text{xy}}\right)+2 \left(\xi _x+1\right) \eta _{\text{xy}} \xi _y-\eta _{y^2}\left(\xi _x+1\right){}^2 \right)+\left(\xi _x-1\right) \left(\xi _x+1\right){}^3 \xi _{y^2}\right)+\eta _{x^2} \left(-\xi _x^2+\xi _x+1\right) \xi _y^3\right)}{2 \left(\xi _x-1\right) \left(2 \xi _x+1\right) \xi _y^2},\\
+f_{x^2y}^+=\\
+\frac{\left(\xi _x^2+\xi _x+1\right) \left(\xi _x \xi _{x^2} \xi _y^2+\xi _{x^2} \xi _y^2-2 \left(\xi _x^2-1\right) \xi _{\text{xy}} \xi _y\right)-\eta _{x^2} \xi _x^2 \xi _y^3-2 \eta _{x^2} \xi _x \xi _y^3+\left(\xi _x^2-1\right) \left(2 \xi _x \eta _{\text{xy}} \xi _y^2-\xi _x^2 \eta _{y^2} \xi _y+\xi _y \left(2 \eta _{\text{xy}} \xi _y+\eta _{y^2}\right)\right)+\xi _x \left(\xi _x^2-1\right){}^2 \xi _{y^2}}{2 \left(1-\xi _x^2\right) \left(2 \xi _x+1\right) \xi _y},\\
+f_{xy^2}^+=\frac{\xi _x \xi _y \left(\eta _{x^2} \xi _y^2+2 \xi _x^2 \xi _{\text{xy}}\right)+\left(1-\xi _x^2\right) \left(\xi _{x^2} \xi _y^2+\xi _x \left(\xi _x+2\right) \xi _{y^2}\right)+\left(\xi _x^2+\xi _x+1\right) \left(\left(\xi _x+1\right) \eta _{y^2} \xi _y-2 \eta _{\text{xy}} \xi _y^2\right)-2 \left(-\xi _x^2+\xi _x+1\right) \xi _{\text{xy}} \xi _y}{2 \left(\xi _x^2-1\right) \left(2 \xi _x+1\right)},\\
+f_{y^3}^+=\frac{3 \left(\xi _x^2-1\right) \left(\xi _x^2-\xi _x-1\right) \xi _y \xi _{y^2}-3 \xi _y^2 \left(-\xi _x \xi _y \left(\xi _{x^2} \xi _x+\xi _{x^2}+2 \xi _x \eta _{\text{xy}}\right)+\eta _{x^2} \left(\xi _x+1\right) \xi _y^2+2 \left(\xi _x^2-1\right) \xi _x \xi _{\text{xy}}+\left(\xi _x-1\right) \xi _x^2 \eta _{y^2}\right)}{2 \left(\xi _x-1\right){}^2 \left(\xi _x+1\right) \left(2 \xi _x+1\right)}
+\end{array}
+\end{equation}
+
+Как видим, и в этом случае значение $\xi_x^+=-\frac{1}{2}$ является особым как и в случае верхнего знака, что подтверждает фазовый портрет (см. Рис. \ref{fig:3-hyperbolic-asym})
+%Можно предположить, что соотношение $\xi_x=\cos \frac{2 \pi }{n}$ может работать и в общем случае. 
+
+\begin{figure}[h!]
+  \centering
+  \begin{subfigure}[b]{0.4\linewidth}
+    \includegraphics[width=\linewidth]{3-hyperbolic-asym1}
+%    \caption{Соответствует нижней стороне клина. Если точка попадает в область эллипса, то далее обязательно попадает на ту же сторону с неизменным значением $d$.}
+%    \label{fig:phase_port_line1}
+  \end{subfigure}
+  \quad\quad\quad\quad
+  \begin{subfigure}[b]{0.4\linewidth}
+    \includegraphics[width=\linewidth]{3-hyperbolic-asym2}
+%    \caption{Соответствует верхней стороне клина. Квадратичная форма здесь представляет собой гиперболу.}
+%    \label{fig:phase_port_line2}
+  \end{subfigure}
+  \caption{Изображена пара фазовых портретов для случая асимметричного биллиарда в клине для углов $\alpha=60^{\circ}$ и $\beta=94.43^{\circ}$, удовлетворяющих $\xi_x^+(\alpha,\beta)=-\frac{1}{2}$ из \eqref{eq:asym_3}}
+  \label{fig:3-hyperbolic-asym}
+\end{figure}
+Т.е. закономерность \eqref{GrindEQ_b_kh_18} и в асимметричном случае для $n=3$ тоже будет выполняться. Откуда можно утверждать, что явление дышащего хаоса
+% (возможно, не в полной мере как для симметричного)
+  имеет место и для асимметричного случая.
+
+Этот метод неопределенных коэффициентов можно расширить и на стационарные циклы любого порядка (правда, и сложность вычислений при этом растет). Можно аналитически находить границы ламинарных областей и как следствие вычислять показатель Ляпунова в хаотической области, поскольку он прямо зависит от соотношения площадей хаотической и ламинарной областей. Также можно констатировать, что соотношения \eqref{GrindEQ_b_kh_8}, \eqref{GrindEQ_b_kh_10}, \eqref{eq:third_2}, \eqref{eq:third_4}, \eqref{eq:third_7} должны работать в общем случае для Гамильтоновых систем.
+
+\section{Выводы}
+		Получено однозначное отображение для биллиардов в клине с постоянным полем для любых углов наклона. Поэтому может использоваться не только для биллиарда в клине, а и фактически для любых многоугольников. Т.е. каждая плоская многоугольная фигура разбивается на участки в форме плоских клиньев, и для каждого из клиньев мы можем задать углы, соответствующие движению внутри клина. 
+		
+	Мы также нашли сродство между биллиардом в окружности без поля с биллиардом на плоскости с полем. В этом случае отображения фактически являются одинаковыми. 
+		
+	Также были исследованы с  помощью метода неопределенных коэффициентов оба типа биллиардов (симметричный и асимметричный) в стационарных точках. Было показано на примерах до 3-го порядка малости, что явление дышащего хаоса также присутствует и в асимметричном случае. Хотя и есть некоторые отличия в характере расходимостей в гиперболических точках.	Была показана возможность, использовать этот метод для нахождения границы ламинарной области в аналитическом виде и как следствие находить показатель Ляпунова в хаотической области биллиардов. Причем и в общем случае отображений в Гамильтоновых системах.
+         
+%(на Рис.\ref{image12} приведен пример для треугольника).
+
+%\begin{figure}[ht]
+%  \centering
+%  \includegraphics[width=95.7mm, height=69.9mm, viewport=3mm 4mm 205mm 292mm]{image12}\\
+%  \caption{На рисунке через +/- отмечены знаки углов для отображения \eqref{GrindEQ__25_} в различных клиньях треугольника. В таком типе треугольника области определения для каждого из клиньев не пересекаются}\label{image12}
+%\end{figure}
+
+% На Рис.\ref{image12} через ${\raise0.7ex\hbox{$ + $}\!\mathord{\left/ {\vphantom {+ -}} \right. \kern-\nulldelimiterspace}\!\lower0.7ex\hbox{$ - $}}$ изображены знаки углов для отображения \eqref{GrindEQ__29_} в различных клиньях треугольника.
+%При этом возможна проблема пересечения клиньев. Т.е. могут появиться участки области определения фокусов, которые принадлежат более чем одному клину. Тогда выбор клина для следующего отображения будет уже не таким тривиальным. Но эту задачу еще предстоит решить. Однако уже сейчас можно констатировать, что описанный подход позволяет нам конструировать отображение для любых многоугольных плоских фигур, в том числе и невыпуклых.
+%
+%Так же весьма интересна найденная связь между бильярдами типа $F$ и $C$. И хотя пока только для элементарного случая наклонной поверхности, вполне вероятно, что связь может быть на много глубже.
+
+\begin{thebibliography}{31}
+\bibitem{Lehtihet1986} Lehtihet, H.E. and Miller, B.N., Numerical study of a billiard in a gravitational field, Physica D: Nonlinear Phenomena, v.21, 1, p.93--104, 1986.
+
+\bibitem{Richter1990} P H Richter and H -J Scholz and A Wittek, A breathing chaos, Nonlinearity, v.3, 1, p.45--67, 1990.
+
+\bibitem{Sepulchre2003} R. Sepulchre and M. Gerard, Stabilization of periodic orbits in a wedge billiard, 42nd IEEE International Conference on Decision and Control (IEEE Cat. No.03CH37475), v.2, p.1568-1573, 2003.
+
+\bibitem{Yanovskii2013} Yanovsky, V.V. and Tur, A.V. and Maslovsky, Yu.N., A charged composite particle in a constant electric field, Theoretical and Mathematical Physics, v.175, 2, p.655--680, 2013.
+
+%\bibitem{}
+
+%\bibitem{}
+
+%\bibitem{}
+
+%\bibitem{}
+
+%\bibitem{}
+
+%\bibitem{}
+
+%\bibitem{}
+
+%\bibitem{}
+
+%\bibitem{}
+\end{thebibliography}
+\end{document}

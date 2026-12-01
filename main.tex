@@ -19,6 +19,13 @@
 %\bibliographystyle{ugost2003}
 %\bibliographystyle{abbrv}
 
+%\newcommand{\colvec}[2][.8]{
+%  \scalebox{#1}{
+%    \renewcommand{\arraystretch}{.8}
+%    $\begin{bmatrix}#2\end{bmatrix}$
+%      }
+%}
+
 \sloppy
 
 \topmargin =-10mm \textwidth =170mm \textheight =230mm
@@ -164,7 +171,7 @@
 \label{image8}
 \end{figure}
 
-Траектория частицы на наклонной стороне не имеет зацикливаний (здесь мы предполагаем, что частица падает сверху на стенку). Поэтому, если мы возьмем в качестве начальной ветвь $f^{-} $ , то при дальнейшей эволюции ее знак уже не меняется (иначе было бы зацикливание). Для $f^{+} $ситуация несколько иная. На участке $\tilde{Y}>4d\sin ^{2} \, \alpha $ при эволюции, по той же причине, что и выше, мы также должны брать $f^{+} $. Поскольку, при этом будет выполняться условие $\bar{\tilde{Y}}<\tilde{Y}$, то в какой-то момент выполнится условие $\bar{\tilde{Y}}_{n} \le 4d\sin ^{2} \, \alpha $. И если мы не изменим знак отображения, то произойдет указанное раннее зацикливание $f^{+} \circ f^{+} =1$, чего не должно быть. Поэтому далее мы должны изменить знак отображения и его эволюция пойдет по предыдущему «минусовому» сценарию. Иными словами, эволюция траектории всегда идет в направлении стрелок как показано на Рис.\ref{image8}.
+Траектория частицы на наклонной стороне не имеет зацикливаний (здесь мы предполагаем, что частица падает сверху на стенку). Поэтому, если мы возьмем в качестве начальной ветвь $f^{-} $ , то при дальнейшей эволюции ее знак уже не меняется (иначе было бы зацикливание). Для $f^{+}$ ситуация несколько иная. На участке $\tilde{Y}>4d\sin ^{2} \, \alpha $ при эволюции, по той же причине, что и выше, мы также должны брать $f^{+} $. Поскольку, при этом будет выполняться условие $\bar{\tilde{Y}}<\tilde{Y}$, то в какой-то момент выполнится условие $\bar{\tilde{Y}}_{n} \le 4d\sin ^{2} \, \alpha $. И если мы не изменим знак отображения, то произойдет указанное раннее зацикливание $f^{+} \circ f^{+} =1$, чего не должно быть. Поэтому далее мы должны изменить знак отображения и его эволюция пойдет по предыдущему «минусовому» сценарию. Иными словами, эволюция траектории всегда идет в направлении стрелок как показано на Рис.\ref{image8}.
 
 Парабола, состоящая из ветвей $f^{\pm } $ может быть параметризована следующим образом.
 
@@ -633,7 +640,7 @@ A{\left( {\left( {d - {d_0}} \right)\cos \left( {\alpha  - \beta } \right) + \le
 \section{Дышащий хаос}
 
 %Рассмотрим явление дышащего хаоса, которое было описано в статье [?] в симметричном случае для случая асимметричного клина.
-Рассмотрим теперь фазовый портрет вблизи стационарной точки $(x_0,y_0)$ в общем случае двумерного отображения. Предположим, что все точки траектории должны лежать на некоей гладкой кривой, заданной в неявном виде $f(x,y)=const$, где $f(x_0,y_0)=0$. Пусть отображение задается следующим образом и не меняется при итерациях в простейшем случае (соответствует симметричному случаю биллиарда в клине):
+Рассмотрим теперь фазовый портрет вблизи стационарной точки $(x_0,y_0)$ в общем случае двумерного отображения. Предположим, что все точки траектории должны лежать на некоей гладкой кривой, заданной в неявном виде $f(x,y)=const$, где $f(x_0,y_0)=0$, что по сути  соответствует общему случаю Гамильтоновых систем. Пусть отображение задается следующим образом и не меняется при итерациях в простейшем случае (соответствует симметричному случаю биллиарда в клине):
 
 \begin{equation} \label{GrindEQ_b_kh_1} \left(
 \begin{array}{c}
@@ -700,14 +707,14 @@ f_x \xi_y+f_y(\eta_y-1)=0
 \end{cases}
 \end{equation}
 В общем случае эта система имеет только тривиальные решения $f_x=f_y=0$ и потому в дальнейшем мы линейные члены для функции $f$ считаем нулевыми. Исключением будет лишь если определитель из коэффициентов при $f_x$ и $f_y$ будут равным нулю. В случае биллиарда в клине это условие  выполняется при $\alpha=\pi/4$ в симметричном случае. Таким образом, первыми ненулевыми степенями можно считать квадратичные. 
-	Воспользуемся тем же методом приравнивания нулю коэффициентов при разложении в \eqref{GrindEQ_b_kh_5} теперь для квадратичных членов. Получим уже систему трех линейных однородных уравнений с тремя неизвестными (т.е. для каждого из $\Delta x^2$, $\Delta x\Delta y$ и $\Delta y^2$)
+	Воспользуемся тем же методом приравнивания нулю коэффициентов при разложении в \eqref{GrindEQ_b_kh_5}  для квадратичных членов. Получим уже систему трех линейных однородных уравнений с тремя неизвестными (т.е. для каждого из $\Delta x^2$, $\Delta x\Delta y$ и $\Delta y^2$)
 \begin{equation} \label{GrindEQ_b_kh_7}
-\begin{cases} \frac{1}{2} (\xi _x^2-1)f_{x^2}+\eta_x \xi_x f_{xy}+\frac{1}{2}\eta _x^2 f_{y^2}=0\\
-\frac{1}{2} \xi _y^2 f_{x^2} + \eta_y \xi_y f_{xy}+\frac{1}{2}(\eta _y^2-1)f_{y^2}=0 \\
+\begin{cases} \dfrac{1}{2} (\xi _x^2-1)f_{x^2}+\eta_x \xi_x f_{xy}+\dfrac{1}{2}\eta _x^2 f_{y^2}=0\\
+\dfrac{1}{2} \xi _y^2 f_{x^2} + \eta_y \xi_y f_{xy}+\dfrac{1}{2}(\eta _y^2-1)f_{y^2}=0 \\
 \xi_x \xi_y f_{x^2}+(\xi_x \eta_y+\eta_x \xi_y-1)f_{xy}+\eta_x \eta_y f_{y^2} =0
 \end{cases}
 \end{equation}
-Поскольку линейные члены отсутствуют, то вторых производных для отображений $\xi$ и $\eta$ здесь не будет. Из общих соображений понятно, что в общем случае всегда можно через поворот перейти в систему координат, при которой $f_{xy}$ будет равен нулю. Тогда у нас останется три уравнения с двумя неизвестными ($f_{x^2}$, $f_{y^2}$)и для нетривиальных решений ранг матрицы системы должен быть равен единице. Таким образом, для нетривиальных решений квадратичной формы должны всегда выполняться следующие соотношения для первых производных отображения в стационарной точке:
+Поскольку линейные члены отсутствуют, то вторых производных для отображений $\xi$ и $\eta$ здесь не будет. Из общих соображений понятно, что в общем случае всегда можно через поворот перейти в систему координат, при которой $f_{xy}=0$. Тогда у нас останется три уравнения с двумя неизвестными ($f_{x^2}$, $f_{y^2}$) и для нетривиальных решений ранг матрицы системы должен быть равен единице. Таким образом, для нетривиальных решений квадратичной формы должны всегда выполняться следующие соотношения для первых производных отображения в стационарной точке:
 \begin{equation} \label{GrindEQ_b_kh_8}
 \frac{f_{y^2}}{f_{x^2}}=\frac{1-\xi _x^2}{\eta_x^2}=\frac{\xi_y^2}{1-\eta_y^2}=-\frac{\xi_x \xi_y}{\eta_x \eta_y}
 \end{equation}
@@ -715,7 +722,7 @@ f_x \xi_y+f_y(\eta_y-1)=0
 \begin{equation} \label{GrindEQ_b_kh_10}
 \eta _x= \pm\frac{1-\xi _x^2}{\xi _y},\eta_y= \mp\xi_x
 \end{equation}
-Однако, если при определенных параметрах коэффициент при $f_{xy}$ оказывается равным нулю то мы будем иметь иную ситуацию. В этом случае будет $f_{xy}\neq0$, а $f_{x^2}=f_{y^2}=0$ и точка будет гиперболической (т.е. $f(x,y)=xy=const$).
+Однако, если при определенных параметрах коэффициент при $f_{xy}$ оказывается равным нулю, то мы будем иметь другую ситуацию. В этом случае будет $f_{xy}\neq0$, а $f_{x^2}=f_{y^2}=0$ и точка будет гиперболической (т.е. $f(x,y)=xy=const$).
 Это должно выполняться при таком условии исходя из \eqref{GrindEQ_b_kh_7}:
 %Откуда теперь можем записать и коэффициенты при $f_{xy}$ из \eqref{GrindEQ_b_kh_7} подставляя \eqref{GrindEQ_b_kh_10}
 %Однако, если при определенных параметрах коэффициент при $f_{xy}$ оказывается равным нулю, т.е.
@@ -723,13 +730,13 @@ f_x \xi_y+f_y(\eta_y-1)=0
 0=\eta_x \xi_x=\eta _y \xi _y=\xi _x \eta_y+\eta_x \xi_y-1
 \end{equation}
 подставляя значения $\eta_x$, $\eta_y$ с верхним знаком из \eqref{GrindEQ_b_kh_10} в \eqref{GrindEQ_b_kh_7} получаем
-\begin{equation}
+\begin{equation} \label{GrindEQ_b_kh_9_1}
 \left\{\xi _x \eta _y+\eta _x \xi _y-1,\eta _y \xi _y,\eta _x \xi _x\right\}\rightarrow\left\{-2 \xi _x^2,-\xi _x \xi _y,\xi _x\frac{1-\xi _x^2}{\xi _y}\right\}
 \end{equation}
 откуда вытекает условие для выполнения \eqref{GrindEQ_b_kh_9}
 \begin{equation}
 \xi _x=0
-\end{equation}
+\end{equation} \label{GrindEQ_b_kh_9_2}
 Если мы подставим решение из \eqref{GrindEQ_b_kh_10} с нижним знаком, то получим
 \begin{equation}
 \left\{\xi _x \eta _y+\eta _x \xi _y-1,\eta _y \xi _y,\eta _x \xi _x\right\}\rightarrow\left\{2 \left(\xi _x^2-1\right),\xi _x \xi _y,\frac{\xi _x \left(\xi _x^2-1\right)}{\xi _y}\right\}
@@ -740,8 +747,8 @@ f_x \xi_y+f_y(\eta_y-1)=0
 Теперь перейдем непосредственно к рассмотрению биллиарда в клине. Сначала рассмотрим симметричный клин при $\beta = \pi-\alpha$ и $0<\alpha<\pi/2$. Тогда отображение из \eqref{GrindEQ__24_}, \eqref{GrindEQ__25_} примет вид:
 \begin{equation} \label{GrindEQ_b_kh_11}
 \begin{array}{c}
- D(d,\tau,\alpha)=\frac{2\cos 2 \alpha  \left(d-(\tau  \cos \alpha-d \sin\alpha)^2\right)}{d }-d+2, \\
- T(d,\tau ,\alpha )=D(d,\tau,\alpha)\tg \alpha +\sqrt{\frac{D(d,\tau,\alpha)}{d}} (\tau -d \tg \alpha) \\
+ D(d,\tau,\alpha)=\dfrac{2\cos 2 \alpha  \left(d-(\tau  \cos \alpha-d \sin\alpha)^2\right)}{d }-d+2, \\
+ T(d,\tau ,\alpha )=D(d,\tau,\alpha)\tg \alpha +(\tau -d \tg \alpha)\sqrt{\dfrac{D(d,\tau,\alpha)}{d}}  \\
 \end{array}
 %D(d,\tau,\alpha)=\frac{2\cos 2 \alpha  \left(d-(\tau  \cos \alpha-d \sin\alpha)^2\right)}{d }-d+2, T(d,\tau ,\alpha )=D(d,\tau,\alpha)\tg \alpha +\sqrt{\frac{D(d,\tau,\alpha)}{d}} (\tau -d \tg \alpha)
 \end{equation}
@@ -754,29 +761,278 @@ f_x \xi_y+f_y(\eta_y-1)=0
 \begin{equation} \label{GrindEQ_b_kh_13}
 (x_0,y_0)=\left(\dfrac{2}{2-\cos 2\alpha},0\right)
 \end{equation}
-Вычислим первые производные для \eqref{GrindEQ_b_kh_11} в этой точке. Легко проверить, что условие  
+Вычислим первые производные для \eqref{GrindEQ_b_kh_11} в этой точке.
 %Вычисляя первые производные в этой точке для \eqref{GrindEQ_b_kh_11}
 \begin{equation}
 \begin{array}{lr}
 \xi _x=-\sin ^2 2 \alpha-\cos 2 \alpha, \\
 \xi _y=\sin 4\alpha, \\
-\eta _x=\frac{1}{2} \sin 2 \alpha (\cos 2 \alpha-2), \\
+\eta _x=\dfrac{1}{2} \sin 2 \alpha (\cos 2 \alpha-2), \\
 \eta _y=\sin ^2 2 \alpha+\cos 2\alpha
 \end{array}
 \end{equation}
+ Легко проверить, что в этом случае соотношения \eqref{GrindEQ_b_kh_10} выполняются с верхним знаком. Из \eqref{GrindEQ_b_kh_8} находим отношение диагональных коэффициентов квадратичной формы:
 % \eqref{GrindEQ_b_kh_12} получим из \eqref{GrindEQ_b_kh_8}:
+
 \begin{equation} \label{GrindEQ_b_kh_14}
-E=\frac{f_{y^2}}{f_{x^2}}=\frac{4\cos 2\alpha}{\cos 2\alpha-2}
+E=\dfrac{f_{y^2}}{f_{x^2}}=\dfrac{4\cos 2\alpha}{\cos 2\alpha-2}
 \end{equation}
-Откуда видно, что при $0<\alpha<\pi/4$ имеем $E<0$ и квадратичная форма является гиперболической, а при $\pi/4<\alpha<\pi/2$ -- эллипс, поскольку уже $E>0$. И действительно , в области до $0<\alpha<\pi/4$ наблюдается полный хаос и стационарная точка является гиперболической.
+Видно, что при $0<\alpha<\pi/4$ имеем $E<0$ и квадратичная форма является гиперболической, а при $\pi/4<\alpha<\pi/2$ -- эллипс, поскольку $E>0$. И действительно, в области до $0<\alpha<\pi/4$ наблюдается полный хаос и стационарная точка является гиперболической.
 
 Что касается углов больше $45^{\circ}$, то все точки одной траектории вблизи стационарной точки лежат на эллипсах с соответствующими эксцентриситетами согласно \eqref{GrindEQ_b_kh_14}. Кроме случаев, которые обсудим далее.
 
+Поскольку соотношение \eqref{GrindEQ_b_kh_10} выполняется с верхним знаком, то условием $f_{xy}\neq0$ будет \eqref{GrindEQ_b_kh_9_2}. Т.е. значение угла определяется уравнением
 
+\begin{equation} \label{GrindEQ_b_kh_15}
+\xi _x=-\sin ^2 2 \alpha-\cos 2 \alpha=0
+\end{equation}
+делая замену $t=\cos2\alpha$ и подставляя в \eqref{GrindEQ_b_kh_15} получим уравнение золотого сечения $t^2-t+1=0$. Т.е. 
+\begin{equation} \label{GrindEQ_b_kh_16}
+\cos2\alpha^{*}=-\dfrac{1}{\phi}=\dfrac{1-\sqrt{5}}{2}
+\end{equation}
+где $\phi$ - золотое сечение (значение $\cos2\alpha=\phi>1$ отбрасываем). 
+В статье \cite{Richter1990} вычисляются значения углов симметричного клина, при которых появляются локальные максимумы показателя Ляпунова, соответствующие явлению дышащего хаоса. Значения этих углов в наших обозначениях будут 
+\begin{equation} \label{GrindEQ_b_kh_17}
+\cos2\alpha^{*}_{n}=\dfrac{1}{2}-\dfrac{1}{2}\sqrt{5+4\cos\dfrac{2\pi}{n}}
+\end{equation}
+Найденное нами значение из \eqref{GrindEQ_b_kh_16} соответствует $\alpha^*=\alpha^*_4$. Отметим, что все значения $\alpha^*_n$ можно найти из уравнения золотого сечения только приравнивая левую сторону не нулю, а $\cos\dfrac{2\pi}{n}$. Т.е.
+\begin{equation}\label{GrindEQ_b_kh_18}
+	\xi_x=\cos ^2 2\alpha^*-\cos 2\alpha^*-1=\cos \frac{2 \pi }{n}
+\end{equation}
+Зная все это, можно предположить, что гиперболические точки соответствующие \eqref{GrindEQ_b_kh_17} должны появляться в более высоких степенях разложения $f$ аналогично тому как мы нашли для второго порядка.
+
+%***********Далее закомментированное нуждается в дальнейшем изучении для 3-го и высших порядков***********
+%Найдем теперь уравнения для коэффициентов $f$ 3-го прядка. Воспользовавшись разложением  \eqref{GrindEQ_b_kh_5} и \eqref{GrindEQ_b_kh_10} с верхним знаком. После упрощения получим два однородных независимых уравнения:
+%\begin{equation} \label{GrindEQ_b_kh_19}
+%\begin{cases}
+%-\frac{ \left(2 \xi _x+1\right) \xi _y^3}{\left(1-\xi _x\right) \left(\xi _x+1\right){}^3}f_{x^3}+\frac{3 \xi _x \xi _y^2}{\left(1-\xi _x\right) \left(\xi _x+1\right){}^2}f_{x^2y}+f_{y^3}=0 \\
+%-\frac{\xi _x \xi _y^2}{\left(1-\xi _x\right) \left(\xi _x+1\right){}^2}f_{x^3}-\frac{\left(1-2 \xi _x\right) \xi _y}{1-\xi _x^2}f_{x^2y}+f_{\text{xy}^2}=0
+%\end{cases}
+%\end{equation}
+%Следует отметить, что в эти уравнения не вошли вторые производные $\xi$ и $\eta$. Т.е. коэффициенты для $f$ 3-го порядка (как и для более высокого порядка) зависят только от производных 1-го порядка. Это существенно упрощает расчеты и позволяет легко находить уравнения и для более высоких порядков. Например, для 4-го порядка
+%\begin{equation} \label{GrindEQ_b_kh_20}
+%\begin{cases}
+%-\frac{ \left(3 \xi _x^2-1\right) \xi _y^4}{\left(\xi _x^2-1\right){}^3}f_{x^4}-\frac{6 \xi _x^2 \xi _y^2 }{\left(\xi _x^2-1\right){}^2}f_{x^2 y^2}+\frac{4 \xi _x \left(2 \xi _x^2-1\right) \xi _y^3}{\left(\xi _x^2-1\right){}^3}f_{yx^3}+f_{y^4}=0 \\
+%-\frac{ \xi _x \xi _y^3}{\left(\xi _x^2-1\right){}^2}f_{x^4}-\frac{3 \xi _x \xi _y }{\xi _x^2-1}f_{x^2 y^2}+f_{x y^3}+\frac{\left(3 \xi _x^2-1\right) \xi _y^2}{\left(\xi _x^2-1\right){}^2}f_{yx^3}=0
+%\end{cases}
+%\end{equation}
+%и для 5-го
+%\begin{equation} \label{GrindEQ_b_kh_21}
+%\begin{cases}
+%\frac{ \left(-6 \xi _x^3-2 \xi _x^2+2 \xi _x+1\right) \xi _y^5}{\left(\xi _x-1\right){}^3 \left(\xi _x+1\right){}^5}f_{x^5}+\frac{5 \xi _x \left(3 \xi _x^2-\xi _x-1\right) \xi _y^4 }{\left(\xi _x-1\right){}^3 \left(\xi _x+1\right){}^4}f_{x^4 y}-\frac{10 \xi _x^2 \xi _y^3 }{\left(\xi _x-1\right){}^2 \left(\xi _x+1\right){}^3}f_{x^3 y^2}+f_{y^5}=0 \\
+%\frac{\xi _x \left(-3 \xi _x^2+\xi _x+1\right) \xi _y^4}{\left(\xi _x-1\right){}^3 \left(\xi _x+1\right){}^4}f_{x^5} +\frac{\left(8 \xi _x^3-8 \xi _x^2+1\right) \xi _y^3 }{\left(\xi _x^2-1\right){}^3}f_{x^4 y}+\frac{2 \xi _x \left(2-3 \xi _x\right) \xi _y^2 }{\left(\xi _x^2-1\right){}^2}f_{x^3 y^2}+f_{x y^4}=0 \\
+%-\frac{f_{x^5} \xi _x^2 \xi _y^3}{\left(\xi _x-1\right){}^2 \left(\xi _x+1\right){}^3}f_{x^5}+\frac{\xi _x \left(3 \xi _x-2\right) \xi _y^2 }{\left(\xi _x^2-1\right){}^2}f_{x^4 y}+\frac{\left(1-3 \xi _x\right) \xi _y }{\xi _x^2-1}f_{x^3 y^2}+f_{x^2 y^3}=0
+%\end{cases}
+%\end{equation}
+%******************************************
+
+Рассмотрим теперь асимметричный случай биллиарда в клине при $\beta\neq\pi-\alpha$, где $0<\alpha<\beta<\pi$. Аналогично переобозначим $(D(\alpha,\beta),T(\alpha,\beta))\rightarrow (\xi,\eta)$ и с переставленными параметрами $(D(\beta,\alpha),T(\beta,\alpha))\rightarrow (\xi^*,\eta^*)$ . Стационарные точки для каждой из сторон определяем как
+\begin{equation} \label{eq:asym_1}
+ \left(
+\begin{array}{c}
+ x_0^* \\
+ y_0^* \\
+\end{array}
+\right)=\left(
+\begin{array}{c}
+ \xi (x_0,y_0) \\
+ \eta (x_0,y_0) \\
+\end{array}
+\right),
+ \left(
+\begin{array}{c}
+ x_0 \\
+ y_0 \\
+\end{array}
+\right)=\left(
+\begin{array}{c}
+ \xi^* (x_0^*,y_0^*) \\
+ \eta^* (x_0^*,y_0^*) \\
+\end{array}
+\right)
+%(x_0^*,y_0^*)=(\xi(x_0,y_0),\eta(x_0,y_0)),(x_0,y_0)=(\xi(x_0^*,y_0^*),\eta(x_0^*,y_0^*))
+\end{equation}
+
+Обозначим суперпозицию отображений как $(\xi^+, \eta^+)=(\xi\circ\xi^*,\eta\circ\eta^*)$. В результате мы получим некое "суперотображение", где будет выполняться \eqref{GrindEQ_b_kh_1} и \eqref{GrindEQ_b_kh_2}. И вообще говоря для цикла любой кратности можно построить такое "суперотображение". Тогда для него применима логика описанная выше.
+
+Вычислим значение стационарной точки для этого "суперотображения"
+\begin{equation}\label{eq:asym_2}
+\left(
+\begin{array}{c}
+ x_0 \\
+ y_0 \\
+\end{array}
+\right)=\left(
+\begin{array}{c}
+ \dfrac{8 \sin ^2\beta}{\cos 2 (\alpha -\beta )-3 (\cos 2 \alpha+\cos 2 \beta)+5} \\
+ 0 \\
+\end{array}
+\right)
+ \end{equation} 
+и первые производные в ней
+\begin{equation} \label{eq:asym_3}
+\begin{array}{lr}
+\xi^+_x=\xi _x \xi ^*_x+\xi _y\eta ^*_x=-\dfrac{\left( 3 \sin (\alpha -2 \beta )-\sin (3 \alpha -2 \beta )\right)  \left( 3 \sin (2 \alpha -\beta )-\sin (2 \alpha -3 \beta )\right) }{8 \sin \alpha \sin \beta}-1 \\
+\xi^+_y=\xi _x \xi ^*_y+\xi _y\eta ^*_y=\dfrac{(3 \sin (\alpha -2 \beta )-\sin (3 \alpha -2 \beta )) \sin (\alpha -\beta ) \cos (\alpha -\beta )}{\sin \alpha} \\
+\eta^+_x=\eta_x \xi ^*_x+\eta_y\eta ^*_x=\dfrac{\sin (\alpha -\beta ) (3 \sin (2 \alpha -\beta-\sin (2 \alpha -3 \beta )) (\cos 2 (\alpha -\beta )-3 \cos 2 \alpha-3 \cos 2 \beta )+5)}{16 \sin \alpha \sin ^2\beta}\\
+\eta^+_y=\eta _x \xi ^*_y+\eta_y\eta ^*_y=-\dfrac{(3 \sin (\alpha -2 \beta )-\sin (3 \alpha -2 \beta )) (3 \sin (2 \alpha -\beta )-\sin (2 \alpha -3 \beta ))}{8 \sin \alpha \sin\beta}-1
+\end{array}
+\end{equation}
+
+Легко проверить, что \eqref{GrindEQ_b_kh_8} выполняется и в этом случае, но уже с нижним знаком. Т.е. для асимметричного случая \eqref{GrindEQ_b_kh_9} выполняться уже не будет. В результате 
+\begin{equation} \label{eq:asym_4}
+E^+=\dfrac{f^+_{y^2}}{f^+_{x^2}}=\dfrac{\xi_y^{+2}}{\xi_x^{+2}-1}=\dfrac{16 \sin ^2\beta  \cos (\alpha -\beta )(3 \sin (\alpha -2 \beta )-\sin (3 \alpha -2 \beta ))}{(3 \sin (2 \alpha -\beta )-\sin (2 \alpha -3 \beta )) (3 (\cos 2 \alpha+\cos 2 \beta)-\cos 2 (\alpha -\beta )-5)}
+\end{equation}
+где подставляя для проверки $\beta=\pi-\alpha$ получим \eqref{GrindEQ_b_kh_14}. Но в отличие от симметричного случая $E^+$ может обращаться в нуль еще и при
+\begin{equation} \label{eq:asym_5}
+3 \sin (\alpha -2 \beta )-\sin (3 \alpha -2 \beta )=0
+\end{equation}
+%и 
+%\begin{equation}
+%\beta=\alpha+\pi/2
+%\end{equation}
+Для $E^{+*}$ в выражении \eqref{eq:asym_4} при этом в нуль обращается знаменатель. Откуда следует, что в окрестности стационарной точки $f^+(x,y)=x^2=C$, и $f^{+*}(x,y)=y^2=C$, что действительно и наблюдается (например, см. Рис.\ref{fig:phase_port_line12}).
+
+Если $\beta=\alpha+\pi/2$, то $E^+=0$ и это соответствует полностью интегрируемому случаю, где будут наблюдаться только вертикальные линии на обоих фазовых портретах (см.  Рис. \ref{fig:right_angle}).
+
+\begin{figure}[h!]
+  \centering
+  \begin{subfigure}[b]{0.4\linewidth}
+    \includegraphics[width=\linewidth]{phase_port_line1}
+%    \caption{Соответствует нижней стороне клина. Если точка попадает в область эллипса, то далее обязательно попадает на ту же сторону с неизменным значением $d$.}
+%    \label{fig:phase_port_line1}
+  \end{subfigure}
+  \quad\quad\quad\quad
+  \begin{subfigure}[b]{0.4\linewidth}
+    \includegraphics[width=\linewidth]{phase_port_line2}
+%    \caption{Соответствует верхней стороне клина. Квадратичная форма здесь представляет собой гиперболу.}
+%    \label{fig:phase_port_line2}
+  \end{subfigure}
+  \caption{Изображен фазовый портрет для углов $\alpha=70^{\circ}$, $\beta\approx 124.47^{\circ}$, удовлетворяющие \eqref{eq:asym_5}}
+  \label{fig:phase_port_line12}
+\end{figure}
+
+
+%Возвращаясь теперь к \eqref{GrindEQ_b_kh_7}, воспользовавшись \eqref{GrindEQ_b_kh_10} и полагая $f_{xy}=0$ получаем 
+%\begin{equation}\label{eq:asym_6}
+%f_{x^2} \xi _y^2+f_{y^2} \left(1-\xi _x^2\right)=0
+%\end{equation}
+%Приравнивая к нулю коэффициенты при $f$ получим условие для неустойчивой стационарной точки
+%\begin{equation} \label{eq:asym_7}
+%\xi_y=0, \xi_x^2=1
+%\end{equation}
+%В случае биллиарда в клине при $\alpha$ и $\beta$ удовлетворяющими \eqref{eq:asym_5} выполняются одновременно оба условия \eqref{eq:asym_7}, но при упрощении получается, что 
+%Найдем теперь значения углов, соответствующие дышащему хаосу в этом случае. Из общих соображений. Как мы уже отметили, глядя на первое уравнение из \eqref{GrindEQ_b_kh_7} коэффициент при $f_{xy}$ в нуль не обращается, однако в нуль могут теперь обращаться коэффициенты при $f_{x^2}$ и $f_{y^2}$. Подставим \eqref{GrindEQ_b_kh_10} в первое уравнение из  \eqref{GrindEQ_b_kh_7} сразу полагая $f_{xy}=0$ и упростим
+%\begin{equation}
+%\xi_y^2 f_{x^2}+(1-\xi_x^2)f_{y^2}=0
+%\end{equation}
+%
+%\begin{equation}
+%\xi_x^{+2}=1
+%\end{equation}
+
+Найдем теперь коэффициенты $f$ для кубических членов (т.е. для $\Delta x^3$, $\Delta x^2 \Delta y$ и т.д.) в случае верхнего знака из \eqref{GrindEQ_b_kh_10}. Аналогично тому как мы проделали для \eqref{GrindEQ_b_kh_7} получим систему линейных уравнений. Без ограничения общности для простоты полагаем $f_{x^2}=1$, а также $f_{xy}=0$ в общем случае.
+\begin{equation} \label{eq:third_1}
+\begin{cases}
+\frac{1}{6} f_{x^3} \xi _y^3-\frac{1}{2} f_{x^2 y}\xi _x \xi _y^2 +\frac{1}{2} f_{\text{xy}^2} \xi _x^2 \xi _y+\frac{1}{6} f_{y^3} \left(-\xi _x^3-1\right)-\frac{1}{2} f_{y^2} \xi _x \eta _{y^2}+\frac{1}{2} \xi _{y^2} \xi _y=0\\
+\frac{1}{2} f_{x^3} \xi _x \xi _y^2+\frac{1}{2}f_{x^2 y} \left(1-3 \xi _x^2\right) \xi _y +\frac{1}{2} f_{xy}^2 \left(3 \xi _x^3-2 \xi _x-1\right)+\\
+\quad\quad+f_{y^2} \left(\frac{\left(1-\xi _x^2\right) \eta _{y^2}}{2 \xi _y}-\xi _x \eta _{\text{xy}}\right)+f_{y^3}\frac{ \left(1-\xi _x^2\right) \xi _x^2}{2 \xi _y}+\frac{1}{2} \xi _x \xi _{y^2}+\xi _{\text{xy}} \xi _y = 0\\
+\frac{1}{2} f_{x^3} \xi _x^2 \xi _y+f_{y^2} \left(\frac{\left(1-\xi _x^2\right) \eta _{\text{xy}}}{\xi _y}-\frac{1}{2} \eta _{x^2} \xi _x\right)-\frac{1}{2}f_{x^2 y} \left(3 \xi _x^3-2 \xi _x+1\right) +\\
+\quad\quad+f_{xy^2}\frac{ \left(1-\xi _x^2\right) \left(1-3 \xi _x^2\right)}{2 \xi _y}-f_{y^3}\frac{ \left(1-\xi _x^2\right){}^2 \xi _x}{2 \xi _y^2}+\frac{\xi_y  \xi _{x^2}}{2}+\xi _x \xi _{\text{xy}}=0\\
+\frac{1}{6} f_{x^3} \left(\xi _x^3-1\right)+f_{y^2}\frac{ \eta _{x^2} \left(1-\xi _x^2\right)}{2 \xi _y}+f_{x^2 y}\frac{\xi _x^2 \left(1-\xi _x^2\right) }{2 \xi _y}+f_{xy^2}\frac{ \xi _x \left(1-\xi _x^2\right){}^2}{2 \xi _y^2}+f_{y^3}\frac{ \left(1-\xi _x^2\right){}^3}{6 \xi _y^3}+\frac{1}{2} \xi _x \xi _{x^2}=0
+\end{cases}
+\end{equation}
+
+
+где мы также воспользовались соотношениями с верхним знаком из \eqref{GrindEQ_b_kh_10}. Далее подставляя $f_{y^2}$ из \eqref{GrindEQ_b_kh_8} получаем систему 4-х неоднородных линейных уравнений. Ранг матрицы этой системы коэффициентов $f$ третьего порядка равен 2, поэтому, чтобы уравнения были совместными должно выполняться соотношение
+
+\begin{equation} \label{eq:third_2}
+\begin{array}{lr}
+\eta _{x^2}=\frac{\xi _y \xi _x \left(\xi _x+1\right) \left(2 \left(\xi _x-1\right) \xi _{xy}-\xi _y \xi _{x^2}\right)-\xi _{y^2} \left(\xi _x^2-1\right){}^2}{\xi _y^3},\\
+\eta _{y^2}=\frac{2 \eta _{xy} \xi _y^2+\left(\xi _x+1\right) \xi _{x^2} \xi _y^2+\left(\xi _x^2-1\right) \left(\xi _{y^2} \xi _x-2 \xi _y \xi _{xy}\right)}{\xi _y \left(\xi _x-1\right)}
+\end{array}
+\end{equation}
+
+А также мы должны положить два кубических коэффициента $f$ равными нулю. В случае отображения биллиарда в клине мы знаем, что $f(x,y)=f(x,-y)$, а потому должны приравнять коэффициенты при нечетных степенях по $y$, т.е. $f_{y^3}$ и $f_{x^2y}$. Производные  второго порядка в стационарной точке для отображения в симметричном случае будут такими
+
+\begin{equation} \label{eq:third_3}
+\begin{array}{lr}
+\xi _{x^2}=0,\\
+\xi _{\text{xy}}=0,\\
+\xi _{y^2}=2 \cos ^2\alpha  \cos 2 \alpha (\cos 2 \alpha-2),\\
+\eta _{x^2}=\frac{1}{2} \sin \alpha \cos ^3\alpha  (2-\cos 2 \alpha)^3,\\
+\eta _{xy}=\frac{1}{4} \cos ^2\alpha  (\cos 2 \alpha -2)^2 (\cos 4 \alpha-2 \cos 2 \alpha -1),\\
+\eta _{y^2}=\frac{1}{16} (\sin 6 \alpha -4 \sin 4 \alpha+ \sin 2 \alpha )(\cos 4 \alpha -2 \cos 2 \alpha -1)
+\end{array}
+\end{equation}
+Легко проверить, что \eqref{eq:third_2} действительно будет выполняться. 
+
+И далее находим
+\begin{equation} \label{eq:third_4}
+\begin{array}{lr}
+f_{x^3}=\frac{3 \eta _{x^2} \left(1-2 \xi _x^2\right) \xi _y^2-6 \xi _{x^2}\xi _y \xi _x^3 +6 \xi _x\left(\xi _x^2-1\right)  \left(\xi _x \xi _{\text{xy}}+\eta _{\text{xy}} \xi _y\right)}{\xi _y\left(\xi _x-1\right){}^2 \left(2 \xi _x+1\right) },\\
+f_{xy^2}=\frac{\xi _y \left(-\xi _y \left(\xi _x+1\right) \left(2 \left(\xi _x^3-1\right) \eta _{\text{xy}}-\left(2 \xi _x^3+1\right) \xi _{x^2}\right)+\xi _y^2\eta _{x^2} \xi _x \left(2 \xi _x^2+2 \xi _x-1\right) -2 \xi _x \xi _{xy}\left(\xi _x^4+\xi _x^3-\xi _x-1\right) \right)}{\left(\xi _x-1\right){}^3 \left(\xi _x+1\right){}^2 \left(2 \xi _x+1\right)}
+\end{array}
+\end{equation}
+
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=.4\linewidth]{3-hyperbolic.eps}\\
+  \caption{Фазовый портрет в районе стационарной симметричном в случае биллиарда в клине при $\alpha = \alpha^*_3$ из \eqref{GrindEQ_b_kh_17}} \label{3-hyperbolic}
+\end{figure}
+
+Теперь можем записать выражение для $f(x,y,\alpha)$ ограничиваясь 3-м порядком в  симметричном случае биллиарда в клине
+\begin{equation} \label{eq:third_5}
+f(x,y,\alpha)=x^2+\frac{ 4 \cos 2 \alpha }{\cos 2 \alpha-2}y^2+\frac{3}{2}\frac{\sin ^2\alpha \cos 2 \alpha(\cos 2 \alpha -2) }{2 \cos 2 \alpha -\cos 4 \alpha}x^3 +\frac{3}{2}  \cos 2 \alpha  \frac{2 \cos 2 \alpha -\cos 4 \alpha +1}{2 \cos 2 \alpha -\cos 4 \alpha }x y^2=C
+\end{equation}
+Как видим, одним из значений для \eqref{eq:third_4}, в которых знаменатель обращается в нуль  является $\xi_x=-1/2$ или $n=3$ из \eqref{GrindEQ_b_kh_18}.  В этом случае умножая  \eqref{eq:third_5} на $2\xi_x+1$ коэффициенты $f_{x^2}$ и $f_{y^2}$ должны обращаться в нуль. Далее подставляя $\alpha^*_3$ из \eqref{GrindEQ_b_kh_17} получим
+\begin{equation} \label{eq:third_6}
+f(x,y, \alpha^*_3)=\left(\sqrt{3}+3\right) x^3-4 \left(\sqrt{3}-1\right) x y^2=C
+\end{equation}
+Т.е. стационарная точка является гиперболической 3-го порядка, что можно наблюдать непосредственно на фазовом портрете (см. Рис. \ref{3-hyperbolic}).
+
+А теперь рассмотрим кубические коэффициенты в случае нижнего знака для \eqref{GrindEQ_b_kh_10}, что соответствует асимметричному случаю биллиарда в клине. Поступая аналогично предыдущему случаю получим систему линейных уравнений. Ранг матрицы для коэффициентов 3-го порядка уже будет равен 4-м. Опуская промежуточные вычисления получим следующее решение системы.
+\begin{equation} \label{eq:third_7}
+\begin{array}{lr}
+f_{x^3}^+=\frac{3 \left(\left(\xi _x-1\right) \left(\xi _x \xi _y \left(\xi _x \left(\xi _{x^2} \xi _y-2 \left(\xi _x+1\right) \xi _{\text{xy}}\right)+2 \left(\xi _x+1\right) \eta _{\text{xy}} \xi _y-\eta _{y^2}\left(\xi _x+1\right){}^2 \right)+\left(\xi _x-1\right) \left(\xi _x+1\right){}^3 \xi _{y^2}\right)+\eta _{x^2} \left(-\xi _x^2+\xi _x+1\right) \xi _y^3\right)}{2 \left(\xi _x-1\right) \left(2 \xi _x+1\right) \xi _y^2},\\
+f_{x^2y}^+=\\
+\frac{\left(\xi _x^2+\xi _x+1\right) \left(\xi _x \xi _{x^2} \xi _y^2+\xi _{x^2} \xi _y^2-2 \left(\xi _x^2-1\right) \xi _{\text{xy}} \xi _y\right)-\eta _{x^2} \xi _x^2 \xi _y^3-2 \eta _{x^2} \xi _x \xi _y^3+\left(\xi _x^2-1\right) \left(2 \xi _x \eta _{\text{xy}} \xi _y^2-\xi _x^2 \eta _{y^2} \xi _y+\xi _y \left(2 \eta _{\text{xy}} \xi _y+\eta _{y^2}\right)\right)+\xi _x \left(\xi _x^2-1\right){}^2 \xi _{y^2}}{2 \left(1-\xi _x^2\right) \left(2 \xi _x+1\right) \xi _y},\\
+f_{xy^2}^+=\frac{\xi _x \xi _y \left(\eta _{x^2} \xi _y^2+2 \xi _x^2 \xi _{\text{xy}}\right)+\left(1-\xi _x^2\right) \left(\xi _{x^2} \xi _y^2+\xi _x \left(\xi _x+2\right) \xi _{y^2}\right)+\left(\xi _x^2+\xi _x+1\right) \left(\left(\xi _x+1\right) \eta _{y^2} \xi _y-2 \eta _{\text{xy}} \xi _y^2\right)-2 \left(-\xi _x^2+\xi _x+1\right) \xi _{\text{xy}} \xi _y}{2 \left(\xi _x^2-1\right) \left(2 \xi _x+1\right)},\\
+f_{y^3}^+=\frac{3 \left(\xi _x^2-1\right) \left(\xi _x^2-\xi _x-1\right) \xi _y \xi _{y^2}-3 \xi _y^2 \left(-\xi _x \xi _y \left(\xi _{x^2} \xi _x+\xi _{x^2}+2 \xi _x \eta _{\text{xy}}\right)+\eta _{x^2} \left(\xi _x+1\right) \xi _y^2+2 \left(\xi _x^2-1\right) \xi _x \xi _{\text{xy}}+\left(\xi _x-1\right) \xi _x^2 \eta _{y^2}\right)}{2 \left(\xi _x-1\right){}^2 \left(\xi _x+1\right) \left(2 \xi _x+1\right)}
+\end{array}
+\end{equation}
+
+Как видим, и в этом случае значение $\xi_x^+=-\frac{1}{2}$ является особым как и в случае верхнего знака, что подтверждает фазовый портрет (см. Рис. \ref{fig:3-hyperbolic-asym})
+%Можно предположить, что соотношение $\xi_x=\cos \frac{2 \pi }{n}$ может работать и в общем случае. 
+
+\begin{figure}[h!]
+  \centering
+  \begin{subfigure}[b]{0.4\linewidth}
+    \includegraphics[width=\linewidth]{3-hyperbolic-asym1}
+%    \caption{Соответствует нижней стороне клина. Если точка попадает в область эллипса, то далее обязательно попадает на ту же сторону с неизменным значением $d$.}
+%    \label{fig:phase_port_line1}
+  \end{subfigure}
+  \quad\quad\quad\quad
+  \begin{subfigure}[b]{0.4\linewidth}
+    \includegraphics[width=\linewidth]{3-hyperbolic-asym2}
+%    \caption{Соответствует верхней стороне клина. Квадратичная форма здесь представляет собой гиперболу.}
+%    \label{fig:phase_port_line2}
+  \end{subfigure}
+  \caption{Изображена пара фазовых портретов для случая асимметричного биллиарда в клине для углов $\alpha=60^{\circ}$ и $\beta=94.43^{\circ}$, удовлетворяющих $\xi_x^+(\alpha,\beta)=-\frac{1}{2}$ из \eqref{eq:asym_3}}
+  \label{fig:3-hyperbolic-asym}
+\end{figure}
+Т.е. закономерность \eqref{GrindEQ_b_kh_18} и в асимметричном случае для $n=3$ тоже будет выполняться. Откуда можно утверждать, что явление дышащего хаоса
+% (возможно, не в полной мере как для симметричного)
+  имеет место и для асимметричного случая.
+
+Этот метод неопределенных коэффициентов можно расширить и на стационарные циклы любого порядка (правда, и сложность вычислений при этом растет). Можно аналитически находить границы ламинарных областей и как следствие вычислять показатель Ляпунова в хаотической области, поскольку он прямо зависит от соотношения площадей хаотической и ламинарной областей. Также можно констатировать, что соотношения \eqref{GrindEQ_b_kh_8}, \eqref{GrindEQ_b_kh_10}, \eqref{eq:third_2}, \eqref{eq:third_4}, \eqref{eq:third_7} должны работать в общем случае для Гамильтоновых систем.
 
 \section{Выводы}
-
-         В результате мы получили отображение, которое может использоваться не только для биллиарда в клине. Такой подход  можно расширить. Поскольку каждая плоская многоугольная фигура разбивается на участки в форме плоских клиньев, то для каждого из клиньев и пары его сторон мы можем задать углы, соответствующие движению внутри клина как описано выше. Для одной и той же стороны смежных клиньев мы должны задавать знаки отображения в соответствии с диаграммой на Рис. \ref{fig:angle_diagram2}. Таким образом, задавая знаки отображения для каждого клина, мы зададим параметры отображения для всей фигуры 
+		Получено однозначное отображение для биллиардов в клине с постоянным полем для любых углов наклона. Поэтому может использоваться не только для биллиарда в клине, а и фактически для любых многоугольников. Т.е. каждая плоская многоугольная фигура разбивается на участки в форме плоских клиньев, и для каждого из клиньев мы можем задать углы, соответствующие движению внутри клина. 
+		
+	Мы также нашли сродство между биллиардом в окружности без поля с биллиардом на плоскости с полем. В этом случае отображения фактически являются одинаковыми. 
+		
+	Также были исследованы с  помощью метода неопределенных коэффициентов оба типа биллиардов (симметричный и асимметричный) в стационарных точках. Было показано на примерах до 3-го порядка малости, что явление дышащего хаоса также присутствует и в асимметричном случае. Хотя и есть некоторые отличия в характере расходимостей в гиперболических точках.	Была показана возможность, использовать этот метод для нахождения границы ламинарной области в аналитическом виде и как следствие находить показатель Ляпунова в хаотической области биллиардов. Причем и в общем случае отображений в Гамильтоновых системах.
          
 %(на Рис.\ref{image12} приведен пример для треугольника).
 
@@ -787,12 +1043,14 @@ E=\frac{f_{y^2}}{f_{x^2}}=\frac{4\cos 2\alpha}{\cos 2\alpha-2}
 %\end{figure}
 
 % На Рис.\ref{image12} через ${\raise0.7ex\hbox{$ + $}\!\mathord{\left/ {\vphantom {+ -}} \right. \kern-\nulldelimiterspace}\!\lower0.7ex\hbox{$ - $}}$ изображены знаки углов для отображения \eqref{GrindEQ__29_} в различных клиньях треугольника.
-При этом возможна проблема пересечения клиньев. Т.е. могут появиться участки области определения фокусов, которые принадлежат более чем одному клину. Тогда выбор клина для следующего отображения будет уже не таким тривиальным. Но эту задачу еще предстоит решить. Однако уже сейчас можно констатировать, что описанный подход позволяет нам конструировать отображение для любых многоугольных плоских фигур, в том числе и невыпуклых.
-
-Так же весьма интересна найденная связь между бильярдами типа $F$ и $C$. И хотя пока только для элементарного случая наклонной поверхности, вполне вероятно, что связь может быть на много глубже.
+%При этом возможна проблема пересечения клиньев. Т.е. могут появиться участки области определения фокусов, которые принадлежат более чем одному клину. Тогда выбор клина для следующего отображения будет уже не таким тривиальным. Но эту задачу еще предстоит решить. Однако уже сейчас можно констатировать, что описанный подход позволяет нам конструировать отображение для любых многоугольных плоских фигур, в том числе и невыпуклых.
+%
+%Так же весьма интересна найденная связь между бильярдами типа $F$ и $C$. И хотя пока только для элементарного случая наклонной поверхности, вполне вероятно, что связь может быть на много глубже.
 
 \begin{thebibliography}{31}
 \bibitem{Lehtihet1986} Lehtihet, H.E. and Miller, B.N., Numerical study of a billiard in a gravitational field, Physica D: Nonlinear Phenomena, v.21, 1, p.93--104, 1986.
+
+\bibitem{Richter1990} P H Richter and H -J Scholz and A Wittek, A breathing chaos, Nonlinearity, v.3, 1, p.45--67, 1990.
 
 \bibitem{Sepulchre2003} R. Sepulchre and M. Gerard, Stabilization of periodic orbits in a wedge billiard, 42nd IEEE International Conference on Decision and Control (IEEE Cat. No.03CH37475), v.2, p.1568-1573, 2003.
 
