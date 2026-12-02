@@ -15,3 +15,5 @@ Python 3, sympy, mpmath.
 - `python verify_resonance_jets.py` checks the exact Taylor jets by formal scaling in SymPy; equivalent symbolic calculations for both jets were executed independently in Python in this turn.
 
 - `python verify_shifted_lens.py` — точні формальні коефіцієнти H4 та H8 для сконструйованої лінзи зі зсувом, контрольні значення клина й звичайної лінзи, два точні розв'язки для K=−25/48. Основний алгоритм виконано в Python/SymPy у полях Q і Q(b); оформлена версія містить додаткові assert. Див. документ 20.
+
+- `python verify_shifted_lens_higher.py --mode exact` — точні коефіцієнти до H16, `--mode modular` — сертифікат ненульовості чутливості H20, `--mode numeric` — кандидат h12 (85 знаків), `--mode full20` — довгий прямий точний розрахунок (не завершений у доступному ліміті). Окремі алгоритми виконано, об'єднану CLI-версію не проганяли. Див. документ 21.
