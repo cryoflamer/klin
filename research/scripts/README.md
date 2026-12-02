@@ -39,3 +39,5 @@ Python 3, sympy, mpmath.
 - `python research/scripts/verify_anharmonic_inverse.py` — точний символічний розрахунок першої та другої формальної фазових поправок для довільного n і нерезонансного кута; SymPy 1.14.0, виконано, усі assert пройшли. Див. документ 31.
 
 - `python research/scripts/verify_oscillator_wall.py` — точні моменти квартічної твірної функції хорди, нульовий перший twist і резонансна перешкода при 1:4; виконано еквівалентний код у SymPy 1.14.0, усі assert пройшли. Див. документ 32.
+
+- З research/scripts: `OPENBLAS_NUM_THREADS=1 python klin_wall_hom.py 39` — розклад стінки до y^40; `OPENBLAS_NUM_THREADS=1 python klin_wall_fit9.py` — Padé-анзаци, holdout, геометрія та 1000 ударів. Обидва скрипти виконано локально. Див. документ 33 та Issue #3.
