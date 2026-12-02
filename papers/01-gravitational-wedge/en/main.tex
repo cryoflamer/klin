@@ -1,0 +1,898 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{amsmath,amssymb,graphicx,tikz}
+\usetikzlibrary{arrows.meta,decorations.markings}
+\usepackage[a4paper,margin=25mm]{geometry}
+\graphicspath{{../figures/}{../../../figures/}}
+\title{Gravitational billiards in a wedge: phase-space representation and nonlinear resonance dynamics}
+\author{} % Authorship is to be agreed separately.
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We investigate the dynamics of a gravitational billiard in a planar wedge whose upward-extending walls have arbitrary orientations relative to the field. Based on the geometry of the foci of parabolic trajectories, we introduce phase-space coordinates in which the domain of admissible states on either wall is a unit disk, independent of its inclination. We derive an exact billiard map, linear for successive collisions with the same wall, establish criteria for selecting physically admissible branches, and determine the invariant measure. We obtain the coordinates of the central two-collision orbit and the conditions for its existence and linear stability. We relate the resonance hierarchy to generalized metallic means and derive an analytical parametrization of resonance curves for asymmetric wedges. For the symmetric wedge, we derive an exact local nonlinear map and the leading Hamiltonians of the third- and fourth-order resonances. At the golden resonance, we establish a continuous family of four-collision periodic orbits, determine its full interval of regular existence, and obtain its exact monodromy matrix. We prove analytically that the central orbit of the golden wedge is nonlinearly unstable in the sense of Lyapunov, despite the vanishing Lyapunov exponents on the orbit itself. The results are illustrated by local and global phase portraits.
+
+\smallskip
+\noindent\textbf{Keywords:} gravitational billiard, focal map, phase space, metallic means, golden ratio, nonlinear resonances, Lyapunov stability.
+\end{abstract}
+\section{Introduction}
+The dynamics of billiards in an external field differ from those of ordinary geometric billiards primarily in the nature of the motion between successive collisions with the boundary. In a constant uniform gravitational field, straight trajectory segments are replaced by parabolic arcs. The motion can nevertheless be described by a discrete map relating the particle states at successive reflections.
+
+A planar wedge provides one of the simplest geometries for studying such dynamics. Despite the simplicity of its boundary, the particle motion can exhibit both regular and chaotic behavior. Gravitational billiards were investigated numerically in \cite{Lehtihet1986}. The nonmonotonic dependence of chaotic dynamics on billiard geometry was studied in \cite{Richter1990}, where the notion of breathing chaos was introduced. Periodic orbits in chaotic regimes were studied in \cite{SzerediGoodings1993}, and their controlled stabilization in \cite{Sepulchre2003}. The asymmetric wedge was investigated in velocity coordinates in \cite{AndersonVillet2021}, and its rotated orthogonal case in \cite{Anderson2023}.
+
+Here we focus on constructing an exact map for a wedge whose symmetry axis may be inclined to the direction of the gravitational field. Our starting point is the geometric approach previously employed in \cite{Yanovskii2013,Maslovsky2015}, in particular for a triangular billiard and its wedge-shaped limit: at fixed energy, all parabolic segments of free motion have a common directrix and can therefore be characterized by the positions of their foci.
+
+The position of a focus alone does not determine the direction of motion along the parabola. An essential part of the construction is thus the choice of phase-space coordinates that resolve this ambiguity and describe successive reflections. Coordinates in which the map for consecutive collisions with the same wall becomes linear are of particular interest.
+
+Our aim is to derive these maps, determine their physical domains of applicability, and study the stability of periodic orbits. We examine the resonance conditions for symmetric and asymmetric wedges and their relation to the golden ratio and generalized metallic means. The resulting map is then used to investigate nonlinear resonance dynamics.
+
+\section{Statement of the problem}
+\label{sec:setup}
+Consider a point particle of mass $m$ moving in a planar wedge under a constant uniform gravitational field. The $Oy$ axis points vertically upward, and the gravitational acceleration is $-g\mathbf e_y$, where $g>0$. The origin is placed at the vertex of the wedge.
+
+The walls are defined by the rays
+\[
+\mathbf r_1(s)=s(\cos\alpha,\sin\alpha),\qquad
+\mathbf r_2(s)=s(\cos\beta,\sin\beta),\qquad s\geq0.
+\]
+The angles are measured counterclockwise from the positive $Ox$ axis. We consider wedges with $0<\alpha<\beta<\pi$. Vertical symmetry corresponds to $\beta=\pi-\alpha$.
+
+Between collisions, the motion obeys
+\begin{equation}
+ \ddot x=0,\qquad \ddot y=-g.
+ \label{eq:motion}
+\end{equation}
+Reflection from a smooth part of a stationary wall is perfectly elastic:
+\begin{equation}
+ \mathbf v^+=\mathbf v^--2(\mathbf v^-\cdot\mathbf n)\mathbf n,
+ \label{eq:reflection}
+\end{equation}
+where $\mathbf n$ is the unit normal to the wall, and $\mathbf v^-$ and $\mathbf v^+$ are the velocities before and after the collision, respectively. Collisions with the wedge vertex, where the normal is not uniquely defined, are excluded from the smooth branches of the map.
+
+The total mechanical energy
+\begin{equation}
+ E=\frac{m}{2}(v_x^2+v_y^2)+mgy
+ \label{eq:energy}
+\end{equation}
+is conserved both during free motion and at reflections. For $E>0$, we introduce the characteristic height $H=E/(mg)$. It determines the upper boundary of the energetically accessible region: $y\leq H$.
+
+\subsection{Common directrix of the trajectories}
+For $v_x\ne0$, eliminating time from the equations of free motion yields the parabola
+\[
+ y=y_0+\frac{v_{y0}}{v_{x0}}(x-x_0)
+      -\frac{g}{2v_{x0}^2}(x-x_0)^2.
+\]
+Its vertex is at height $y_{\mathrm v}=y_0+v_{y0}^2/(2g)$, and its focal length is $v_{x0}^2/(2g)$. The height of the directrix is therefore
+\begin{equation}
+ y_{\mathrm d}=y_{\mathrm v}+\frac{v_{x0}^2}{2g}
+ =y_0+\frac{v_{x0}^2+v_{y0}^2}{2g}
+ =\frac{E}{mg}=H.
+ \label{eq:directrix}
+\end{equation}
+Thus the directrix is independent of the particular trajectory segment and is determined solely by the total energy of the particle.
+
+Henceforth, lengths are measured in units of $H$, time in units of $\sqrt{H/g}$, and velocities in units of $\sqrt{gH}$. Retaining the notation for the dimensionless variables, we obtain
+\[
+ \frac{v_x^2+v_y^2}{2}+y=1,\qquad y_{\mathrm d}=1.
+\]
+Let $F=(X,Y)$ denote the focus of the parabola. Its geometric equation is
+\begin{equation}
+ (x-X)^2+(y-Y)^2=(1-y)^2.
+ \label{eq:focus-parabola}
+\end{equation}
+Fig.~\ref{fig:wedge-geometry} illustrates two consecutive parabolic trajectory segments in a tilted wedge. The foci $F_1$ and $F_2$ correspond to the segments $P_0P_1$ and $P_1P_2$.
+\begin{figure}[htbp]
+ \centering
+ \input{../figures/wedge-geometry.tex}
+ \caption{Gravitational billiard in a tilted wedge ($\alpha=20^\circ$, $\beta=70^\circ$). The unit vectors along the walls $\mathbf e_i$, inward normals $\mathbf n_i$, field direction $\mathbf g$, common directrix $y=1$, collision points $P_0,P_1,P_2$, and foci of consecutive parabolas $F_1,F_2$ are shown. The trajectory is computed from the equations of motion and the elastic reflection law.}
+ \label{fig:wedge-geometry}
+\end{figure}
+
+For a nondegenerate parabola, $Y<1$. Vertical motion ($v_x=0$) is a degenerate limiting case that must be accounted for separately when constructing the map.
+
+Motion in the wedge can thus be represented as a sequence of parabolic segments with a common directrix and endpoints on the walls. Constructing the focal map amounts to determining the transition between the foci of consecutive segments, taking account of the direction of motion and selecting the physically admissible next collision.
+
+\section{Focal map of an inclined wall}
+\label{sec:wall-map}
+
+Before considering successive collisions in the wedge, we construct the map of the foci under reflection from a single straight wall. Let the wall lie on the line $y=x\tan\alpha+b$, where $0<\alpha<\pi$, $\cos\alpha\ne0$. A vertical wall will be treated separately. Parametrize the segment $A_1A_2$ by
+\begin{equation}
+ K(l)=A_1+l\mathbf e,\qquad
+ \mathbf e=(\cos\alpha,\sin\alpha),\qquad 0\le l\le L,
+ \label{eq:wall-param}
+\end{equation}
+where $A_i=(x_i,y_i)$, $L=|A_2-A_1|$; we assume $y_1<y_2<1$.
+
+\subsection{Intersection of a parabola with the wall}
+Substitution of \eqref{eq:wall-param} into \eqref{eq:focus-parabola} yields
+\begin{equation}
+ l^2\cos^2\alpha-2Cl+|F-A_1|^2-(1-y_1)^2=0,
+ \qquad C=(X-x_1)\cos\alpha-(1-Y)\sin\alpha.
+ \label{eq:wall-quadratic}
+\end{equation}
+Introduce the quantity
+\begin{equation}
+ d=1-b+(Y-b)\cos2\alpha-X\sin2\alpha.
+ \label{eq:wall-d}
+\end{equation}
+One quarter of the discriminant of \eqref{eq:wall-quadratic} is $(1-Y)d$. Hence
+\begin{equation}
+ l_\pm=\frac{C\pm\sqrt{(1-Y)d}}{\cos^2\alpha}.
+ \label{eq:wall-roots}
+\end{equation}
+For a nondegenerate parabola ($Y<1$), the necessary and sufficient condition for intersection with the infinite line is $d\ge0$. For a segment, at least one root must additionally lie in $[0,L]$. In Fig.~\ref{fig:focus-domain}(b), for example, only the root $l_-$ belongs to this interval, although both roots are real; the intersection $K_+$ with the extension of the wall is not a collision with the segment. Grazing collisions ($d=0$) and the endpoints of the segment are limiting cases excluded from the smooth branches of the billiard map.
+
+\subsection{Geometric domain of definition}
+Let $\ell'$ denote the reflection of the directrix $y=1$ across the wall. Its equation is obtained by reflecting the point $(x,y)$ across the wall:
+\[
+ 1-b+(y-b)\cos2\alpha-x\sin2\alpha=0.
+\]
+Since the normal $(-\sin2\alpha,\cos2\alpha)$ is a unit vector, $d$ is the signed distance from $F$ to $\ell'$. In the physically admissible domain, $d\ge0$. The radicand in \eqref{eq:wall-roots} is therefore the product of the distances from the focus to the directrix and its mirror image.
+
+For each point $K(l)$ of the segment, the foci of parabolas passing through it form a circle centered at $K(l)$ with radius $r(l)=1-y(l)$. All these circles are tangent to the directrix and to $\ell'$. Let $B_i$ be the closed disks centered at $A_i$ with radii $r_i=1-y_i$. The closed geometric domain of admissible foci is then
+\begin{equation}
+ \mathcal D=\operatorname{conv}(B_1\cup B_2)
+ \setminus \bigl(\operatorname{int}B_1\cap\operatorname{int}B_2\bigr).
+ \label{eq:focus-domain}
+\end{equation}
+Indeed, the radius $r(l)$ varies linearly along with the center, so the union of the corresponding closed disks is their convex hull. For a fixed $F$, the function $|F-K(l)|-r(l)$ is continuous and convex in $l$. If $F$ belongs to this hull, the function is nonpositive somewhere. It has a zero on the segment if and only if it is nonnegative at at least one endpoint. This excludes precisely the intersection of the interiors of the two endpoint disks.
+
+\begin{figure}[htbp]
+ \centering
+ \input{../figures/focus-domain.tex}
+ \caption{Geometry of the focal map for the segment $A_1A_2$. (a) Domain of admissible foci $\mathcal D$ (shaded) and lacuna $\mathcal L$; the endpoint circles have common tangents $y=1$ and $\ell'$, which intersect at $P$. (b) Parabola with focus $F$ from panel (a): the point $K_-$ belongs to the segment ($0<l_-<L$), whereas $K_+$ lies on its extension ($l_+>L$). Thin dashed lines indicate auxiliary constructions and the extension of the wall. The distances $|F-K_\pm|$ equal the distances from $K_\pm$ to the directrix.}
+ \label{fig:focus-domain}
+\end{figure}
+
+The lacuna has a nonempty interior if and only if $L<r_1+r_2$. Since $r_2=r_1-L\sin\alpha$, the critical length is
+\begin{equation}
+ L_{\mathrm c}=\frac{2(1-y_1)}{1+\sin\alpha}.
+ \label{eq:lacuna-threshold}
+\end{equation}
+At $L=L_{\mathrm c}$, the endpoint circles are externally tangent and the lacuna disappears. Fig.~\ref{fig:focus-domain} shows the case $L<L_{\mathrm c}$.
+
+\subsection{Transformation of the foci upon reflection}
+Let $K=(x_K,y_K)$ be the collision point on the wall segment and $\mathbf v=(v_x,v_y)$ the particle velocity immediately before reflection. Fig.~\ref{fig:focus-domain}(b) shows the corresponding vector $F-K$ for $K=K_-$. We express it in terms of the velocity components.
+
+Measuring dimensionless time $t$ from the instant of collision, we write the equations of free motion for the parabola containing the incoming trajectory segment:
+\[
+ x(t)=x_K+v_xt,\qquad
+ y(t)=y_K+v_yt-\frac{t^2}{2}.
+\]
+For $v_x\ne0$, the vertex of this parabola corresponds to $t=v_y$, when the vertical velocity component vanishes. Its coordinates are therefore
+\[
+ x_{\mathrm v}=x_K+v_xv_y,\qquad
+ y_{\mathrm v}=y_K+\frac{v_y^2}{2}.
+\]
+As established in Sec.~\ref{sec:setup}, the focal length in dimensionless variables is $v_x^2/2$. Since the parabola opens downward, its focus lies below the vertex:
+\[
+ X=x_{\mathrm v},\qquad
+ Y=y_{\mathrm v}-\frac{v_x^2}{2}.
+\]
+Subtracting the coordinates of the collision point from those of the focus gives
+\begin{equation}
+ F-K=\left(v_xv_y,\frac{v_y^2-v_x^2}{2}\right).
+ \label{eq:focus-velocity}
+\end{equation}
+Upon reflection from a wall inclined at angle $\alpha$, the velocity direction $\theta$ changes to $2\alpha-\theta$, while its magnitude is preserved. The vector on the right-hand side of \eqref{eq:focus-velocity} equals
+\[
+ \frac{|\mathbf v|^2}{2}(\sin2\theta,-\cos2\theta).
+\]
+Consequently, its projection onto $\mathbf w=(-\sin2\alpha,\cos2\alpha)$ is preserved under reflection, whereas the projection onto $\mathbf u=(\cos2\alpha,\sin2\alpha)$ changes sign. For the new focus $\bar F$ we obtain
+\begin{equation}
+ \bar F=F-2[(F-K)\cdot\mathbf u]\mathbf u.
+ \label{eq:focus-reflect}
+\end{equation}
+Both foci thus lie on a line parallel to $\mathbf u$, inclined to the $Ox$ axis at angle $2\alpha$. They are mirror images across the line through $K$ parallel to $\mathbf w$; the point $K$ itself does not generally lie on the line joining the foci. Geometric properties of foci under reflection from a planar boundary were also examined in \cite{Masalovich2020,Jaud2023}, in particular in connection with envelopes of families of parabolic trajectories.
+
+Substituting $K=K(l_\pm)$ from \eqref{eq:wall-roots} into \eqref{eq:focus-reflect} gives
+\begin{equation}
+ \bar F_\pm=F+t_\pm\mathbf u,\qquad
+ t_\pm=\frac{2}{\cos\alpha}
+ \left(\pm\sqrt{(1-Y)d}-d\sin\alpha\right).
+ \label{eq:focus-map-wall}
+\end{equation}
+Since $\mathbf w\cdot\mathbf u=0$, the quantity $d$ is conserved under reflection from the given wall. Setting $h=1-Y$, we obtain
+\begin{equation}
+ \bar d=d,\qquad
+ \bar h=h+4d\sin^2\alpha\mp4\sin\alpha\sqrt{hd}
+       =(\sqrt h\mp2\sin\alpha\sqrt d)^2.
+ \label{eq:focus-map-h}
+\end{equation}
+The signs are determined by the roots $l_\pm$. Selecting the physical branch requires accounting for the orientation of the trajectory and the side of the wall from which the collision occurs.
+
+For a vertical wall $x=a$, the reflection law reverses the sign of $v_x$ while leaving $v_y$ unchanged; \eqref{eq:focus-velocity} directly yields $\bar X=2a-X$, $\bar Y=Y$. Equation \eqref{eq:focus-reflect} also applies to a horizontal wall.
+
+The reflection geometry therefore provides a one-parameter family of lines along which the foci move upon collision with a single wall. However, the two-valued nature of \eqref{eq:focus-map-wall} prevents $(d,h)$ alone from serving as complete phase-space coordinates. We next resolve this ambiguity through an oriented parametrization.
+
+\section{Phase-space coordinates and domains of definition}
+\label{sec:phase-coordinates}
+
+\subsection{Oriented parametrization of the focal map}
+To resolve the ambiguity of \eqref{eq:focus-map-wall}, we replace the coordinates of a single focus with coordinates characterizing the pair of foci before and after collision. Retaining the quantity $d$ from \eqref{eq:wall-d}, we introduce
+\begin{equation}
+ \tau=\frac{t}{2}=-(F-K)\cdot\mathbf u,\qquad
+ \bar F-F=2\tau\mathbf u.
+ \label{eq:tau-definition}
+\end{equation}
+Here $t$ is the signed displacement of the focus along $\mathbf u$. For $\sin2\alpha\ne0$, an equivalent expression is $\tau=(\bar Y-Y)/(2\sin2\alpha)$. The definition in terms of the projection requires no division by $\sin2\alpha$.
+
+To clarify the physical meaning of the new coordinates, decompose the velocity before reflection into its tangential and normal components:
+\[
+ \mathbf v=p\mathbf e+q\mathbf n_0,\qquad
+ \mathbf n_0=(-\sin\alpha,\cos\alpha).
+\]
+The vector $\mathbf n_0$ is obtained by rotating $\mathbf e$ through $\pi/2$; it need not be the inward normal of the billiard. Using \eqref{eq:focus-velocity} and the definitions of $\mathbf u,\mathbf w$ in Sec.~\ref{sec:wall-map}, we obtain
+\[
+ (F-K)\cdot\mathbf u=pq,\qquad
+ (F-K)\cdot\mathbf w=\frac{q^2-p^2}{2}.
+\]
+Since $K$ lies on the wall, the expression \eqref{eq:wall-d} evaluated at $K$ instead of $F$ equals $1-y_K$. Energy conservation, $1-y_K=(p^2+q^2)/2$, then gives
+\begin{equation}
+ \boxed{d=q^2,\qquad \tau=-pq.}
+ \label{eq:phase-velocity}
+\end{equation}
+Thus $d$ is the square of the normal velocity component, and $\tau$ is the signed displacement of the focus. For $d>0$ and a specified side of the wall, the sign of $q$ before collision is uniquely determined. We can therefore recover $q=\pm\sqrt d$, $p=-\tau/q$, and the collision point from its height:
+\begin{equation}
+ y_K=1-\frac{d^2+\tau^2}{2d}.
+ \label{eq:collision-height}
+\end{equation}
+For an inclined or vertical wall with $\sin\alpha>0$, this height uniquely determines a point on the line. Consequently, $(d,\tau)$, together with the wall and the side of reflection, are state coordinates at a regular collision. The grazing case $d=0$ is excluded.
+
+From $v_x=p\cos\alpha-q\sin\alpha$ and $h=1-Y=v_x^2$, we obtain for the incoming and outgoing parabolas
+\begin{equation}
+ h=\frac{(\tau\cos\alpha+d\sin\alpha)^2}{d},
+ \qquad
+ \bar h=\frac{(\tau\cos\alpha-d\sin\alpha)^2}{d}.
+ \label{eq:phase-focal-heights}
+\end{equation}
+Upon reflection, $p$ is conserved and $q$ changes sign. These expressions remain regular for vertical motion, when one of the parabolas degenerates; its focus is understood in the limiting sense $Y=1$.
+
+\subsection{Map for consecutive collisions with the same wall}
+Let $q$ denote the normal velocity component before the current collision. Immediately after reflection it equals $-q$. In the absence of other obstacles, the signed normal distance from the wall during free motion is
+\[
+ -qt-\frac{\cos\alpha}{2}t^2
+\]
+(with sign measured relative to $\mathbf n_0$). A subsequent collision with the same wall is therefore possible if $T=-2q/\cos\alpha>0$. This corresponds to a wall whose inward normal has a positive vertical component. For a wall with a nonpositive vertical component of the inward normal, no return collision occurs in the isolated half-plane. In a wedge, an earlier collision with the other wall must additionally be excluded.
+
+During the time $T$, the tangential velocity component changes by $-T\sin\alpha$, while the normal component before the next collision is again $q$. Thus, on returning to the same wall,
+\[
+ p_{\mathrm{next}}=p+2q\tan\alpha,\qquad q_{\mathrm{next}}=q.
+\]
+By \eqref{eq:phase-velocity}, we obtain the single-valued linear map
+\begin{equation}
+ \boxed{
+ d_{\mathrm{next}}=d,\qquad
+ \tau_{\mathrm{next}}=\tau-2d\tan\alpha.
+ }
+ \label{eq:same-wall-map}
+\end{equation}
+This map applies only when the next physical collision indeed occurs with the same wall within its active segment.
+
+To compare with the two branches of \eqref{eq:focus-map-h} for $d>0$ and $\sin\alpha\cos\alpha\ne0$, introduce the normalized quantities
+\[
+ \eta=\frac{\tau}{d\tan\alpha},\qquad
+ \nu=\frac{h}{4d\sin^2\alpha},\qquad
+ \bar\nu=\frac{\bar h}{4d\sin^2\alpha}.
+\]
+Then \eqref{eq:phase-focal-heights} becomes
+\begin{equation}
+ \nu=\frac{(1+\eta)^2}{4},\qquad
+ \bar\nu=\frac{(1-\eta)^2}{4},\qquad
+ \eta_{\mathrm{next}}=\eta-2.
+ \label{eq:normalized-wall-map}
+\end{equation}
+The first two equalities define a single parabola in the $(\nu,\bar\nu)$ plane, shown in Fig.~\ref{fig:phase-coordinates}(a), with equation $(\nu-\bar\nu)^2=2(\nu+\bar\nu)-1$. A map in the variable $\nu$ alone is two-valued, whereas successive collisions correspond to a simple translation in the parameter $\eta$. Since the outgoing parabola of the current collision is the incoming parabola of the next one, $\nu_{\mathrm{next}}=\bar\nu$.
+
+\subsection{Domain of definition in phase-space coordinates}
+Consider a segment $A_1A_2$ with heights $y_1<y_2\le1$ and set $r_i=1-y_i$. Equation \eqref{eq:collision-height} implies that the set of collisions at a fixed height $y$ lies on the following circle in the $(d,\tau)$ plane:
+\begin{equation}
+ (d-(1-y))^2+\tau^2=(1-y)^2.
+ \label{eq:phase-height-circle}
+\end{equation}
+All such circles are tangent at the origin. The condition $y_1<y_K<y_2$ is equivalent to the inequalities
+\begin{equation}
+ \begin{aligned}
+ (d-r_1)^2+\tau^2&<r_1^2,\\
+ (d-r_2)^2+\tau^2&>r_2^2.
+ \end{aligned}
+ \label{eq:phase-segment-domain}
+\end{equation}
+The domain of states for the open segment is therefore the interior of the larger disk with the smaller closed disk removed (Fig.~\ref{fig:phase-coordinates}(b)). Unlike in the focal domain $\mathcal D$, each point here specifies a particular collision for a given side of reflection. The boundary circles correspond to the endpoints of the segment, and their common point $(0,0)$ to the degeneracy of the phase-space coordinates at $d=0$.
+
+Thus, in phase-space coordinates, the complicated geometry of the admissible focal domain with its lacuna reduces to the difference of two internally tangent disks. This illustrates the advantage of the coordinates $(d,\tau)$ (compare Figs.~\ref{fig:focus-domain}(a) and \ref{fig:phase-coordinates}(b)).
+
+\begin{figure}[htbp]
+ \centering
+ \input{../figures/phase-coordinates.tex}
+ \caption{Phase-space coordinates of an inclined wall. (a) Normalized focal map \eqref{eq:normalized-wall-map}; the points $S_0,S_1,S_2$ correspond to successive values $\eta=5/2,1/2,-3/2$ for consecutive collisions with the lower wall. The arrows on the parabola indicate decreasing $\eta$. (b) Domain of states for the segment with $y_1=0$, $y_2=1/2$; the outer and inner circles correspond to the endpoints of the segment. The boundaries are excluded.}
+ \label{fig:phase-coordinates}
+\end{figure}
+
+If a wedge wall extends from the vertex at $y=0$ to the directrix $y=1$, then $r_1=1$ and $r_2=0$. Both upward-extending walls therefore have the same domain
+\begin{equation}
+ \boxed{(d-1)^2+\tau^2<1.}
+ \label{eq:phase-wedge-disk}
+\end{equation}
+This is an open unit disk centered at $(1,0)$, independent of the wall inclination. We use this property to construct phase portraits of the wedge, accounting separately for the wall index and the selection of the next collision.
+
+Previous studies of gravitational billiards have used, in particular, velocity or momentum components in the local wall frame \cite{Richter1990,AndersonVillet2021}. To the best of our knowledge, the phase-space coordinates \eqref{eq:phase-velocity}, combining a geometric interpretation in terms of the foci of consecutive parabolas, the linear map \eqref{eq:same-wall-map} in $(d,\tau)$, and the universal disk-shaped domain \eqref{eq:phase-wedge-disk}, are introduced here for the first time for gravitational billiards in a wedge. We use these coordinates throughout the remainder of the paper.
+
+\section{Phase-space map of the gravitational wedge billiard}
+\label{sec:wedge-map}
+
+\subsection{Structure of the map}
+Write $\alpha_1=\alpha$, $\alpha_2=\beta$, and denote the index of the wall at the current collision by $i\in\{1,2\}$. The phase space consists of two copies of the open disk \eqref{eq:phase-wedge-disk}. The state $(d_i,\tau_i,i)$ specifies the collision point and incoming velocity. Let $M_{ij}$ be the branch that maps this state to $(d_j,\tau_j,j)$ at the next collision with wall $j$. For $j=i$, the map is given by \eqref{eq:same-wall-map}; for $j\ne i$, we derive it using the common focus of the intermediate parabola.
+
+\subsection{Inter-wall map}
+Let $F=(X,Y)$ be the focus of the trajectory after reflection from wall $i$ and before collision with wall $j$. By \eqref{eq:wall-d} (with $b=0$) and \eqref{eq:phase-focal-heights},
+\begin{equation}
+ d_k=1-X\sin2\alpha_k+Y\cos2\alpha_k,\quad k=i,j,
+ \qquad
+ 1-Y=\frac{(d_i\sin\alpha_i-\tau_i\cos\alpha_i)^2}{d_i}.
+ \label{eq:shared-focus}
+\end{equation}
+Eliminating $X,Y$, for $\sin2\alpha_i\ne0$ we obtain
+\begin{equation}
+\begin{split}
+ d_j=D_{ij}(d_i,\tau_i)={}&1+
+ \frac{\sin2\alpha_j}{\sin2\alpha_i}(d_i-1)\\
+ &+\frac{\sin2(\alpha_j-\alpha_i)}{\sin2\alpha_i}
+ \left[\frac{(d_i\sin\alpha_i-\tau_i\cos\alpha_i)^2}{d_i}-1\right].
+\end{split}
+\label{eq:cross-d}
+\end{equation}
+This is a geometric transformation of the distances from the common focus to the reflected directrices. It can also be written without division by $\sin2\alpha_i$. Indeed, for the outgoing focus, $(F-K_i)\cdot\mathbf u_i=\tau_i$, and $K_i\cdot\mathbf u_i=y_i\cot\alpha_i$. Rotating the basis $(\mathbf u_i,\mathbf w_i)$ through $2(\alpha_j-\alpha_i)$ gives
+\begin{equation}
+ D_{ij}=1+(d_i-1)\cos2(\alpha_j-\alpha_i)
+ -(y_i\cot\alpha_i+\tau_i)\sin2(\alpha_j-\alpha_i),
+ \label{eq:cross-d-regular}
+\end{equation}
+where $y_i$ is given by \eqref{eq:collision-height}. This expression also applies to a vertical wall.
+
+To determine $\tau_j$, we use conservation of the horizontal velocity component during free motion. The normal components of the incoming velocities in the bases $\mathbf n_{0,k}=(-\sin\alpha_k,\cos\alpha_k)$ have opposite signs on different walls: $q_1<0$, $q_2>0$. Thus $q_j/q_i=-\sqrt{d_j/d_i}$. Equality of the horizontal components of the outgoing velocity at wall $i$ and the incoming velocity at wall $j$ gives
+\[
+ \frac{d_i\sin\alpha_i-\tau_i\cos\alpha_i}{q_i}
+ =-\frac{\tau_j\cos\alpha_j+d_j\sin\alpha_j}{q_j}.
+\]
+Hence, for a physically admissible inter-wall collision with $d_j>0$ and $\cos\alpha_j\ne0$,
+\begin{equation}
+ \boxed{\displaystyle
+ \tau_j=-d_j\tan\alpha_j+
+ \frac{d_i\sin\alpha_i-\tau_i\cos\alpha_i}{\cos\alpha_j}
+ \sqrt{\frac{d_j}{d_i}}.}
+ \label{eq:cross-tau}
+\end{equation}
+The sign preceding the square root is determined by the directions of the inward normals. Equations \eqref{eq:cross-d} and \eqref{eq:cross-tau} define the inter-wall map unambiguously, provided that the next collision occurs with wall $j$.
+
+\subsection{Selection of the physical branch}
+The condition $D_{ij}>0$ is necessary for a transverse collision with the other wall, but does not ensure that the intersection with its supporting line occurs in the future or lies on the corresponding ray. We therefore derive a criterion directly from the geometry of the motion.
+
+Denote the inward normals by $\mathbf n_k=\epsilon_k\mathbf n_{0,k}$, where $\epsilon_1=1$, $\epsilon_2=-1$. The initial position and outgoing velocity are recovered as
+\begin{equation}
+ K_i=(y_i\cot\alpha_i,y_i),\qquad
+ q_i=-\epsilon_i\sqrt{d_i},\qquad
+ \mathbf V_i=-\frac{\tau_i}{q_i}\mathbf e_i-q_i\mathbf n_{0,i}.
+ \label{eq:outgoing-state}
+\end{equation}
+During flight, the signed distance from the supporting line of wall $k$ is
+\begin{equation}
+ L_k(t)=a_k+b_kt-\frac{c_k}{2}t^2,\quad
+ a_k=\mathbf n_k\cdot K_i,\quad
+ b_k=\mathbf n_k\cdot\mathbf V_i,\quad
+ c_k=\mathbf n_k\cdot\mathbf e_y.
+ \label{eq:flight-distance}
+\end{equation}
+For the current wall, $a_i=0$, $b_i=\sqrt{d_i}$. The time of return to the same wall is $T_i=2\sqrt{d_i}/c_i$ for $c_i>0$; otherwise we set $T_i=+\infty$.
+
+For the other wall, $a_j>0$. The discriminant of $L_j(t)=0$ in the normalization \eqref{eq:flight-distance} is $b_j^2+2a_jc_j=D_{ij}$. If $D_{ij}>0$, the root corresponding to motion out of the wedge satisfies $L'_j(T_j)=-\sqrt{D_{ij}}$. For $c_j\ne0$, it is given by
+\[
+ T_j=\frac{b_j+\sqrt{D_{ij}}}{c_j}.
+\]
+An equivalent expression, valid also for a vertical wall and avoiding division by $c_j$, is
+\begin{equation}
+ T_j=\frac{2a_j}{\sqrt{D_{ij}}-b_j},
+ \qquad D_{ij}>0,\quad \sqrt{D_{ij}}>b_j.
+ \label{eq:cross-time}
+\end{equation}
+If these conditions are not satisfied, there is no transverse exit through wall $j$, and we set $T_j=+\infty$. When $D_{ij}=0$, $c_j<0$, and $0<b_j/c_j<T_i$, the trajectory touches the other wall before returning to the current wall; such states are excluded from the smooth branches. The next collision is determined by the smaller of the two positive times. If $T_i=T_j<+\infty$, the particle reaches the wedge vertex, where the usual reflection law does not define a unique continuation. Until its first exit from the intersection of the two half-planes, the trajectory remains inside the wedge, so the selected intersection belongs to the corresponding ray. Energy conservation ensures $y\le1$.
+
+For a vertical destination wall, and as an independent check of \eqref{eq:cross-tau}, one can use the regular expression
+\begin{equation}
+ \tau_j=\epsilon_j\sqrt{D_{ij}}\,
+ \bigl(\mathbf V_i-T_j\mathbf e_y\bigr)\cdot\mathbf e_j.
+ \label{eq:cross-tau-regular}
+\end{equation}
+Collisions with zero velocity at the directrix and grazing collisions do not belong to the open phase-space disks.
+
+\subsection{Algebraic boundaries of the domains}
+The boundary for a possible transverse intersection with the other wall is given by $D_{ij}=0$. Write $\delta=\alpha_j-\alpha_i$. Substituting \eqref{eq:collision-height} into \eqref{eq:cross-d-regular} and multiplying by $d_i>0$ gives the conic
+\begin{equation}
+\begin{split}
+ &\left(\cos2\delta+\tfrac12\cot\alpha_i\sin2\delta\right)d_i^2
+ -\sin2\delta\,d_i\tau_i
+ +\tfrac12\cot\alpha_i\sin2\delta\,\tau_i^2\\
+ &\qquad +(1-\cos2\delta-\cot\alpha_i\sin2\delta)d_i=0.
+\end{split}
+\label{eq:cross-conic}
+\end{equation}
+Only part of this conic forms a boundary between physical branches: the sign of time and the order of collisions must be taken into account. A second possible boundary corresponds to passage through the vertex. Since $y=0$ there, the focus of the intermediate parabola satisfies $X^2+Y^2=1$. In the basis $(\mathbf u_i,\mathbf w_i)$, this condition becomes
+\begin{equation}
+ (y_i\cot\alpha_i+\tau_i)^2+(d_i-1)^2=1.
+ \label{eq:vertex-boundary}
+\end{equation}
+Here, too, the physical part of the curve is selected by requiring a positive time to the vertex. Together with criterion \eqref{eq:cross-time}, these algebraic curves uniquely partition the phase-space disks into the domains of the respective branches.
+
+
+For a wedge with $\alpha<\pi/2<\beta$, both inward normals have positive vertical components. In this case $L_j(t)$ is a strictly concave quadratic function with one positive root. A return collision with the current wall therefore occurs if and only if the next collision with that wall in isolation has positive height. Substitution of \eqref{eq:same-wall-map} into \eqref{eq:phase-wedge-disk} gives the exact domain of branch $M_{ii}$:
+\begin{equation}
+ (d_i-1)^2+\tau_i^2<1,\qquad
+ (d_i-1)^2+(\tau_i-2d_i\tan\alpha_i)^2<1.
+ \label{eq:upright-branch-domain}
+\end{equation}
+The remainder of the open phase-space disk, excluding the boundary between branches, corresponds to the inter-wall branch. Thus the domain of return collisions is the intersection of the disk and its preimage under the linear shear. Fig.~\ref{fig:wedge-branches} shows the branch structure and an example of this partition for an asymmetric wedge.
+
+\begin{figure}[htbp]
+ \centering
+ \input{../figures/wedge-branches.tex}
+ \caption{Branches of the wedge phase-space map. (a) General scheme of transitions between the phase-space disks $\Omega_1,\Omega_2$. (b) Branch domains for $\alpha=30^\circ$, $\beta=140^\circ$: darker shading indicates consecutive collisions with the same wall, and lighter shading indicates transitions to the other wall. The interior curves correspond to passage through the vertex and are excluded from the smooth branches. Both disks are shown at the same scale.}
+ \label{fig:wedge-branches}
+\end{figure}
+
+
+For a tilted wedge with $0<\alpha<\beta<\pi/2$, the inward normal of the second wall has a negative vertical component, so branch $M_{22}$ is absent. After collision with wall 2, the particle always reaches wall 1, except for singular boundary states. For wall 1, condition \eqref{eq:upright-branch-domain} remains necessary but is no longer sufficient: the trajectory may cross the upper wall and leave the wedge before returning to the lower wall.
+
+In this case $L_2(t)$ is a convex quadratic function. On $[0,T_1]$ its minimum is attained at
+\[
+ t_*=\max\{0,\min\{T_1,b_2/c_2\}\}.
+\]
+The exact criterion for branch $M_{11}$ is therefore
+\begin{equation}
+ L_2(t_*)>0.
+ \label{eq:tilted-branch-domain}
+\end{equation}
+If $L_2(t_*)<0$, branch $M_{12}$ is realized; equality corresponds to a boundary case. If $0<t_*<T_1$, then $L_2(t_*)=D_{12}/(2c_2)$, and the boundary is given by the corresponding part of conic \eqref{eq:cross-conic}. If $t_*=T_1$, the boundary is determined by passage through the vertex. For $\pi/2<\alpha<\beta<\pi$, the conclusions are analogous after reflection across the $Oy$ axis and interchange of the walls. A vertical wall likewise has no return branch, and the distance from it varies linearly. In all cases the phase-space coordinates, disks, and branch formulas remain the same.
+
+Thus the full map is a piecewise-defined map on two phase-space disks. The next wall is selected by the first-collision criterion \eqref{eq:cross-time}, and the new phase-space coordinates are given by \eqref{eq:same-wall-map} or by the pair \eqref{eq:cross-d-regular}, \eqref{eq:cross-tau} (with \eqref{eq:cross-tau-regular} for a vertical destination wall). We use this map to investigate periodic orbits and their stability.
+
+\section{Fixed points, symplectic structure, and stability}
+\label{sec:linear-stability}
+
+\subsection{Invariant measure}
+Let $l_i=y_i/\sin\alpha_i$ be the distance along the wall from the vertex and $p_i$ the tangential velocity component. In dimensionless variables, the symplectic form on the Poincar\'e section is $\mathrm dl_i\wedge\mathrm dp_i$. Indeed, restricting the canonical form $\mathrm dx\wedge\mathrm dv_x+\mathrm dy\wedge\mathrm dv_y$ to the wall at fixed energy yields precisely this form. Hamiltonian flight between the sections preserves it (the term arising from variations in the flight time vanishes on the constant-energy surface), and elastic reflection leaves $l_i,p_i$ unchanged. A general symplectic approach to the linear stability of billiards with a potential is discussed in \cite{Dullin1998}.
+
+By \eqref{eq:phase-velocity} and \eqref{eq:collision-height},
+\[
+ l_i=\frac{1-(d_i^2+\tau_i^2)/(2d_i)}{\sin\alpha_i},
+ \qquad p_i=\epsilon_i\frac{\tau_i}{\sqrt{d_i}}.
+\]
+Computing the Jacobian gives
+\begin{equation}
+ \omega_i=-\frac{\epsilon_i}{2\sin\alpha_i\sqrt{d_i}}\,
+ \mathrm dd_i\wedge\mathrm d\tau_i,\qquad
+ \mathrm d\mu_i=\frac{\mathrm dd_i\,\mathrm d\tau_i}{2\sin\alpha_i\sqrt{d_i}}.
+ \label{eq:wedge-measure}
+\end{equation}
+On each smooth branch, $M_{ij}^*\omega_j=\omega_i$, where the asterisk denotes the pullback of a differential form. Hence
+\begin{equation}
+ \det \mathrm DM_{ij}=
+ \frac{\epsilon_i}{\epsilon_j}
+ \frac{\sin\alpha_j\sqrt{d_j}}{\sin\alpha_i\sqrt{d_i}}.
+ \label{eq:wedge-jacobian}
+\end{equation}
+Thus an inter-wall branch reverses orientation in the coordinates $(d,\tau)$ but preserves the symplectic form with the sign $\epsilon_i$ taken into account. The substitution $r_i=\sqrt{d_i}$ makes the measure constant, $\mathrm dr_i\,\mathrm d\tau_i/\sin\alpha_i$, on either wall. The determinant of the same-wall branch \eqref{eq:same-wall-map} is unity everywhere. For a multistep return to the same wall it is unity at a fixed point, and in general depends on the ratio of the final and initial values of $d$.
+
+\subsection{Central two-collision orbit}
+Consider a periodic orbit that traverses the same parabolic arc in both directions. The velocities at the collision points must be normal to the respective walls, i.e., $\tau_1^*=\tau_2^*=0$. Introduce
+\[
+ u=\cot\alpha,\qquad v=-\cot\beta,\qquad
+ Q=3+u^2-uv+v^2.
+\]
+Since $\alpha<\beta$, we have $u+v>0$. Conservation of the horizontal velocity component along the arc gives
+\[
+ s=\sqrt{d_1^*}\sin\alpha=\sqrt{d_2^*}\sin\beta>0.
+\]
+Here $s$ is the magnitude of the horizontal velocity. The flight time between the walls is $T=s(u+v)$, and the collision heights are $y_i^*=1-d_i^*/2$. The horizontal displacement from the first to the second wall satisfies
+\[
+ -vy_2^*-uy_1^*=-s^2(u+v).
+\]
+Substituting $d_1^*=s^2(1+u^2)$, $d_2^*=s^2(1+v^2)$ and canceling $u+v$, we obtain $s^2=2/Q$. Thus
+\begin{equation}
+ \boxed{d_1^*=\frac{2(1+u^2)}{Q},\qquad
+ d_2^*=\frac{2(1+v^2)}{Q},\qquad
+ \tau_1^*=\tau_2^*=0.}
+ \label{eq:central-orbit}
+\end{equation}
+The vertical displacement also satisfies the equations of motion: $y_2^*-y_1^*=s^2(u^2-v^2)/2$. The conditions for existence of a regular orbit are
+\begin{equation}
+ 2-uv+v^2>0,\qquad 2-uv+u^2>0.
+ \label{eq:central-existence}
+\end{equation}
+They are equivalent to both heights being positive, i.e., to the points belonging to the open phase-space disks. These conditions are also sufficient: throughout $0<t<T$, the normal distances to both walls are strictly positive, since the quadratic distance to the initial wall has a positive derivative at $t=0$ and a positive value at $t=T$, with the time-reversed situation applying to the final wall. The arc therefore does not intersect the boundary before the intended collision. Equality in \eqref{eq:central-existence} corresponds to reaching the vertex. Other two-collision orbits in the degenerate orthogonal case are not considered here.
+
+\begin{figure}[htbp]
+ \centering
+ \input{../figures/central-orbit.tex}
+ \caption{Central two-collision orbit of an asymmetric wedge ($\alpha=65^\circ$, $\beta=130^\circ$). The same parabolic arc is traversed in opposite directions; the tangents to the trajectory at $K_1,K_2$ coincide with the inward wall normals. The focus $F$ is common to both directions of motion.}
+ \label{fig:central-orbit}
+\end{figure}
+
+\subsection{Linearization of the two-step map}
+Write $\gamma=\beta-\alpha$, $C=\cos2\gamma$, $S=\sin2\gamma$, and introduce two dimensionless quantities
+\begin{equation}
+ A_1=C+\frac{uS}{2},\qquad A_2=C+\frac{vS}{2},
+ \qquad B=-S+\frac{u+v}{2}C+\frac{uv}{4}S.
+ \label{eq:linear-coefficients}
+\end{equation}
+The first row of the derivative matrix $J_{12}=\mathrm DM_{12}|_{(d_1^*,0)}$ follows directly from \eqref{eq:cross-d-regular}: $(A_1,-S)$. For the reverse direction we similarly obtain $(A_2,S)$. Time reversal on the section is represented by the involution $\mathcal R(d,\tau)=(d,-\tau)$, since the incoming velocity of the reversed trajectory is the negative of the outgoing velocity. Hence $M_{21}=\mathcal R\circ M_{12}^{-1}\circ\mathcal R$ on the corresponding smooth branches. From \eqref{eq:wedge-jacobian} and equality of the horizontal velocities, $\det J_{12}=\det J_{21}=-1$. Both matrices can therefore be reconstructed from their first rows:
+\begin{equation}
+ J_{12}=\begin{pmatrix} A_1&-S\\ B&-A_2\end{pmatrix},\qquad
+ J_{21}=\begin{pmatrix} A_2&S\\ -B&-A_1\end{pmatrix}.
+ \label{eq:central-jacobians}
+\end{equation}
+Indeed, $SB=A_1A_2-1$ follows from $C^2+S^2=1$. The expression for $B$ is obtained by canceling $S$ and holds by continuity also at $S=0$ in the domain of existence of a regular orbit. It involves no division by the cosine of a wall angle.
+
+The full return matrix on the first wall, $J=J_{21}J_{12}$, is
+\begin{equation}
+ J=\begin{pmatrix}
+ 2A_1A_2-1&-2SA_2\\
+ -2BA_1&2A_1A_2-1
+ \end{pmatrix},\qquad \det J=1.
+ \label{eq:central-return}
+\end{equation}
+The eigenvalues $\lambda_\pm=\chi\pm\sqrt{\chi^2-1}$ are determined by the half-trace
+\begin{equation}
+ \boxed{\chi=2A_1A_2-1.}
+ \label{eq:central-trace}
+\end{equation}
+Thus the central orbit is linearly elliptic for $0<A_1A_2<1$ and hyperbolic for $A_1A_2<0$ or $A_1A_2>1$. At the boundaries $A_1A_2=0,1$, the eigenvalues coincide, and a scalar matrix must be distinguished from a nontrivial Jordan block. Linear ellipticity alone does not establish nonlinear stability.
+
+\subsection{Symmetric wedge}
+For $\beta=\pi-\alpha$, we have $u=v$, and the fixed points on the two walls have the same coordinates. Set $c=\cos2\alpha$. Then
+\begin{equation}
+ d^*=\frac{2}{2-c},\qquad A_1=A_2=a=c^2-c-1.
+ \label{eq:symmetric-fixed}
+\end{equation}
+Reflection across the $Oy$ axis identifies the phase-space disks with reversal of the sign of $\tau$. The one-step symmetry-reduced map $\mathcal F=\mathcal R\circ M_{12}$ has matrix
+\begin{equation}
+ J_{\mathrm{red}}=\begin{pmatrix}a&-S\\-B&a\end{pmatrix},
+ \qquad \det J_{\mathrm{red}}=1,\qquad
+ \tfrac12\operatorname{tr}J_{\mathrm{red}}=a.
+ \label{eq:symmetric-linear}
+\end{equation}
+The full return has matrix $J_{\mathrm{red}}^2$, so its half-trace is $2a^2-1$. For $0<\alpha<\pi/4$, the reduced fixed point is hyperbolic ($a<-1$); for $\pi/4<\alpha<\pi/2$, it is elliptic ($-1<a<1$). At $\alpha=\pi/4$, we have $a=-1$, $S=0$, $B=-1$; the reduced matrix has the eigenvalue $-1$ of multiplicity two and a nontrivial Jordan block. This classification agrees with the known result for the symmetric gravitational wedge \cite{Dullin1998}.
+
+For $c\ne0$, a quadratic invariant of the linearized reduced map can be written as
+\begin{equation}
+ I_2=(d-d^*)^2+E_c\tau^2,\qquad
+ E_c=-\frac{S}{B}=\frac{4c}{c-2}.
+ \label{eq:linear-invariant}
+\end{equation}
+This identity requires no assumption of a nonlinear analytic integral: it suffices to verify $J_{\mathrm{red}}^{\mathsf T}\operatorname{diag}(1,E_c)J_{\mathrm{red}}=\operatorname{diag}(1,E_c)$. For $\alpha>\pi/4$, the form is positive definite and defines the ellipses of the linearized system; for $\alpha<\pi/4$, it is indefinite and defines hyperbolas. In the limiting orthogonal case, $I_2=(d-d^*)^2$ is a degenerate invariant. Resonant parameter values and nonlinear behavior near them are examined separately.
+
+\section{Resonance hierarchy and metallic means}
+\label{sec:resonances}
+
+\subsection{Resonances of the symmetric wedge}
+At an elliptic fixed point of the symmetry-reduced map, the eigenvalues of the matrix \eqref{eq:symmetric-linear} take the form $\lambda_\pm=\exp(\pm i\vartheta)$, where $0<\vartheta<\pi$. A linear resonance $(m:n)_{\mathrm{red}}$ of the reduced map means $\vartheta=2\pi m/n$, with $0<m<n/2$ and $\gcd(m,n)=1$. Equation \eqref{eq:symmetric-fixed} yields
+\begin{equation}
+ c^2-c-1=\cos\frac{2\pi m}{n},\qquad c=\cos2\alpha.
+ \label{eq:resonance-symmetric}
+\end{equation}
+In the elliptic interval $-1<c<0$, this equation has a unique root:
+\begin{equation}
+ \boxed{\displaystyle
+ c_{m:n}=\frac{1-\sqrt{5+4\cos(2\pi m/n)}}{2}.}
+ \label{eq:resonant-angle}
+\end{equation}
+For $m=1$, we recover the resonance sequence studied in \cite[Eq.~(37)]{Richter1990}, taking account of the conversion from their wedge half-angle $\theta$ to $\alpha=\pi/2-\theta$. In particular, the values $\theta_{1:3}\simeq34.265^\circ$ and $\theta_{1:4}\simeq25.914^\circ$ are known. This condition characterizes linear resonances. Since the full return to the same wall is the square of the reduced map, its linear matrix has order $n/\gcd(n,2)$. We denote a full-return resonance by $(\ell:N)_{\mathrm{ret}}$, where $N=n/\gcd(n,2)$, and $\ell/N$ is the rotation number of the doubled angle reduced to $(0,1/2]$ up to sign. Henceforth the indices $c_{m:n},\alpha_{m:n}$ refer to the reduced map. The order of the linear resonance must be distinguished from the period of the central two-collision orbit.
+
+The special case $1:4$ corresponds to the golden-ratio equation $c^2-c-1=0$. With $\varphi=(1+\sqrt5)/2$, we have
+\begin{equation}
+ c_{1:4}=-\frac1{\varphi},\qquad
+ \cos\gamma_{1:4}=\frac1{\varphi},\qquad
+ \tan\gamma_{1:4}=\sqrt{\varphi},
+ \label{eq:golden-wedge}
+\end{equation}
+where $\gamma=\pi-2\alpha$. Thus $\alpha_{1:4}\simeq64.086^\circ$, $\gamma_{1:4}\simeq51.827^\circ$. The relation of this special angle to the golden ratio was previously established in the focal representation in \cite[p.~242]{Maslovsky2015}; here it is expressed through the wedge opening angle and subsequently generalized to asymmetric wedges.
+
+\begin{table}[htbp]
+ \centering
+ \caption{Selected resonances of the symmetric wedge. $N$ is the order of the linearized full return.}
+ \label{tab:symmetric-resonances}
+ \begin{tabular}{c|r|c}
+ $(m:n)_{\mathrm{red}}$ & $\alpha_{m:n}$ & $N$\\ \hline
+ $1:3$ & $55.735^\circ$ & 3\\
+ $1:4$ & $64.086^\circ$ & 2\\
+ $1:5$ & $69.235^\circ$ & 5\\
+ $1:6$ & $72.687^\circ$ & 3\\
+ $1:8$ & $77.011^\circ$ & 4\\
+ $1:10$ & $79.608^\circ$ & 5
+ \end{tabular}
+\end{table}
+
+\subsection{Resonance condition for the asymmetric wedge}
+For the full return \eqref{eq:central-return}, set $\mathcal K=A_1A_2$. Then $\chi=2\mathcal K-1$. In the nondegenerate elliptic case, the resonance $(\ell:N)_{\mathrm{ret}}$, $0<\ell<N/2$, $\gcd(\ell,N)=1$, is determined by
+\begin{equation}
+ \boxed{\mathcal K=\cos^2\frac{\pi\ell}{N}.}
+ \label{eq:asymmetric-resonance}
+\end{equation}
+The boundary value $\mathcal K=0$ corresponds to the repeated eigenvalue $-1$; we examine it separately because the matrix may have a nontrivial Jordan block.
+
+The parameters $u=\cot\alpha$, $v=-\cot\beta$, $\gamma=\beta-\alpha$ are related by
+\[
+ uv=1-(u+v)\cot\gamma,\qquad
+ u+v=\frac{\sin\gamma}{\sin\alpha\sin\beta}.
+\]
+Substituting these identities into the product of the coefficients \eqref{eq:linear-coefficients}, we obtain the alternative expression
+\begin{equation}
+ \mathcal K=1-3\sin^2\gamma\cos^2\gamma
+ -\frac{\sin^4\gamma\cos\gamma}{\sin\alpha\sin\beta}.
+ \label{eq:resonance-geometric}
+\end{equation}
+At fixed $\gamma$, the quantity $\sin\alpha\sin\beta$ attains its maximum in the symmetric wedge. Thus asymmetry decreases $\mathcal K$ for an acute wedge and increases it for an obtuse wedge. For $\gamma>\pi/2$, the symmetric value satisfies $\mathcal K>1$, so the regular central orbit of an obtuse wedge is hyperbolic. For $\gamma=\pi/2$, we have $\mathcal K=1$. In an acute wedge, $uv<1$, so both existence conditions \eqref{eq:central-existence} are automatically satisfied.
+
+To construct resonance curves in the space of angles, introduce the inclination of the bisector $\zeta=(\alpha+\beta-\pi)/2$. Since $\sin\alpha\sin\beta=(\cos\gamma+\cos2\zeta)/2$, \eqref{eq:resonance-geometric} yields
+\begin{equation}
+ \cos2\zeta=
+ \frac{2\sin^4\gamma\cos\gamma}
+ {1-3\sin^2\gamma\cos^2\gamma-\mathcal K}
+ -\cos\gamma.
+ \label{eq:resonance-contours}
+\end{equation}
+For $0<\gamma<\pi/2$, only real solutions with $|\zeta|<(\pi-\gamma)/2$ and a nonzero denominator are admissible. Equation \eqref{eq:resonance-contours} explicitly parametrizes the resonance curves by the opening angle, without numerical root finding for a two-variable function.
+
+\subsection{Metallic parametrization}
+Introduce $z=\tan\gamma$ for $\gamma\ne\pi/2$ and the polynomial
+\[
+ P_t(z)=z^2-tz-1.
+\]
+Equation \eqref{eq:linear-coefficients} gives
+\begin{equation}
+ A_1=-\frac{P_u(z)}{1+z^2},\qquad
+ A_2=-\frac{P_v(z)}{1+z^2}.
+ \label{eq:metallic-factors}
+\end{equation}
+The general resonance condition thus becomes
+\begin{equation}
+ \boxed{\displaystyle
+ P_u(z)P_v(z)=(1+z^2)^2\cos^2\frac{\pi\ell}{N}.}
+ \label{eq:metallic-resonance}
+\end{equation}
+This factorization involves two quadratic polynomials, each determined by the inclination of one wall. The parameters are not independent: $z=(u+v)/(1-uv)$.
+
+Consider the function
+\begin{equation}
+ \mathcal M(t)=\frac{t+\sqrt{t^2+4}}{2},\qquad
+ \mathcal M(t)-\frac1{\mathcal M(t)}=t.
+ \label{eq:metallic-function}
+\end{equation}
+For positive integer $t$, this gives the golden, silver, bronze, and subsequent metallic means (the subfamily with constant term $-1$ in the general classification \cite{Spinadel1999}). Here we use its continuous extension to $t\in\mathbb R$.
+
+At $\mathcal K=0$, equation \eqref{eq:metallic-resonance} separates into two branches:
+\begin{equation}
+ P_u(z)=0\quad\text{or}\quad P_v(z)=0.
+ \label{eq:metallic-curves}
+\end{equation}
+On the first branch, $u=z-1/z$, and the geometric relation between the parameters implies $v=1/z^3$. Hence $u+v=(z^4-z^2+1)/z^3>0$, so $z>0$. This branch therefore lies in the acute-angle sector and has the exact parametrization
+\begin{equation}
+ \boxed{\cot\alpha=z-\frac1z,\qquad
+ \cot\beta=-\frac1{z^3},\qquad
+ z=\mathcal M(\cot\alpha)>0.}
+ \label{eq:metallic-param}
+\end{equation}
+The second branch is obtained by interchanging $u\leftrightarrow v$, i.e., by mirror reflection of the wedge. On the first branch, for $\cot\alpha=k\in\mathbb N$, the opening angle satisfies $\tan\gamma=\mathcal M(k)$; for instance, $k=1$ gives the golden ratio and $k=2$ the silver ratio. Integer values of $k$ are particular geometric examples; the spectral degeneracy condition holds along the entire continuous curve.
+
+The symmetric hierarchy \eqref{eq:resonance-symmetric} can also be expressed through the same function. For $s=\sqrt{1+\cos(2\pi m/n)}>0$, the physical root is
+\[
+ c_{m:n}=-\frac{s}{\mathcal M(1/s)}.
+\]
+For $1:4$, we have $s=1$, recovering \eqref{eq:golden-wedge}.
+
+\subsection{Intersection of the metallic curves and matrix degeneracy}
+If $A_1=0$, $A_2\ne0$, then $SB=A_1A_2-1=-1$ implies that both $S,B$ are nonzero. The full-return matrices on the first and second walls, respectively, become
+\[
+ J^{(1)}=\begin{pmatrix}-1&-2SA_2\\0&-1\end{pmatrix},
+ \qquad
+ J^{(2)}=\begin{pmatrix}-1&0\\2BA_2&-1\end{pmatrix}.
+\]
+Each therefore has a nontrivial Jordan block, and the linear invariants $\tau_1^2$ and $(d_2-d_2^*)^2$ define horizontal and vertical lines, respectively. For $A_2=0$, $A_1\ne0$, the roles of the walls are reversed.
+
+A different situation arises at the intersection of the two curves. From $P_u(z)=P_v(z)=0$ and $z>0$ we obtain $u=v$. Substituting into \eqref{eq:metallic-param} gives
+\[
+ z^4-z^2-1=0.
+\]
+The unique positive solution $z=\sqrt{\varphi}$ agrees with \eqref{eq:golden-wedge}. Only at this point do both full-return matrices equal $-\mathrm{Id}$. Thus the spectral degeneracy along either metallic curve differs from that at their intersection: the matrix has a Jordan block along the curve, whereas the symmetric golden point is a semisimple linear resonance of order two (order four for the reduced map).
+
+The curves intersect transversely. Indeed, from \eqref{eq:metallic-param},
+\[
+ \frac{\mathrm d\alpha}{\mathrm dz}=-\frac{z^2+1}{z^4-z^2+1},
+ \qquad
+ \frac{\mathrm d\beta}{\mathrm dz}=-\frac{3z^2}{1+z^6}.
+\]
+At $z^2=\varphi$, the slope of the first curve is $\mathrm d\beta/\mathrm d\alpha=3/\varphi^3$, and that of the second is its reciprocal. Since $3/\varphi^3\ne1$, the curves are not tangent. Near the intersection, $A_1,A_2$ can serve as local coordinates in parameter space: $\chi+1=2A_1A_2$. Elliptic and hyperbolic sectors therefore alternate across the metallic curves. Fig.~\ref{fig:resonance-diagram} illustrates this structure together with several resonance levels.
+
+\begin{figure}[htbp]
+ \centering
+ \input{../figures/resonance-diagram.tex}
+ \caption{Resonance curves of the central orbit in angle space for $0<\alpha<\pi/2<\beta<\pi$. The solid and dashed blue curves correspond to $A_1=0$ and $A_2=0$; $G$ is their intersection at the symmetric golden point. Gray curves indicate full-return resonances $(1:3)_{\mathrm{ret}}$, $(1:4)_{\mathrm{ret}}$, $(1:6)_{\mathrm{ret}}$ ($\mathcal K=1/4,1/2,3/4$, respectively). The thin dotted line is the symmetry axis $\alpha+\beta=\pi$; the black dash-dotted line represents the orthogonal wedge $\beta-\alpha=\pi/2$. Only the sector with the two walls on opposite sides of the vertical is shown; parametrizations \eqref{eq:resonance-contours}, \eqref{eq:metallic-param} also apply to tilted wedges.}
+ \label{fig:resonance-diagram}
+\end{figure}
+
+At the golden point, $J_{\mathrm{red}}^4=\mathrm{Id}$, so the local dynamics of the fourth iterate are determined by its nonlinear terms.
+
+\section{Nonlinear resonance dynamics}
+\label{sec:nonlinear-resonance}
+
+\subsection{Exact local representation of the symmetric map}
+The linear classification in Sec.~\ref{sec:linear-stability} does not determine the behavior of trajectories at resonance. To analyze the nonlinear terms, consider a symmetric wedge $\beta=\pi-\alpha$ in the elliptic interval $\pi/4<\alpha<\pi/2$. In a sufficiently small neighborhood of the central orbit, successive collisions alternate between the two walls: the central orbit is regular, and the first-collision condition is strict. Thus it suffices here to use the inter-wall branch and the symmetry reduction $\mathcal F=\mathcal R\circ M_{12}$.
+
+Set $k=c^2-c$, $c=\cos2\alpha$, $d^*=2/(2-c)$ and introduce the local coordinates
+\begin{equation}
+ \xi=\sqrt{\frac{d}{d^*}}-1,\qquad
+ \eta=-\frac{\tau}{\tan\alpha\sqrt{dd^*}}.
+ \label{eq:nonlinear-coordinates}
+\end{equation}
+The origin corresponds to the fixed point. To derive the map, set $r=1+\xi$, $w=r+\eta$. Substituting $d=d^*r^2$, $\tau=-d^*r\eta\tan\alpha$ into \eqref{eq:cross-d}, \eqref{eq:cross-tau} and reversing the sign of the second component in accordance with the symmetry reduction, we obtain
+\[
+ r'^2=2-k-r^2+kw^2,\qquad w'=2r'-w.
+\]
+Taking the positive root $r'$ near $r=1$ gives the exact nonlinear map
+\begin{equation}
+ \boxed{\begin{aligned}
+ \xi'&=\sqrt{2-k-(1+\xi)^2+k(1+\xi+\eta)^2}-1,\\
+ \eta'&=\xi'-\xi-\eta.
+ \end{aligned}}
+ \label{eq:exact-local-map}
+\end{equation}
+This equation defines the exact map on the alternating-wall branch. The general theory of formal resonant Hamiltonians for area-preserving maps, including strong resonances of orders three and four, is developed in \cite{GelfreichGelfreikh2009}. The linearization of our map is
+\[
+ L_k=\begin{pmatrix} k-1&k\\ k-2&k-1\end{pmatrix},
+ \qquad \det L_k=1.
+\]
+Equation \eqref{eq:wedge-measure} yields the invariant form $(1+\xi)\,\mathrm d\xi\wedge\mathrm d\eta$, up to a nonzero constant factor. In particular, $P=\xi+\xi^2/2$, $Q=\eta$ are local canonical coordinates. This transformation is tangent to the identity at the origin.
+
+\subsection{Golden resonance and families of period-four orbits}
+At $\alpha=\alpha_{1:4}$, equation \eqref{eq:golden-wedge} gives $k=1$, and \eqref{eq:exact-local-map} simplifies to
+\begin{equation}
+ \xi'=\sqrt{1+2(1+\xi)\eta+\eta^2}-1,\qquad
+ \eta'=\xi'-\xi-\eta.
+ \label{eq:golden-map}
+\end{equation}
+Direct substitution yields the exact relations
+\[
+ \mathcal F(\xi,0)=(0,-\xi),\qquad
+ \mathcal F(0,\eta)=(\eta,0)
+\]
+for sufficiently small $|\xi|,|\eta|$. Thus for every sufficiently small nonzero $a$ there is a cycle
+\begin{equation}
+ (a,0)\longmapsto(0,-a)\longmapsto(-a,0)
+ \longmapsto(0,a)\longmapsto(a,0).
+ \label{eq:golden-cycle}
+\end{equation}
+This is a continuous family of exact orbits of minimal period four. We determine its entire interval of regular existence. In local coordinates, membership in the open phase-space disk requires
+\[
+ d^*\bigl[(1+\xi)^2+\tan^2\alpha\,\eta^2\bigr]<2,\qquad 1+\xi>0.
+\]
+In the golden wedge, $d^*=2/\varphi^2$, $\tan^2\alpha=\varphi^3$. For all four points of the cycle, this condition is equivalent to $|a|<1/\varphi$. It remains to verify that the collisions alternate between the walls. According to criterion \eqref{eq:upright-branch-domain}, a return collision with the same wall is possible when
+\[
+ d^*\bigl[(1+\xi)^2+\varphi^3(\eta+2(1+\xi))^2\bigr]<2.
+\]
+At the points $(\pm a,0)$, the left-hand side is bounded below by $d^*(1-|a|)^2(1+4\varphi^3)>2$, since $1+4\varphi^3=\varphi^6$ and $1-|a|>1/\varphi^2$. At the points $(0,\pm a)$, we have $|2\pm a|>1/\varphi$, which likewise excludes a return collision with the same wall. Thus the exact interval of existence of the regular four-collision family is
+\begin{equation}
+ \boxed{0<|a|<\varphi^{-1}.}
+ \label{eq:golden-amplitude}
+\end{equation}
+The two signs of $a$ describe the same cycle with different initial points. At $|a|=\varphi^{-1}$, three of its points lie on the boundary of the phase-space disk, corresponding to collisions with the vertex. Since four iterates of the reduced map correspond to four physical collisions and a return to the initial wall, these cycles are also physical four-collision orbits. The corresponding open segments of the coordinate axes consist of fixed points of the fourth iterate, and their intersection corresponds to the central orbit.
+
+In the original coordinates, these sets are given by $\tau=0$ and $d=d^*$. The first axis corresponds to normal collisions, and the second to a constant squared normal velocity component. The geometry of the family is thus directly related to the physical meaning of the phase-space coordinates.
+
+\subsection{Monodromy and leading Hamiltonian}
+Differentiating \eqref{eq:golden-map} gives
+\[
+ \mathrm D\mathcal F(\xi,\eta)=
+ \begin{pmatrix} a&b\\ a-1&b-1\end{pmatrix},
+ \quad
+ a=\frac{\eta}{1+\xi'},\quad
+ b=\frac{1+\xi+\eta}{1+\xi'}.
+\]
+Multiplying the four derivative matrices at the points of cycle \eqref{eq:golden-cycle}, we find its exact monodromy matrix
+\begin{equation}
+ \boxed{\mathrm D\mathcal F^4(a,0)=
+ \begin{pmatrix}1&4a^2/(1-a)\\0&1\end{pmatrix}.}
+ \label{eq:golden-monodromy}
+\end{equation}
+For $a\ne0$ this is a nontrivial parabolic shear, whereas at the origin the matrix is the identity. The matrices at the other points of the cycle are conjugate to \eqref{eq:golden-monodromy}. It also follows that any differentiable local integral invariant under $\mathcal F$ is constant on both axes: differentiating $I\circ\mathcal F^4=I$ at $(a,0)$ gives $I_\xi(a,0)=0$, and the second axis is the image of the first. Hence such an integral cannot have a strict isolated extremum at the central point. This does not rule out the existence of an integral.
+
+Expanding \eqref{eq:golden-map} in powers of $\xi,\eta$ gives $\xi'=\eta+\xi\eta-\xi\eta^2+O(\rho^4)$, where $\rho=\sqrt{\xi^2+\eta^2}$. Four successive substitutions yield
+\begin{equation}
+ \boxed{\mathcal F^4(\xi,\eta)=
+ \bigl(\xi+4\xi^2\eta,\ \eta-4\xi\eta^2\bigr)+O(\rho^4).}
+ \label{eq:golden-jet}
+\end{equation}
+The quadratic terms cancel completely. Since the transformation to $P,Q$ is tangent to the identity, the cubic term of \eqref{eq:golden-jet} has the same form in canonical coordinates. With the convention $X_H=(\partial_Q H,-\partial_P H)$, it is generated by the homogeneous Hamiltonian
+\begin{equation}
+ \boxed{H_4(P,Q)=2P^2Q^2.}
+ \label{eq:golden-hamiltonian}
+\end{equation}
+This is the leading term of the formal effective Hamiltonian of the fourth iterate. Its nonzero level sets are hyperbolas $PQ=\mathrm{const}$, and its zero level consists of the two axes. The equations of motion $\dot P=4P^2Q$, $\dot Q=-4PQ^2$ describe local expansion and contraction along these hyperbolas. In the complex variable $Z=P+iQ=r e^{i\theta}$, the Hamiltonian takes the form
+\begin{equation}
+ H_4=\tfrac14(|Z|^4-\operatorname{Re}Z^4)
+     =\tfrac14 r^4(1-\cos4\theta).
+ \label{eq:golden-degenerate-hamiltonian}
+\end{equation}
+Thus the coefficients of the radial and resonant terms of the fourth-order normal form \cite{GelfreichGelfreikh2009} have equal magnitudes. This is a degenerate limiting case: $H_4\ge0$, but it vanishes along four rays. In the exact map, these directions correspond to the families \eqref{eq:golden-cycle}.
+
+\subsection{Nonlinear instability of the central orbit of the golden wedge}
+Let $G=\mathcal F^4$. In a regular neighborhood of the origin, $G$ is analytic, fixes both axes pointwise, and preserves the form $(1+\xi)\,\mathrm d\xi\wedge\mathrm d\eta$. Consequently, $\det DG=1$ at every point on the axes. On $\eta=0$, the identity $G(\xi,0)=(\xi,0)$ implies $\partial_\xi G_1=1$, $\partial_\xi G_2=0$, and hence $\partial_\eta G_2=1$. Similarly, on $\xi=0$ we have $\partial_\xi G_1=1$. Analyticity, pointwise invariance of the axes, and these derivative identities imply that $G_1-\xi$ is divisible by $\xi^2\eta$ and $G_2-\eta$ by $\xi\eta^2$. Taking \eqref{eq:golden-jet} into account gives the exact local representation
+\begin{equation}
+ \begin{aligned}
+ G_1(\xi,\eta)&=\xi+\xi^2\eta\,U(\xi,\eta),\\
+ G_2(\xi,\eta)&=\eta-\xi\eta^2\,V(\xi,\eta),
+ \end{aligned}
+ \qquad U(0,0)=V(0,0)=4,
+ \label{eq:golden-factorization}
+\end{equation}
+where $U,V$ are analytic.
+
+Choose $\delta>0$ sufficiently small that the map is physically regular on the square $[0,\delta]^2$, with $U\ge c_0>0$, $0<V\le C_0$, and $C_0\delta^2<1/2$. For any initial point $(\xi_0,\eta_0)\in(0,\delta)^2$, as long as the iterates remain in the square, $\xi_n$ strictly increases while $\eta_n$ decreases and remains positive. Suppose that the trajectory never leaves the square. Then
+\[
+ \xi_{n+1}-\xi_n\ge c_0\xi_0^2\eta_n,\qquad
+ \eta_{n+1}=\eta_n(1-\xi_n\eta_n V(\xi_n,\eta_n)).
+\]
+Since $0<\xi_n\eta_n V<1/2$,
+\[
+ \frac1{\eta_{n+1}}-\frac1{\eta_n}
+ =\frac{\xi_n V(\xi_n,\eta_n)}
+ {1-\xi_n\eta_n V(\xi_n,\eta_n)}\le2C_0\delta.
+\]
+It follows that $\eta_n\ge(\eta_0^{-1}+2C_0\delta n)^{-1}$ and the series $\sum_{n\ge0}\eta_n$ diverges. The first inequality then contradicts boundedness of $\xi_n$. Thus every such initial point leaves the square through its right boundary after finitely many iterations. Since the initial point can be chosen arbitrarily close to the origin, the central orbit of the golden wedge is nonlinearly unstable in the sense of Lyapunov. This conclusion holds for the exact billiard, although the linear monodromy of the fourth iterate is the identity and both Lyapunov exponents on the central orbit itself vanish.
+
+\subsection{Third-order resonance and numerical comparison}
+For the symmetric resonance $1:3$, we have $k=1/2$. Expanding three iterates of \eqref{eq:exact-local-map} in the same way gives
+\begin{equation}
+ \mathcal F^3(\xi,\eta)=
+ \left(\xi-\frac32\xi\eta,\ 
+       \eta-\frac94\xi^2+\frac34\eta^2\right)+O(\rho^3).
+ \label{eq:third-jet}
+\end{equation}
+The leading Hamiltonian in canonical coordinates is
+\begin{equation}
+ H_3(P,Q)=\frac34P(P^2-Q^2).
+ \label{eq:third-hamiltonian}
+\end{equation}
+The zero level of this cubic form consists of three straight lines. Thus the first nonzero nonlinear term of the third iterate is quadratic, whereas that of the fourth iterate at the golden resonance is cubic.
+
+\begin{figure}[htbp]
+ \centering
+ \input{../figures/nonlinear-resonances.tex}
+ \caption{Local stroboscopic phase portraits computed from the exact billiard map. (a) $\mathcal F^3$ at the symmetric resonance $(1:3)_{\mathrm{red}}$; gray dashed lines indicate the zero level of the leading cubic form in coordinates $(\xi,\eta)$. (b) $\mathcal F^4$ at the golden resonance; orange dashed lines indicate exact families of four-collision orbits. (c) $\mathcal F^4$ at $\alpha=\alpha_{1:4}+\pi/600$. (d) Resonance $(1:3)_{\mathrm{ret}}$: third iterate of the full return to the first wall of an asymmetric wedge, $\alpha=\pi/3$, $\beta\simeq1.64807$, $A_1A_2=1/4$; local coordinates \eqref{eq:nonlinear-coordinates} with $d^*=d_1^*$. All points are obtained from regular alternating-wall trajectories; forward and backward iterations are used in (a), (b), and (d), and forward iterations in (c). Iterations terminate upon leaving the plotted window or reaching the prescribed number of steps. The dashed lines in (a) are not exact separatrices of the nonlinear map.}
+ \label{fig:nonlinear-resonances}
+\end{figure}
+
+Fig.~\ref{fig:nonlinear-resonances} compares the local structures of third- and fourth-order resonances, detuning from the golden resonance, and an example of an asymmetric wedge on the resonance curve $\mathcal K=1/4$. In the symmetric cases, we use \eqref{eq:exact-local-map}, independently checked against physical collision times; in the asymmetric case, we use the flight and reflection equations directly. The choice of stroboscopic step eliminates the rapid rotation of the linear part at exact resonance. For comparison with the local portraits, Fig.~\ref{fig:global-golden} shows the global phase portrait of the golden wedge. Mirror symmetry allows us to use a single phase-space disk: successive collisions with the same wall are described by \eqref{eq:same-wall-map}, while the sign of $\tau$ is reversed after an inter-wall transition. The points of the exact four-collision family form the segments $\tau=0$, $2/\varphi^6<d<2$ and $d=d^*$, $|\tau|<\sqrt{2d^*-(d^*)^2}$. Their endpoints, which correspond to singular cycles, are excluded. The portrait demonstrates the applicability of the phase-space coordinates throughout the domain.
+
+\begin{figure}[htbp]
+ \centering
+ \input{../figures/global-golden.tex}
+ \caption{Global phase portrait of the symmetric golden wedge in coordinates $(d,\tau)$. Blue points represent 600 successive states for each of 52 initial conditions (15\,877 points after thinning on a spatial grid). The gray dashed curve marks the physical boundary of the same-wall return branch, and the orange dashed lines indicate the regular family of four-collision orbits \eqref{eq:golden-amplitude}; the endpoints of the segments are excluded. The wall index is eliminated by mirror symmetry.}
+ \label{fig:global-golden}
+\end{figure}
+
+The well-known phenomenon of breathing chaos consists in a nonmonotonic variation of the fraction of chaotic regions as the billiard parameters change \cite{Richter1990}. The exact families, monodromy matrix, and leading Hamiltonians obtained here characterize the local resonance structure. Establishing a quantitative relation to the measure of the global chaotic region and the distribution of Lyapunov exponents requires a separate investigation.
+
+\section{Conclusions}
+\label{sec:conclusions}
+
+The principal new result of this work is an oriented phase-space representation of the gravitational wedge billiard, extending the previously proposed geometric approach based on the foci of parabolic trajectories. The coordinates $(d,\tau)$ resolve the ambiguity of the focal map, have a direct physical interpretation, and reduce the domain of admissible states on either upward-extending wall to a unit disk independent of its inclination. In these coordinates, consecutive collisions with the same wall are described by a linear map. We have obtained explicit inter-wall branches for the asymmetric wedge, the criterion for selecting the first physical collision, and the invariant measure of the map.
+
+For the known central two-collision orbit, we have obtained compact expressions for its coordinates, conditions for regular existence, and criteria for linear stability. The analytical parametrization of resonance curves reveals a connection between spectral degeneracy and generalized metallic means. The symmetric golden wedge corresponds to the transverse intersection of two degeneracy curves, where both full-return matrices equal $-\mathrm{Id}$.
+
+At the golden resonance, we have established the existence of a continuous family of four-collision orbits with amplitudes $0<|a|<\varphi^{-1}$, determined its exact monodromy, and proved nonlinear instability of the central orbit in the sense of Lyapunov. We have derived the leading Hamiltonians for the third- and fourth-order resonances; at the golden resonance, the radial and resonant fourth-order terms have equal coefficient magnitudes. Numerical phase portraits of the exact map agree with these expansions.
+
+The proposed mathematical framework provides a basis for further investigation of nonlinear integrals of motion and of the relation between local resonance structure and global chaotic dynamics. These questions are beyond the scope of the present work.
+\bibliographystyle{unsrt}
+\bibliography{../references}
+\end{document}
