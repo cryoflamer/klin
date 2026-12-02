@@ -43,3 +43,5 @@ Python 3, sympy, mpmath.
 - З research/scripts: `OPENBLAS_NUM_THREADS=1 python klin_wall_hom.py 39` — розклад стінки до y^40; `OPENBLAS_NUM_THREADS=1 python klin_wall_fit9.py` — Padé-анзаци, holdout, геометрія та 1000 ударів. Обидва скрипти виконано локально. Див. документ 33 та Issue #3.
 
 - `python research/scripts/verify_semicircle_oscillator.py` — незалежне векторне трасування 66660 фізичних ударів плюс окреме четверте повернення, точна півкругла реалізація універсальної карти; NumPy 2.3.5, виконано. Див. документ 34.
+
+- `python research/scripts/verify_integrable_lens.py` — символічні тотожності обох інволюцій та незалежне трасування 90900 ударів зі спільним законом зсуву. SymPy 1.14.0, NumPy 2.3.5, виконано; див. документ 36 та Issue #4.
