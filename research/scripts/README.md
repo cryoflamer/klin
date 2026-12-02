@@ -71,3 +71,5 @@ Python 3, sympy, mpmath.
 - `47/nullspace.py` — після quartic.py; локальний constrained least squares нев'язки в K256, незалежний контроль N384/512, негативний результат ефективності. Виконано.
 
 - `47/adaptive.py` — після quartic.py; Nfit192–512, контроль N768, M16. Виконано.
+
+- `47/scale.py` — M24/32/48, Nfit256/512, контроль N768, виконано. Див. 47 §4.
