@@ -35,3 +35,5 @@ Python 3, sympy, mpmath.
 - `g++ -O3 -std=c++17 -DNATIVE_QUAD verify_universal_fast.cpp -lquadmath -o /tmp/klin-fast` (з research/scripts); `/tmp/klin-fast 10 four .01 universal_four_quad_checkpoint.txt` — останній перевірений крок H40 з відновленням. Без checkpoint: `/tmp/klin-fast 9 four .01`; mode mixed — два коефіцієнти, mode four — чотири. Чисельна арифметика, не точні дроби. `OPENBLAS_NUM_THREADS=1 python verify_smooth_grid_invariance.py` — точна раціональна компенсація H8, чисельний контроль гладкої модифікації та побітова рівність двох скінченних квантових матриць. Див. документ 29.
 
 - `python research/scripts/verify_oscillator_inverse.py` — символічна перевірка точного лінійного розв'язку і локальної першої стаціонарно-фазової поправки для логарифмічної f, чисельний контроль шести інтегралів. Виконано окремим процесом, SymPy 1.14.0/NumPy 2.3.5/SciPy 1.17.0. Див. документ 30.
+
+- `python research/scripts/verify_anharmonic_inverse.py` — точний символічний розрахунок першої та другої формальної фазових поправок для довільного n і нерезонансного кута; SymPy 1.14.0, виконано, усі assert пройшли. Див. документ 31.
