@@ -69,3 +69,5 @@ Python 3, sympy, mpmath.
 - `47/quartic.py` — сім розподілів квартічної основи, двостінковий Newton, DVR N128/384; запуск з окремого робочого каталогу, OPENBLAS_NUM_THREADS=1. Виконано. Див. 47.
 
 - `47/nullspace.py` — після quartic.py; локальний constrained least squares нев'язки в K256, незалежний контроль N384/512, негативний результат ефективності. Виконано.
+
+- `47/adaptive.py` — після quartic.py; Nfit192–512, контроль N768, M16. Виконано.
