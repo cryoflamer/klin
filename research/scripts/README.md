@@ -47,3 +47,5 @@ Python 3, sympy, mpmath.
 - `python research/scripts/verify_integrable_lens.py` — символічні тотожності обох інволюцій та незалежне трасування 90900 ударів зі спільним законом зсуву. SymPy 1.14.0, NumPy 2.3.5, виконано; див. документ 36 та Issue #4.
 
 - `python research/scripts/verify_even_anharmonic.py` — точні формальні фазові поправки ε², ε⁴ при k=8/5, компенсація парними степенями і контроль монотонності Штурмом; SymPy 1.14.0, виконано. Див. документ 37.
+
+- `python research/scripts/verify_two_potential_order8.py` — точна QQ_I компенсація ε⁶, ε⁸, ранги й корекція вільного напряму нижчих порядків; Python 3.13.5, SymPy 1.14.0, виконано. Див. документ 38.
