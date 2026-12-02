@@ -35,19 +35,19 @@ function generate(){
  }
  if(coords.length)paths.push(" \\draw[blue!65!black,only marks] plot[mark=*,mark size=.25pt] coordinates {"+coords.join(" ")+"};");
  }
- const guide3=kind===3?String.raw` \draw[gray,densely dashed,line width=.45pt] (0,-.09)--(0,.09);
- \draw[gray,densely dashed,line width=.45pt] plot[domain=-.09:.09,samples=61] (\x,{\x+\x*\x/2});
- \draw[gray,densely dashed,line width=.45pt] plot[domain=-.09:.09,samples=61] (\x,{-\x-\x*\x/2});`:"";
- const guide4=kind===4?String.raw` \draw[orange!70!black,densely dashed,line width=.85pt] (-.09,0)--(.09,0) (0,-.09)--(0,.09);`:"";
+ const guide3=kind===3?String.raw` \draw[black!55,densely dashed,line width=.75pt] (0,-.09)--(0,.09);
+ \draw[black!55,densely dashed,line width=.75pt] plot[domain=-.09:.09,samples=61] (\x,{\x+\x*\x/2});
+ \draw[black!55,densely dashed,line width=.75pt] plot[domain=-.09:.09,samples=61] (\x,{-\x-\x*\x/2});`:"";
+ const guide4=kind===4?String.raw` \draw[orange,densely dashed,line width=1.05pt] (-.09,0)--(.09,0) (0,-.09)--(0,.09);`:"";
  const panel=String.raw`\begin{minipage}[t]{.48\linewidth}
 \centering
-\begin{tikzpicture}[x=27cm,y=27cm,>=Stealth]
+\begin{tikzpicture}[x=22cm,y=22cm,>=Stealth]
  \path[use as bounding box] (-.12,-.12) rectangle (.125,.125);
  \draw[->,thin] (-.09,0)--(.103,0) node[right] {$\xi$};
  \draw[->,thin] (0,-.09)--(0,.103) node[above] {$\eta$};
  \begin{scope}
  \clip (-.09,-.09) rectangle (.09,.09);
-`+guide3+"\n"+paths.join("\n")+"\n"+guide4+String.raw`
+`+paths.join("\n")+"\n"+guide3+"\n"+guide4+String.raw`
  \end{scope}
  \draw[thin] (-.09,-.09) rectangle (.09,.09);
  \foreach \j/\lab in {-.06/-0.06,.06/0.06}{
