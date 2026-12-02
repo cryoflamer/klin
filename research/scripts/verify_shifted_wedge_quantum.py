@@ -38,7 +38,6 @@ class Model:
         UA=(DFT*np.exp(1j*VA/self.hbar))@DFT.conj().T
         F=(W[:,None]*UA[::-1,:])*W[None,:]
         self.F=DFT.conj().T@F@DFT
-        self.F2=self.F@self.F
         self.B,self.D=basis(q,modes,order,rho)
         self.qfine=np.linspace(-Q_MAX,Q_MAX,8193)
         _,self.Dfine=basis(self.qfine,modes,order,rho)
