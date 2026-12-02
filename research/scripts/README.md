@@ -81,3 +81,5 @@ Python 3, sympy, mpmath.
 - `python research/scripts/48/third.py` — точна символьна рекурсія у Q(i,√201)[n], компенсація b³; виконано, див. документ 48.
 
 - З research/scripts/49: `PYTHONPATH=../48 python higher.py 5` — точна символічна компенсація b⁴,b⁵, незалежна перевірка діагональних моментів та повторна фазова рекурсія; виконано, див. документ 49.
+
+- З research/scripts/49: `OPENBLAS_NUM_THREADS=1 PYTHONPATH=../48 python test_orders.py` — DVR порівняння порядків 2–5 і корекція 48 рівнів із контролем N768; виконано, див. документ 49.
