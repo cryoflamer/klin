@@ -261,6 +261,19 @@ Thus $d$ is the square of the normal velocity component, and $\tau$ is the signe
 \end{equation}
 For an inclined or vertical wall with $\sin\alpha>0$, this height uniquely determines a point on the line. Consequently, $(d,\tau)$, together with the wall and the side of reflection, are state coordinates at a regular collision. The grazing case $d=0$ is excluded.
 
+In dimensional variables, these relations take the form
+\[
+ d=\frac{mv_n^2}{E},\qquad \tau=-\frac{mv_sv_n}{E},
+\]
+where $v_s$ and $v_n$ are the projections of the dimensional incoming velocity onto $\mathbf e$ and $\mathbf n_0$, respectively. Thus $d/2$ is the fraction of the total mechanical energy carried by the normal component of the kinetic energy. Both coordinates can be interpreted in terms of the components of a normalized kinetic tensor:
+\[
+ \mathsf K=\frac{m}{2E}
+ \begin{pmatrix}v_s^2&v_sv_n\\v_sv_n&v_n^2\end{pmatrix}
+ =\frac12\begin{pmatrix}\tau^2/d&-\tau\\-\tau&d\end{pmatrix},
+ \qquad d>0.
+\]
+The quantity $\tau$ characterizes the mixed component of this tensor; for a fixed sign of $v_n$, its sign is determined by the direction of tangential motion. Upon elastic reflection, the diagonal components of the tensor are conserved, whereas the mixed component changes sign.
+
 From $v_x=p\cos\alpha-q\sin\alpha$ and $h=1-Y=v_x^2$, we obtain for the incoming and outgoing parabolas
 \begin{equation}
  h=\frac{(\tau\cos\alpha+d\sin\alpha)^2}{d},
@@ -312,6 +325,18 @@ Consider a segment $A_1A_2$ with heights $y_1<y_2\le1$ and set $r_i=1-y_i$. Equa
  (d-(1-y))^2+\tau^2=(1-y)^2.
  \label{eq:phase-height-circle}
 \end{equation}
+The physical meaning of this family of circles becomes apparent when the velocity is parametrized by the oriented angle $\chi$, measured from $\mathbf n_0$ toward $\mathbf e$:
+\[
+ q=\sqrt{2(1-y)}\cos\chi,\qquad
+ p=\sqrt{2(1-y)}\sin\chi.
+\]
+Then
+\[
+ d=(1-y)(1+\cos2\chi),\qquad
+ \tau=-(1-y)\sin2\chi.
+\]
+The radius $1-y$ of each circle equals the fraction of the total mechanical energy carried by the kinetic energy, and the polar angle about the center $(1-y,0)$ is $-2\chi$ modulo $2\pi$. For a specified side of reflection, the sign of $q$ is fixed, so the incoming velocity directions at a fixed height $y<1$ uniquely parametrize the corresponding circle except for the origin.
+
 All such circles are tangent at the origin. The condition $y_1<y_K<y_2$ is equivalent to the inequalities
 \begin{equation}
  \begin{aligned}
