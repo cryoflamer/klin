@@ -61,3 +61,5 @@ Python 3, sympy, mpmath.
 - `OPENBLAS_NUM_THREADS=1 python research/scripts/verify_programmed_kerr.py` — символьні тотожності трьох квадратур і чисельна діагностика Lie/Strang Kerr-синтезу, dim96/192; виконано, див. документ 43.
 
 - `OPENBLAS_NUM_THREADS=1 python research/scripts/verify_pattern_kerr.py` — незалежні квадратури біортогональності та Fock-суми моментів Kerr; виконано, див. документ 44.
+
+- `OPENBLAS_NUM_THREADS=1 python research/scripts/verify_pattern_newton.py` — точні матричні елементи, незалежна квадратура, Newton у компресіях 128–384, далекі резонанси й квартічна основа; виконано, див. документ 45.
