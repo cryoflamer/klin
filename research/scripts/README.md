@@ -51,3 +51,5 @@ Python 3, sympy, mpmath.
 - `python research/scripts/verify_two_potential_order8.py` — точна QQ_I компенсація ε⁶, ε⁸, ранги й корекція вільного напряму нижчих порядків; Python 3.13.5, SymPy 1.14.0, виконано. Див. документ 38.
 
 - `python research/scripts/verify_exact_quantum_mcmillan.py` — відтворення виконаних символічних перевірок ядра і класичного дефекту та чисельної перевірки шести фаз Макміллана; див. документ 39.
+
+- `OPENBLAS_NUM_THREADS=1 python research/scripts/verify_spheroidal_connection.py` — символьні параметри сфероїдального рівняння, cardinal test і незалежна перевірка двох фаз через коефіцієнти зв'язку; виконано. Див. документ 40.
