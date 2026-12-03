@@ -71,8 +71,7 @@ def main():
   dv,info=gmres(op,f,rtol=1e-7,atol=1e-12,restart=35,maxiter=3,callback=cb,callback_type='pr_norm');print('GMRES',it,info,count,np.linalg.norm(dv),np.linalg.norm(op@dv-f),flush=True)
   for fac in [1,.5,.25,.125]:
    try:
-    new=unpack(v+fac*dv,n,R);ss,tt=cycle(new,sign,n);ff=vec(tt.out)-vec(new)
-    print('TRY',fac,np.linalg.norm(ff),flush=True)
+    new=unpack(v+fac*dv,n,R);ss,tt=cycle(new,sign,n);ff=vec(tt.out)-vec(new);print('TRY',fac,np.linalg.norm(ff),flush=True)
     if np.linalg.norm(ff)<np.linalg.norm(f):break
    except Exception as e:print('REJECT',repr(e),flush=True)
   else:break
