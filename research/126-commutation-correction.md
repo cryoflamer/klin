@@ -22,3 +22,27 @@ First correction worsens held-out composition gradient RMS. Other three substant
 |23184|.018910711839613334|.02102882|-.0434012|
 
 Thus scale errors worsen at steps3,4 and improve at step5. Commutation control is insufficient as sole criterion; correction changes physical action and may introduce relevant perturbations even while reducing defect. No claim of convergence or spectral eigenvalue. Initial input and all references as 125; float64 NumPy2.3.5 SciPy1.17.0 Numba0.65.1. Script project.py preserved in 126; actual run used absolute /tmp/klin125/s32.log and import fallback /tmp/klin125; repository version changes only these paths to CLI and relative import. From scripts/126 run OPENBLAS_NUM_THREADS=1 python project.py 6 .001 /path/to/s32.log. Source hash 3fbc5004233bac2d04479a3d746b7c6d7e03f202 matches path-adjusted local file. Next: restrict corrections to preserve diagonal action profiles and compare independently. No literature novelty claim or Planck constant inference.
+
+
+## Diagonal and anchor-jet preserving correction
+
+Restrict each correction to (X/R-Z/R)^2 Q(X,Z), where Q has the same reversal symmetry and Q(0,0)=0. Then the entire diagonal action and all derivatives of order ≤2 at the origin are preserved exactly. The basis is obtained from the previous degree≤6 symmetric basis by subtracting its origin value and multiplying by the square; degree≤8, each nonzero coefficient vector normalized, same weights and lambda. This is a linear restriction, not a claim of a unique best approximation. All five iterations completed on the same square, same data and diagnostics. Four corrections preserve sampled diagonal values (65 points per function) within 6.22e-15 and anchor action/gradient/Hessian within 3.56e-15. Float64 roundoff. Max raw reversal error on completed grids 5.99e-13, max join residual 2e-11. Results:
+|after step|held-out gradient-defect RMS before|after|direct P error before|after|
+|--:|--:|--:|--:|--:|
+|1|5.17854e-7|6.34646e-7|2.77506e-6|2.44824e-6|
+|2|4.74955e-6|5.47302e-7|1.97477e-5|1.31800e-6|
+|3|4.01906e-6|6.43183e-7|1.56943e-5|2.49839e-6|
+|4|4.67316e-6|5.39435e-7|1.89902e-5|1.31800e-6|
+
+Final direct commutator X error 1.07263257e-5, P error 1.68304244e-5 on 25 successful points, vs 0.13202757 and .19844217 uncorrected. All diagnostics have same successful-point counts as first variant. Relative scale errors:
+|q|predicted area ratio|relative error|
+|--:|--:|--:|
+|72|.01848806762629144|-1.28315e-9|
+|305|.006357535417146486|-.000154482116|
+|1292|.018533459527249534|.000840657692|
+|5473|.006345619537657747|-.002224988013|
+|23184|.018769506362602814|.013404836902|
+
+At final iteration error falls to 1.34%, better than unrestricted correction (2.10%) and uncorrected (4.34%). Earlier steps not uniformly improved. Holding diagonal and anchor jet does not constrain all off-diagonal values used in subsequent compositions. This is a negative result for using commutator alone as RG residual; no evidence of a converged pair or reliable spectrum. The approximation can have a relevant perturbation within the commuting subspace. Possible next experiment: control projection error with derivative-informed interpolation on identical domain and compare higher precision and degree, then examine full-cycle functional residual and parameter sensitivity rather than only commutator. A stronger alternative is representing a common conjugacy or exact commuting pair, but no such representation constructed. No claim of integrability or novelty.
+
+Reproduce from scripts/126: OPENBLAS_NUM_THREADS=1 python diagonal.py 6 .001 /path/to/s32.log. Blob 5d4110f5b287a6f14138ddeba15d86306a1595ca matches executed source. Same library versions and reference scales as above. Both variants used the same exact initial samples from 125. No new critical parameter estimate.
