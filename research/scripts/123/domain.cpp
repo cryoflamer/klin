@@ -1,0 +1,7 @@
+#include "chain.hpp"
+Q norm(Mat a,Mat b){return fmaxq(fmaxq(fabsq(a.a-b.a),fabsq(a.b-b.b)),fmaxq(fabsq(a.c-b.c),fabsq(a.d-b.d)));}
+int main(int argc,char**argv){int m=atoi(argv[1]);Q K=dec(KS[m-4]);Orb a=make(1,m,0),b=make(m,m*m+1,0);for(int i=0;i<=200;i++)solve(a,K*i/200);seed(b,a);solve(b,K);auto sb=measure(b,K);Q y=Q(b.p)/b.q+full(b)[1];Surface A(b,K,sb.g,sb.A,y),B(a,K,sb.g,sb.A,y);Chain C(A,B,m);V z(m+2);for(int i=1;i<=m;i++)z[i]=Q(i)/m;C.solve(0,0,z);V origin=C.z;Q r=fabsq(origin[1]),t=r/fabsq(C.J().b),area=r*t,dp=-C.values.front()[1],W0=0;for(auto &v:C.values)W0+=v[0];
+ // reference only after composition normalization
+ Orb next=make(m*m+1,m*m*m+2*m,0);seed(next,b);solve(next,K);Surface ref(next,K,sb.g,sb.A,y);
+ for(int i=-1;i<=1;i++)for(int j=-1;j<=1;j++){Q X=Q(i)/8,Z=Q(j)/8,x=r*X,w=r*Z;try{C.solve(x,w,origin);Q extent=0,action=0,mix=0,pivot=100;for(auto u:C.z)extent=fmaxq(extent,fabsq(u));for(auto &v:C.values){action+=v[0];mix=fmaxq(mix,v[4]);pivot=fminq(pivot,v[6]);}auto v=ref.eval(x,w);Mat D=C.J(),R=jac(v);Q jacerr=norm(D,R);Q err=fabsq((action-W0-v[0])/area);Q grad=fmaxq(fabsq(C.values.front()[1]-v[1]),fabsq(C.values.back()[2]-v[2]))/t;std::cout<<"GRID "<<m<<" "<<next.q<<" "<<i<<" "<<j<<" "<<C.iter;for(Q val:{extent,C.mismatch(),err,grad,jacerr,pivot})std::cout<<" "<<fmt(val);std::cout<<std::endl;}catch(std::exception&e){std::cout<<"FAIL_GRID "<<m<<" "<<i<<" "<<j<<" "<<e.what()<<std::endl;}}
+}
