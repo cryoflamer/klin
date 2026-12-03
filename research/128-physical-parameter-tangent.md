@@ -47,3 +47,17 @@ Degree40 final area error ~.0694%, versus 4.34% at degree32; no uniform monotoni
 ## Reproduction
 
 Actual /tmp/klin128, GCC14.2.0/libquadmath; NumPy2.3.5 SciPy1.17.0 Numba0.65.1 as 125. Source hashes match executed files: tangent.cpp 8cc8e0f4d8d78fc8f2449893b284f3dd49b8629d, samplek.cpp 83515e1204039186447bb1a504355105c453ceac, compare.py 2632776183506cb9fc73a86dab0c64d8f6405948. Compile both C++ scripts with g++ -O2 file.cpp -lquadmath -o executable, from 128 directory. Run tangent 4 23184 from directory containing 119 seed (generate as 119). samplek is 124 sampler accepting optional K: ./samplek 4 17 32 .95 .804726446277794 > plus.log; same with .804724446277794 > minus.log; ./samplek 4 17 40 .95 > d40.log; ./samplek 4 17 32 .95 .804732246277794 > tuned.log. Reuse unshifted degree32 s32.log from 125. Run OPENBLAS_NUM_THREADS=1 python compare.py n .95 input.log base for each. Parse SCALE area field and RESIDUE rows; exact tangent columns m,gen,q,R,g,A,R_K,log(g)_K,log(b)_K,log(A)_K,fdR,fdA,relative FD discrepancies. All five runs completed five full square steps (degree32 baseline, plus, minus, compensated; degree40 baseline), 4*5*2*1089+5*2*1681=60370 new action values, not counting initial sampling and exact references. No interval certification, no new literature novelty claim. Next: use stable high-order/derivative-informed representation and test full-cycle functional residual in shared chart; physical parameter tangent is now a measurable diagnostic, not a substitute for spectrum.
+
+
+## Degree48 control
+
+Same K0, square R=.95, no commutation correction or K compensation; n48 (2401 nodes per action), five complete autonomous iterations. Relative area errors and signed absolute residue errors:
+|q|area relative error|residue error|
+|--:|--:|--:|
+|72|-1.03377306715e-11|2.14280097832e-8|
+|305|-3.70408716255e-7|1.25802800538e-7|
+|1292|-1.13136429976e-5|-8.02569840627e-6|
+|5473|3.25355218949e-5|3.01871483698e-5|
+|23184|-8.74987249623e-5|-7.5410375793e-5|
+
+Last scale predicted .01851961168065698, last residue .17916380225250605. At fixed K0 the final area error falls from 4.3401% (n32) to .0694007% (n40) to .00874987% (n48). All n48 sampled error magnitudes improve over n40. This supports numerical convergence over the five tested iterations, not an infinite-generation limit. Reproduce ./samplek 4 17 48 .95 > d48.log; OPENBLAS_NUM_THREADS=1 python compare.py 48 .95 d48.log base. Additional 24010 action values in the five iterations (total 84380 across the six series). No eigenproblem solved.
