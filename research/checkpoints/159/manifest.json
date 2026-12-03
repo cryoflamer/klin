@@ -1,0 +1,51 @@
+{
+  "status": "partial physical sampling, not an accepted cycle",
+  "source_revision": "eab193cc2b94570df644122454bdc985d78a5cb0",
+  "source": "research/scripts/141/lens_seed.cpp",
+  "source_blob": "a22e62413102948c2d69f37f0992108f0264e5fd",
+  "parameters": {
+    "m": 3,
+    "n": 40,
+    "R": 1.05,
+    "k": "1.48815722",
+    "q": 109,
+    "p": 33,
+    "q_previous": 33,
+    "p_previous": 10,
+    "kind": 2,
+    "seed": "-.89860644263487324754",
+    "seed_previous": "-.88824537176938580150"
+  },
+  "format": "original ASCII stdout from binary128 sampler, 34 significant digits as emitted; not raw binary128 state",
+  "files": [
+    {
+      "name": "batch000.txt",
+      "bytes": 3172,
+      "sha256": "d22c9f837cb3c10355afe9ceb5834d2788d664d18dab9349f338340dd2946a19",
+      "nodes": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  ],
+  "completed_nodes": 3,
+  "total_nodes": 861,
+  "next": {
+    "i": 0,
+    "j": 3
+  },
+  "build": "g++ -O2 research/scripts/141/lens_seed.cpp -lquadmath -o lens_seed",
+  "command": "./lens_seed 3 40 1.05 109 33 2 -.89860644263487324754 33 10 2 -.88824537176938580150 0 0 0 2",
+  "restore": "Verify sha256sum and parse ROW lines; continue with i=0,j=3. Merge unique triangular ROW indices only; require all 861 before interpolation, no FAIL. The original 141 loader consumes the merged text with one META header.",
+  "acceptance": "All 6 endpoint shoots completed; physical checks unchanged; no complete interpolation or cycle."
+}
