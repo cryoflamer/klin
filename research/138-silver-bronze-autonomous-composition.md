@@ -16,7 +16,7 @@ m2 n40 R=.95 initial q29/q12, six steps to5741; exact reference surfaces also in
 
 |m|output q|rt autonomous|relative rt discrepancy to direct orbit|residue discrepancy|
 |--:|--:|--:|--:|--:|
-|2|70|see STEP log|see RESULT log|see RESIDUE_ERR log|
+|2|70|.130727284764487|-2.41257858e-9|-1.38646946e-7|
 |2|169|.034713611567099|1.31410612e-6|2.22858863e-6|
 |2|408|.130369894683514|-1.18904420e-5|-9.43872263e-6|
 |2|985|.034700830300083|2.89769798e-5|3.11775029e-5|
@@ -50,7 +50,7 @@ Unreflected three-generation bronze comparison has order-one H discrepancies (n3
 
 ## Reproduction
 
-Actual /tmp/klin138, GCC/libquadmath, NumPy2.3.5 SciPy1.17.0 Numba0.65.1. Source hashes sample.cpp e12e77246749d331d44e974d5c1cb9f9569d34e0, iterate.py fe0172a8077c24b3b45f63d86b97c9bccc143027, reflected.py e3877902600b7922c8dc1da582663ca278ad1c9d verified against executed files. g++ -O2 sample.cpp -lquadmath -o sample. Commands:
+Actual /tmp/klin138, GCC14.2.0/libquadmath, NumPy2.3.5 SciPy1.17.0 Numba0.65.1. Source hashes sample.cpp e12e77246749d331d44e974d5c1cb9f9569d34e0, iterate.py fe0172a8077c24b3b45f63d86b97c9bccc143027, reflected.py e3877902600b7922c8dc1da582663ca278ad1c9d verified against executed files. g++ -O2 sample.cpp -lquadmath -o sample. Commands:
 - ./sample 2 29 169 24 .95 > m2.log; ./sample 3 33 109 24 1.25 > m3.log
 - For ordinary control copy iterate.py to ordinary.py and replace odd sequence [A]*(m//2)+[B]+[A]*(m-m//2) by [A]*m+[B], odd seed by sign*np.arange(1,m+1)/m; executed blob ce533efbbf64feef5e136536de60e7f5eebe24cd.
 - OPENBLAS_NUM_THREADS=1 python ordinary.py 3 24 1.25 33 4 m3.log; python iterate.py 2 24 .95 29 4 m2.log
