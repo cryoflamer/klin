@@ -34,3 +34,14 @@ After the interrupted response, inspected actual local /tmp/klin137/{std,lens}/r
 |lens|2|5.9462763191366695e-8|4.773160477977711e-10|92.13941256198781|
 
 Final residues standard -.1810349999838432,+.17924046458737564; lens -.18103520345323462,+.1792405978700741. Off-grid max G,H cycle action errors standard 5.44361606e-8,9.03727431e-8, lens 5.72264330e-8,1.05649122e-7; mixed errors standard1.61673888e-6,2.64308137e-6, lens1.94306751e-6,2.82319570e-6. Direct phase-space P defects standard1.76538117e-10,4.89272511e-10; lens2.40246822e-10,2.23507657e-10, on9 and25 admissible points respectively. New Lambda relative difference ~3.44e-7 (fraction). No new Arnoldi spectrum on refined n64 checkpoints, no independent n72+ audit yet. Reproduction: in separate working directories run OPENBLAS_NUM_THREADS=1 PYTHONPATH=../126:../129:../125 python /path/to/130/constrained.py 64 /path/to/137/std64_seed.npz 40 100 2 (and lens64_seed.npz), using absolute PYTHONPATH entries if working outside scripts directory. No new solver modifications. Completed runs recovered from local logs, not rerun. Next complete wedge refinement, audit all three refined pairs at higher degree and compare functions/spectra. 
+
+
+## Completed wedge degree64 refinement
+
+Run in /tmp/klin137/wedge: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin126:/tmp/klin129:/tmp/klin125 python /tmp/klin130/constrained.py 64 ../wedge64_seed.npz 40 100 2. Two accepted full steps, counts39/61 train,36/54 holdout. No change to solver.
+|step|coefficient residual|max holdout gradient defect|Lambda|
+|--:|--:|--:|--:|
+|0|5.35337664345717e-7|1.0086576573975492e-9|92.140649443719|
+|1|1.1171965523212671e-7|4.253153385036512e-10|92.14017938147758|
+|2|8.244120145201619e-8|4.4494918860493726e-10|92.13993233612645|
+Final residues -.18103840341650906,+.1792417893248354. Off-grid max G,H action errors 7.56096480e-8,1.24389633e-7; mixed errors 2.58894616e-6,4.37596635e-6; pure second derivatives 1.07874813e-5,1.53812545e-5. Direct P commutator maxima 3.23949978e-10,2.02666217e-10 on9/25 admissible points. Checkpoint constrained64_100.0.npz and refine.log generated. No continuum certification.
