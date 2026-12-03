@@ -1,0 +1,36 @@
+# 118. Metallic composition operator, integrable scaling and local area diagnostic
+
+2026-12-03. Continuation of 116–117. PROVEN: exact return composition on compatible branches, generating-action derivative for fixed normalization, integrable shear fixed pair and cubic area scaling in its limiting chart, eigenvalues restricted to integrable shear perturbations. NUMERICAL: 41 rational orbit area diagnostics (one failed), two-generation comparison to 108. OPEN: nonlinear critical fixed point/cycle, its relevant eigenvalues, gauge/normalization choice and action gap relation, physical billiard tests. No manuscript changes.
+
+## 1. Exact composition and normalization
+
+Use rho=1/M, M²=mM+1. Set p0=0,q0=1,p1=1,q1=m; p_(j+1)=m p_j+p_(j-1), same for q. For a degree-one lift F commuting with integer x-translations T, define R_j=T^(-p_j) F^(q_j). These maps commute as unrestricted lifted iterates; R_(j+1)=R_(j-1)∘R_j^m. For event-restricted branches one must retain compatible domains; arithmetic is not a global return map. For actions G,H of maps A,B define (G star H)(x,z)=stat_y [G(x,y)+H(y,z)]. If intermediate stationary branches are regular and consistent, it generates B∘A; associativity follows from eliminating the same internal variables. Thus pair (G,H)→(G^star m star H,G). This is the unnormalized operator and by itself just encodes powers of F. In particular it cannot produce a critical fixed point without changes of scale.
+
+For an affine phase-space chart D:(X,P)→(x0+aX,y0+bP), ab≠0, the normalized action is [G(x0+aX,x0+aZ)-y0 a(Z-X)]/(ab) (plus arbitrary constant), since p=-G_x,p'=G_z. The constant momentum shift is an endpoint gauge; the two-form scales by ab. For fixed chart the first variation of a stationary composed action in directions (g,h) is sum of g evaluated on its m unperturbed A steps plus h on the final B step; the variations of the stationary intermediate coordinates cancel. Divide by ab and evaluate at scaled endpoints. The second component is scaled g. If D depends on the input pair, its derivative also contributes: this fixed-chart formula is not the full normalized critical RG derivative. Exact composition is valid only on regular local branches; caustics require other charts.
+
+## 2. Integrable shear control
+
+For F(x,y)=(x+y,y), at y=rho define e_j=q_j rho-p_j=(-1)^j rho^(j+1) (check j0,j1 then recurrence). Use x=e_j X, y=rho+(e_j/q_j)Y. The pair R_j,R_(j-1) becomes A_j:(X,Y)→(X+1+Y,Y), B_j:(X,Y)→(X-M+(q_(j-1)/q_j)Y,Y). The exact scale change from j to j+1 has factors a=-rho and b=-rho q_j/q_(j+1); area factor rho² q_j/q_(j+1)→rho³. Limiting pair A:(X+1+Y,Y), B:(X-M+rho Y,Y) is an exact fixed pair of the operator (D^-1 B A^m D,D^-1 A D) with D=diag(-rho,-rho²). Indeed m-M=-rho, m+rho=M. Thus limiting integrable coordinate scaling produces area factor |det D|=rho³ and reciprocal M³. This is an exact result for integrable shear fixed pair, not the nonlinear breakup fixed point; action gaps between distinct phase-shifted orbits are zero for the integrable map, so the gap ratio there is undefined.
+
+For fixed-chart integrable perturbations of the horizontal shifts by (a_k Y^k,b_k Y^k), k≥0, the coefficient pair is mapped linearly by (-1)^(k-1)rho^(2k-1) [[m,1],[1,0]]. Eigenvalues are (-1)^(k-1)rho^(2k-2), (-1)^k rho^(2k). For k=0 they are -rho^-2 and 1 (shift changes); k=1 they are 1 and -rho² (linear shear); k≥2 both have modulus<1. These are only integrable shear modes under fixed normalization, not the spectrum for general x-dependent perturbations or delta of 108. This supplies a clean kinematic origin for a cubic area exponent and demonstrates why the arithmetic incidence eigenvalue M alone does not determine the physical relevant eigenvalue. No connection to fundamental Planck constant.
+
+## 3. Independent local area proxy on standard-map orbits
+
+A diagnostic for affine chart scales at a rational symmetry orbit through x0=0: let g_j be the lifted positive neighbor in the ordered hull at base phase 1/q_j (take k=p_j^-1 mod q_j); let b_j=(DF^(q_j))_12 at x0=0 in original (x,y) coordinates. For b_j≠0 define A_j=g_j²/|b_j|. Rationale: normalizing horizontal scale to g_j and vertical scale to g_j/|b_j| makes normalized |J12|=1. Thus A_j is the unsigned determinant of that chosen diagonal chart, NOT a lobe area or action gap. It is coordinate-dependent; critical orbit type (elliptic/hyperbolic) at the symmetry point may alternate. For K=0, g_j=1/q_j,b_j=q_j, A_j=q_j^-3 exactly.
+
+Computed with 116 tail.orbit, j=2,3,4, symmetry kind0 only, m4…10, K=0 and stored 108 final reference K. 41 successful cycles (21 integrable,20 nonzero K); m10,j4 failed orbit iterations at float64, excluded. Direct monodromy product longdouble; input orbit float64, lift rounding at high q. Max full residual 2.56e-13 on accepted cycles, positive ordered hull gap in all. K=0 max deviation of successive log(A_j/A_(j+1))/log M from 3 is .000380 (finite q-ratio), expected. At nonzero K the two consecutive estimates and their mean:
+|m|eta_A j2→3|eta_A j3→4|two-generation mean|eta_W from 108|
+|--:|--:|--:|--:|--:|
+|4|2.764291828|3.503626838|3.133959333|3.133263168|
+|5|3.461089446|3.093133935|3.277111691|3.185273252|
+|6|3.003964906|3.486113651|3.245039278|3.243823890|
+|7|3.507063761|3.233823740|3.370443751|3.306262101|
+|8|3.191717858|3.551124474|3.371421166|3.370665888|
+|9|3.593178026|3.375879353|3.484528690|3.435692473|
+|10|3.357710355|not computed|not computed|3.500443401|
+
+Even m4,6,8 match the action exponent from substantially later 108 generations to abs .00122, after averaging two steps. Odd m5,7,9 discrepancies .049–.092. Important: observed sign of residue at fixed x0 branch for even m alternates (-,+,-) over tested j; for odd m it is (+,-,-), consistent with q parity cycle (period 3 in denominator parity for odd m, period 2 for even m). No proof that this explains the scaling differences; test full parity cycle with high precision and compare like branch/phase. This is evidence of a possible geometric mechanism of action-gap scaling, not a derivation of eta_W from A_j. A smooth critical action fixed pair and bounded nonzero normalized gap would be required to identify physical gap scaling with chart area scaling. No new critical parameters, no use of 117 approximations for gaps.
+
+## Reproduction and next step
+
+Actually executed /tmp/klin118/scales.py with OPENBLAS_NUM_THREADS=1 python scales.py > scales.log, Python3.13.5 NumPy2.3.5 SciPy1.17.0. Script uses repository-relative 116 tail.py or local /tmp fallback. Blob 4fd9493758372179878e1b0a0e6b6d39a6073aaa matches executed file. Original orbit continuation 201 steps, half residual2e-14, max50 Newton, max25 halvings, as 116. Output columns m,K,j,p,q,g,b,A,R,res,order,ratio,eta. No interval certification or independent high precision solver. Next: high-precision chart diagnostics over full symmetry cycles (especially odd m), compare action gaps at SAME generations, choose nonlinear chart with invariant normalization, evaluate normalized pair function convergence and only then its linearization. The integrable fixed pair is a control, not a solution of critical renormalization. Before a novelty claim, audit existing area-preserving-map renormalization literature. Physical lens/wedge transfer remains open.
