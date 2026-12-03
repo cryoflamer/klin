@@ -1,0 +1,19 @@
+# 153. Directional finite-difference noise audit
+
+2026-12-04. NUMERICAL. Continuation of 152. No manuscript edits. Audit the actual cached first correction of 152, NOT a new correction at the accepted endpoint: /tmp/klin152/correction.npz, base /tmp/klin151/weighted/transport.npz, n56,R1.05,m3, fixed original training points43/99/93. Independent and direct weights100/300. Use basis.npz projected analytic derivatives, recover a=Q^T v and verify reconstruction norm <1e-12. All signed samples computed on compatible sampled branches. No standard-map coefficients used.
+
+Full stacked residual audit at eps=.05 reuses actual signed curvature files from 152. Analytic directional derivative norm2.5192968880301677e-5, relative FD discrepancy .024490060829968928. Component norms of analytic derivative [9.234276313663717e-6,6.27308004669714e-6,6.4791700301317175e-6,9.422205228399454e-6,1.947574627707635e-5] in order e,h,d,100*g_ind,300*g_dir. FD discrepancy components [1.9778918733763576e-12,3.308507333781381e-8,2.7544725505124506e-8,6.994414398298621e-11,6.154735572290761e-7]. Thus direct training component accounts for >99% of squared derivative discrepancy. Curvature norm7.47889170745701e-5, component norms [3.358624335471794e-8,5.209389559329836e-6,4.7293663405598586e-6,7.589360106000861e-6,7.406941309858306e-5]. Guard curvature norm2.604779065689812e-7. Full scan timed out before first new signed .25 sample; no completed larger-step full stacked audit.
+
+Reduced audit computes only first two direct steps for unweighted training vector g(e), with same original grid and actual v. Base ||g||=1.7063453087595577e-7, analytic ||g'||=6.491915495241289e-8. q(e)=(g(e)+g(-e)-2g(0))/e^2, central FD=(g(e)-g(-e))/(2e). eps=.05 reuses cached direct components divided by300; other samples computed afresh. Both executions exited0.
+
+|eps|relative FD discrepancy|norm q|norm g(e)-g(0)-e*g'|norm g(e)-g(0)-e*g'-e²*q/2|
+|--:|--:|--:|--:|--:|
+|.05|.03160198694766895|2.468980436619435e-7|2.871743276032598e-10|1.0257871437299256e-10|
+|.25|.006660418724562908|1.5683456733527235e-7|4.862616342189124e-9|1.0809718880696292e-10|
+|.5|.0054876596953380265|1.5628921021583093e-7|1.9519736435899176e-8|1.7812711504388013e-10|
+|.75|.002601377860005565|1.5626554473859443e-7|4.3932561007556106e-8|1.2665943928760827e-10|
+|1|.001967225353291245|1.5605037562305097e-7|7.800314515757131e-8|1.2771060753662953e-10|
+
+Relative VECTOR differences ||q(e)-q(.5)||/||q(.5)|| for .05,.25,.75,1: 1.007767109766406,.05767236345918749,.012651672332314031,.01578506157810592. Norm and vector stabilize at larger increments along this specific small direction (||v||=.0003643515392115765), consistent with cancellation/numerical evaluation noise rather than strong higher-order terms over this range. The last column is not an independent validation of q because it uses both signed samples at the same eps; exactly eps times central FD discrepancy in absolute norm. Cannot distinguish roundoff from root solver/interpolation noise by this experiment alone. Larger eps=.5 to1 is a reasonable candidate for the next full curvature calculation, not a universal optimum. No new accepted correction; best accepted remains 152.
+
+Reproduce from /tmp/klin153: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin139:/tmp/klin138 python scan.py ../klin151/weighted/transport.npz 100 80 .03 ../klin152/basis.npz ../klin152/correction.npz .05 (actual invocation also .25 .5 timed out); same environment python directscan.py .05 .25 .5 > directscan.log and python directscan.py .75 1 > directscan2.log. Local npz diagnostics retained. Executed scripts blobs ab7a2c2e9f6a04f579dd5689ba0f2bf6e2b4c05e and 40fa720ee4df7017e1bf084aa023b9a58a62ceae verified by git hash-object and GitHub readback. Python3.13.5 float64. Next test full weighted curvature with larger increment and compare accepted steps on matched base, keeping all guard and validation criteria.
