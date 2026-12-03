@@ -18,3 +18,38 @@ Scan 34 k values .92 through1.25, 34 radii .002 to .65 geometrically spaced in d
 This is promising because loss of off-grid accuracy occurs away from sampled vertex and same-wall thresholds, unlike silver continuation of 91. Not a proof of breakup, not a bracket on critical k. Need periodic residues and high-resolution comparisons. No satellite search necessary yet.
 
 Reproduction: local /tmp/klin135, NumPy2.3.5 SciPy1.17.0 Numba0.65.1, float64, deterministic. search.py blob40239f64849a1378bd7951805bafc2bbb669a1f9, curve.py blob1cb5faa7dcad862e982dfc2e8bd249a06ef29633, exact executed hashes. Run OPENBLAS_NUM_THREADS=1 python search.py; python curve.py with same environment. For refinement from curve import *, for k in [1.166,1.17,1.172,1.174,1.176] call z=curve(k,257,np.load('c%.6f.npy'%k)); z=curve(k,513,z); np.save('fine%.6f.npy'%k,z). Load fine1.176000.npy; for k in np.arange(1.17625,1.18201,.00025) call z=curve(k,513,z); np.save('fine%.6f.npy'%k,z). No interval certification.
+
+
+## First periodic orbit and scaling test
+
+Reversors in (P,Y): I2(P,Y)=(P,-Y); I1 preserves t=sqrt(1+2P)-1+Y, sends P to k(t+t²/2)-P. F=I2 I1. Kind2 symmetry Y=0, root P; kind1 symmetry P=k(t+t²/2)/2, root t. For odd period use kind2 to kind1 half orbit; for even same symmetry at half period. Numerical roots from the 513 curve at k=1.180 and1.182, 32768 interpolation points, intersect symmetry lines. The q4 kind2 root is the central fixed point (reject); q5473 coarse roots not accepted. Use binary128 damped scalar Newton (max40,25 halvings, target2e-29), propagate exact analytic Jacobian, accept full closure<1e-23, min separation>1e-10, winding error<1e-20 and positive physical margins throughout. Continue positive roots at k=1.180 through1.182 (step .00005 for q17,72,305, .00001 for1292), and negative roots to1.18138 (step .00001). Use secant predictor. Initial seeds below.
+
+The one-step type-I generating function in t,P is exact:
+L(t,z)=(t+z)^2/4+(t+z)^3/24-k(t²/2+t³/6).
+Since t+z=2(sqrt(1+2P')-1), L_z=P', L_t=P'-k(t+t²/2)=-P. Also dt wedge dP=dY wedge dP. Thus W=sum L over the reduced periodic orbit is the canonical action in this normalization (not an absolute dimensional physical action). The action differences of two q-orbits are gauge invariant under a common exact endpoint gauge. Do not interpret them as proved turnstile flux.
+
+Using cubic spline interpolation of positive residues, crossings q72→305 at k=1.1814409671791195, R=.19716496586893362, slope ratio4.282733671194061; q305→1292 at k_ref=1.1813714997082354, R≈.17560437, slope ratio4.263433990237029. Re-evaluate both roots at k_ref independently; mismatch -1.72945104e-8. Finite-period crossing, no critical bracket. At k_ref alpha=67.06941781950952 degrees, wedge opening=45.86116436098095 degrees. No standard-map values used to determine k_ref.
+
+|q|kind|root|R|W|
+|--:|--:|--:|--:|--:|
+|17|2|-.357369360522739248048745701718609|.12679169442187459563|-.09615919845761384938772117629837138|
+|17|2|.5119663357275047309871819383472391|-.12585642087046571496|-.09609592859816904242092419323063746|
+|72|2|-.3587839003326608423059839267014963|.19190487165614718516|-.4434884208876357059502775403931942|
+|72|1|.6691519893237438587434978172471127|-.19423874405282834591|-.4434874968631337545415131342590414|
+|305|2|-.3587394145525121562860057745815801|.17560438865803025834|-1.870015826319929522236274479755452|
+|305|2|.513732083501324336486827845565959|-.17726829153353168332|-1.87001581706245819315793226824311|
+|1292|2|-.3587407076887868872985329999064385|.17560437136351986316|-7.923550498675036110443528389967851|
+|1292|1|.668760514965931038381086311312088|-.17733912776347429021|-7.923550498574602305072562327556103|
+
+Max binary128 closure8.16e-29, minimum separation .0003262970, all winding errors <4e-29. Independent float64 ballistic audit of 3372 reduced collision states (2*(17+72+305+1292)): compute first-hit time to opposite wall and actual collision position, velocity reflection about inner normal, reconstruct P',Y' and compare with map. Max component/position normal residual2.220446049250313e-15; min physical height .12171316758606487, min first-flight margin .07813033549762465, min -vx .10339445152199733. Winding errors <1.1e-11 in float64. For odd q the full physical orbit on the original wall requires 2q collisions, because q is the period of the mirrored reduced map; all q reported here are reduced periods, not full-return periods.
+
+Action gaps by Decimal subtraction:
+|q|abs(W_pos-W_neg)|ratio from previous|
+|--:|--:|--:|
+|17|6.326985944480696679698306773392e-5|—|
+|72|9.240245019514087644061341528e-7|68.4720581664|
+|305|9.257471329078342211512342e-9|99.8139199253|
+|1292|1.00433805370966062411748e-10|92.1748538242|
+Central finite difference at k_ref±1e-8 for positive R gives R_k=292.8545823235342694 (q305),1248.567701824617812 (q1292); ratio4.263439185135403. Compare finite-period standard-map estimates 108 Lambda92.138221927, delta_R4.26556049; relative discrepancies +.03976% and -.04973%. This is independent evidence of metallic scaling in a physically admissible gravitational wedge, not proof of the critical limit or equality of full normalized functions. No full canonical return pair has yet been computed for the wedge.
+
+Reproduction: /tmp/klin135, GCC/libquadmath binary128. roots.py blob a91e717915abe0a125a7fe05a894a58e44eef84f, precise.cpp e0ab790278d42bba3d6c1e4e1deae822e7e7c2af, audit.py f0f16eb136b7851d521d4e30e6bd2ff24492f63d, exact executed source readback. OPENBLAS_NUM_THREADS=1 python roots.py 1.180000 (and1.182000); g++ -O2 precise.cpp -lquadmath -o precise. For positive continuations ./precise p q kind root 1.180 1.182 step, with p,q,kind,root,step respectively (4,17,2,-.35580971473469614,.00005), (17,72,2,-.3572593354618724,.00005), (72,305,2,-.3572134719394044,.00005), (305,1292,2,-.3572150887047409,.00001). Negative continuations 1.180 1.18138 .00001 with roots (17,2,.5092337990114555),(72,1,.6653526301858133),(305,2,.5111630503874426),(1292,1,.66488807087552). Output p,q,kind,k,root,R,closure,height,flight,-vx,W,sep,winding. Use scipy CubicSpline on k/R and Brent on differences in [1.180,1.182]; then run each table root at k_ref (set k0=k1=k_ref, step1e-8), save f<q>p.log or f<q>n.log. Run python audit.py. Central difference from q305 and1292 positive table roots at k_ref±1e-8. No manuscript changes or literature priority claim.
