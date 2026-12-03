@@ -15,3 +15,18 @@ Both QPs succeeded, maximum normalized constraints .9999999999999871 and 1.00000
 |independent and direct validation max|1.1057195292707434e-6|9.425662450546213e-7|
 
 Transport norms [1.91946264e-4,6.11378135e-6,5.28266691e-5]. All 308 guard and 269 validation points feasible in both evaluations. Full step factor1. Checkpoint /tmp/klin149/transport.npz. Reproduce from /tmp/klin149: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin139:/tmp/klin138 python ../klin148/guard.py ../klin148/transport.npz 100 60 .1 > run.log; after cache if interrupted, python ../klin148/trial.py ../klin148/transport.npz 100 60 .1 correction.npz 1 > trial.log (same environment). No continuum convergence or uniform domain certificate.
+
+## Third full step with larger Krylov subspace
+
+Restart from /tmp/klin149/transport.npz, n48,R1.05,m3, weight100,ridge .1,Krylov80. Same guard and acceptance parameters, deterministic resampling at restart. New reuse.py removes redundant state construction by passing already evaluated zp,zm to residual; no mathematical changes. Both QP solves succeed, max normalized constraints 1.0000000000001434 and 1.000000000000001. Predicted block 8.731393395940796e-5, direct7.357664128135066e-5, independent train9.513877372485818e-7, direct train4.6958752720087406e-7. Weighted curvature .006893623015891295, central FD relative discrepancy .0005605196954537802; correction norm .000497850678353105, second correction5.519366178530287e-6, remaining half-curvature9.850508439195692e-6. Full accepted:
+
+|quantity|before|after|
+|--|--:|--:|
+|block residual|.00019545845146670487|8.748353193887987e-5|
+|direct residual|.00021027216041332375|7.360463185061281e-5|
+|independent train L2|9.461408292533449e-7|9.554761897566608e-7|
+|direct train L2|1.0975514502281076e-6|4.781225914985116e-7|
+|independent and direct guard max|9.702706385006366e-7|8.247306733100146e-7|
+|independent and direct validation max|9.430998669790469e-7|7.855375768750505e-7|
+
+Transport norms [6.65127709e-5,7.48775910e-6,2.84820421e-5]; 308 guard and 269 validation points remain feasible. Independent training L2 increased by ~0.99%, permitted by unchanged acceptance rule (aggregate merit and both guard/validation maxima improve; do not claim every diagnostic decreases). Full step factor1. Tool returned timeout but actual bounded process completed, log and checkpoint read back, process no longer running. Actual checkpoint /tmp/klin149/step2/transport.npz. Reproduce in step2: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin139:/tmp/klin138 python ../reuse.py ../transport.npz 100 80 .1 > run.log. Exact script scripts/149/reuse.py blob cbbb46c0ff08d4714f560c6f8d466d3141334ac7 verified. No standard-map coefficients used. No global convergence claim.
