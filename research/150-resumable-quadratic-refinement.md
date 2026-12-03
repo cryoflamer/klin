@@ -43,3 +43,19 @@ Phase zero of step2/transport.npz, no reoptimization; unchanged 148/resolution.p
 |phase3 commutator max|5.555782722765912e-8|1.8818850144874943e-8|
 
 Residues n48 [-.20514171459100497,-.20522979583984874,.20214454499249845], n56 [-.20514171459100497,-.20522980523674034,.20214441044654016]. Both executions exited successfully. Residual rises 4.10% on padding; larger than previous resolution audit but still same order. Lambda relative discrepancy from 140 standard-map value40.17453266180447 is ~.00622%. This is not n56 optimization. Reproduce in step2: same environment, python ../../klin148/resolution.py transport.npz 48 and 56 (audit48.log,audit56.log). 
+
+
+## First function-level comparison with independent bronze standard-map cycle
+
+Diagnostic only after optimization. Lens phase zero from step2/transport.npz padded to n56, standard-map checkpoint /tmp/klin140/bronze/phase3_64_100.0.npz at n64. Both R1.05. Recompute three direct phases independently, align cyclic order by the unique positive residue, and reflect coordinates when signs of the first stationary join differ (lens sign+1, standard sign-1 at phase zero). No continuous alignment parameters fitted; no standard coefficients supplied to lens optimization. Uniform endpoint grid 19x19 [-.9,.9]^2, compare normalized actions and jets; relative action = max absolute discrepancy / max absolute standard action on same grid. Indices below zero-based; G=A, H=B. Reflected first phase has both first derivatives sign reversed for chain rule.
+
+|lens phase|standard phase|coordinate sign|action|relative action error|absolute mixed derivative error|
+|--:|--:|--:|--|--:|--:|
+|0|2|-1|G|.00017672515582960134|.00079428|
+|0|2|-1|H|.00021983065682228264|.0039011|
+|1|0|+1|G|.0000698964460381637|.00178744|
+|1|0|+1|H|.00007012172568274452|.00048375|
+|2|1|+1|G|.00011623601542163077|.00019781|
+|2|1|+1|H|.00015284198872871375|.00027907|
+
+Absolute action errors respectively .00037035,.00354023,.00015677,.00072513,.00016254,.00087981; max first derivative errors .00053685,.00302573,.00032863,.0007134,.00019243,.00077959; max pure second derivative errors .00112528,.00316713,.00183983,.0008077,.00033503,.00042733 (printed precision). Lambda lens40.17203406220803, standard40.17453159641947. Close agreement of all six actions (relative max .022%) provides preliminary function-level evidence, but H contains large linear terms, mixed derivative discrepancies remain significant, and no exact or uniform bound, uniqueness, or continuum convergence established. Compare only once at current accuracy; trend under independent refinement still open. Reproduce from step2 directory: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin139:/tmp/klin138 python ../compare.py transport.npz /tmp/klin140/bronze/phase3_64_100.0.npz > compare.log. Both cycle evaluations completed; executed scripts/150/compare.py blob58cfa97ff4405381a515591e067877da19b607fd verified. Next independently optimize at n56 or n64 (resolution effect now visible), continue guard-constrained quadratic steps and recheck action derivatives. No new spectrum, silver experiment or manuscript edits.
