@@ -58,3 +58,27 @@ Actual /tmp/klin138, GCC14.2.0/libquadmath, NumPy2.3.5 SciPy1.17.0 Numba0.65.1. 
 - ./sample 2 999999 5741 2 .95 > scale2.log; ./sample 3 999999 12970 2 1.05 > scale3.log (orbit scales only).
 - ./sample 3 33 33 48 1.05 > m3c.log; python reflected.py 3 48 1.05 33 6 m3c.log scale3.log > iter3c.log; python reflected.py 2 40 .95 29 6 m2b.log scale2.log > iter2c.log.
 Use OPENBLAS_NUM_THREADS=1 for all Python runs. Next: generalize analytic derivative of 129 including odd symmetrization, signed cycle reflection, and commutation penalty of 130; solve full two/three-cycle equations and compare their spectra rather than fit m-dependent functions prematurely. No literature priority claim or fundamental Planck-scale inference.
+
+
+## General cycle derivative and first Newton experiments
+
+Generalize 129 analytic derivative to m+1 action bonds and m stationary internal joins. Differentiate raw chain, normalization r,t,P, endpoint action subtraction, reversal projection and common axis gauge. For odd cycle length apply reflection to coefficients of the final pair, multiplication by (-1)^(i+j), also to the derivative. This defines the derivative of the actual finite polynomial algorithm (including odd reversal regularization), not of a rigorously constructed infinite-dimensional operator on exactly commuting maps. Use analytic derivative of join constraint at every phase (130). Fixed training grid 11x11 [-.75,.75]^2 and independent holdout 10x10 [-.71,.71]^2; count only endpoints with a unique detected regular stationary join for both orders at initialization, 41-point sign scan, Brent tolerance 1e-14. For each Newton step build up to 30 doubly reorthogonalized Krylov vectors from f/||f||, where f is reflected or unreflected cycle residual as appropriate; solve penalized least squares ||(I-L)Qd-f||²+100²||g+C Qd||²+1e-6||d||² (g is sampled commutation-gradient defect, C its derivative), cutoff 1e-12. Backtrack factors from 1 to 1/32; require both combined objective and cycle residual decrease. No exact constraint or global branch certification.
+
+Silver: n40 R=.95 exact pair q169/q70 from m2b.log, no warm-up. Two-cycle derivative directional finite difference check with normalized random degree<=3 each coordinate symmetric perturbation seed138, epsilon1e-7: relative discrepancy 2.89325029e-7. Fixed train counts46/53, holdout39/44. Three accepted steps (1,1/8,1/4).
+|step|coefficient residual|max train gradient defect|max holdout defect|Lambda|
+|--:|--:|--:|--:|--:|
+|0|.00362909953920901|2.44358433e-8|1.32513287e-8|14.86773565430575|
+|1|1.70785324918566e-5|2.69138830e-6|2.21033487e-6|14.87017981907913|
+|2|1.70621115557200e-5|2.36197914e-6|1.93693587e-6|14.87007928138024|
+|3|1.69007106250564e-5|1.78381073e-6|1.45772146e-6|14.86993970993930|
+Final residues -.23169053294904,+.22738862955927. Despite decrease of cycle residual, holdout defect worsened vs the initial pair; not an accepted high-accuracy physical cycle. Ambient derivative Arnoldi (k5, tol1e-8, deterministic seed138): eigenvalues 33.1207797662,5.94347405185,1.00018700082,.742667714647,.163746307584. Input commutation tangent RMS respectively .735246208,3.61118673e-5,.346236873,.332030303,8.81081705e-5; algebraic eigenpair residuals <=2.21e-11. Candidate near5.943 corresponds to sqrt(mu)≈2.438 (94 reference 2.441507); no claim of limiting eigenvalue or complete physical spectrum.
+
+Bronze: n48 R=1.05 exact q33/q10 pair only from m3c.log, four autonomous warm-up steps, equivalent q3927 start. Three-cycle compared after simultaneous reflection. Directional FD check same protocol relative discrepancy3.01116295e-5. Fixed train counts55/59/50 and holdout48/50/43. Two accepted full steps:
+|step|coefficient residual|max train gradient defect|max holdout defect|Lambda|
+|--:|--:|--:|--:|--:|
+|0|.00159332415827834|.000133335214|4.93692280e-5|40.17898023838984|
+|1|1.64882832277416e-6|9.36577684e-8|9.45588454e-8|40.17450754795892|
+|2|1.48087362946176e-6|9.37514872e-8|9.52795781e-8|40.17439514428395|
+Final residues -.20523575356716,+.20223076813892,-.20524186162211. Third trial full step worsened cycle residual and was not accepted; tool timed out during subsequent search. Only two completed steps counted, no bronze spectrum computed. Checkpoint root3_48.npz saved. Improvement promising but no resolution control of refined pair yet. Both cycles seeded solely from respective standard-map data, no other metallic class coefficients or reference constants fitted.
+
+Reproduction: scripts/138/cycle.py exact executed blob f249f3a78a5e338d284e2eb47b14c4487085356f. From working directory with previous logs, OPENBLAS_NUM_THREADS=1 python cycle.py 2 40 .95 169 3 m2b.log 0 > root2.log; OPENBLAS_NUM_THREADS=1 python cycle.py 3 48 1.05 33 3 m3c.log 4 > root3.log (last command interrupted after two accepted steps). Local root2_40.npz and root3_48.npz generated; not committed. Need independent higher-resolution audit, further silver constraint refinement, bronze spectrum and cross-model tests before calling these universal cycles. No analytic relation between the nonintegrable class functions derived. No manuscript changes.
