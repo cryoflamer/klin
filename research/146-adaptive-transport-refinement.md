@@ -23,3 +23,14 @@ Restart from /tmp/klin146/transport.npz, weight100, Krylov80, ridge .1. Base dir
 |.25|.0003264039347622863|1.2140877396760175e-6|3.3610239793535612e-6|2.941239530914369e-5|
 
 All completed trials feasible on fixed sampled domains but not accepted. Timeout before .125 completed, no new accepted checkpoint. Reproduce in step2 directory using python ../direct.py ../transport.npz 100 80 .1, then python ../trial.py ../transport.npz 100 80 .1 correction.npz .5 .25 .125 (same environment as above). Exact trial.py blob86ade3f4cf0f7ad8fdc2b130e96e446ec2e006ee. This result motivates stronger step control rather than relying on the linear prediction alone.
+
+
+## Accepted cached one-eighth trial
+
+Same cached correction, fixed base and identical resampled grid (recomputed deterministic points from unchanged base), separate command python ../trial.py ../transport.npz 100 80 .1 correction.npz .125. Completed and accepted:
+- block .00029673289369222755;
+- transported norms [.000283968332,.0000307787514,.000138196501];
+- direct residual .00036491690376897336;
+- independent train1.3229368611287914e-6, hold1.3417570899898479e-6;
+- direct train2.479398629999135e-5, hold2.834835644005551e-6.
+Full sampled coverage69/127/112 retained. Actual step2/transport.npz and trial125.log; process exited. Relative to starting 145 checkpoint, direct residual decreased by ~24.3% over the two accepted steps. Both decreases are modest compared to the previous series; the linear predicted direct training residual strongly underestimates the realized residual for full corrections. This may reflect nonlinear propagation and/or derivative error; the new composite commutator tangent was not independently finite-difference tested in 145. Before further tuning, test that tangent along an actual computed correction and quantify the nonlinear remainder. No higher-resolution audit or cross-model comparison performed.
