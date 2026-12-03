@@ -1,0 +1,15 @@
+#define main old_main
+#include "../110/precise.cpp"
+#undef main
+#include <iostream>
+#include <iomanip>
+V full(const Orbit&o){V u(o.q);for(int i=0;i<o.n;i++){u[i+1]=o.u[i];u[o.q-i-1]=-o.u[i];}return u;}
+struct Scale{Q g,A,y,R;};
+Scale measure(const Orbit&o,Q L){auto u=full(o);Q a=1,b=0,c=0,d=1,g=0;for(int i=0;i<o.q;i++){int k=(1LL*i*o.p)%o.q;Q x=Q(k)/o.q+u[i];if(k==1)g=x;Q w=expq(o.h*(o.rho-Q(o.p)/o.q-u[(i+1)%o.q]+u[i])),v=L*cosq(tw*x);Q aa=(1+v/w)*a+c/w,bb=(1+v/w)*b+d/w; c=v*a+c;d=v*b+d;a=aa;b=bb;}return {g,g*g/fabsq(b),-expq(o.h*(o.rho-Q(o.p)/o.q-u[1]))/o.h,(2-a-d)/4};}
+struct S{int q,p;Q h,rho,L,g,A,y;V u0,x,w0,co;
+ S(const Orbit&o,Q l,Scale s):q(o.q),p(o.p),h(o.h),rho(o.rho),L(l),g(s.g),A(s.A),y(s.y),u0(full(o)),x(q),w0(q),co(q){for(int i=0;i<q;i++){x[i]=Q((1LL*i*p)%q)/q;co[i]=tw*(x[i]+u0[i]);w0[i]=expq(h*(rho-Q(p)/q-u0[(i+1)%q]+u0[i]));}}
+ Q calc(const V&u,V&f,V&d,V&e,V&w){for(int i=0;i<q;i++)w[i]=expq(h*(rho-Q(p)/q-u[i+1]+u[i]));Q err=0;for(int i=1;i<q;i++){Q z=tw*(x[i]+u[i]);f[i-1]=(w[i]-w[i-1])/h+L/tw*sinq(z);d[i-1]=w[i]+w[i-1]+L*cosq(z);if(i<q-1)e[i-1]=-w[i];err=fmaxq(err,fabsq(f[i-1]));}return err;}
+ Q tri(V d,const V&e,V&f){Q pv=d[0];for(int i=1;i<q-1;i++){Q t=e[i-1]/d[i-1];d[i]-=t*e[i-1];f[i]-=t*f[i-1];pv=fminq(pv,d[i]);}f.back()/=d.back();for(int i=q-3;i>=0;i--)f[i]=(f[i]-e[i]*f[i+1])/d[i];return pv;}
+ V eval(Q X,Q Z){Q a=g*X,b=g*Z;V u(q+1),f(q-1),d(q-1),e(q-2),w(q),v(q+1),ff(q-1),dd(q-1),ee(q-2),ww(q);for(int i=0;i<=q;i++)u[i]=u0[i%q]+a+(b-a)*i/q;u.front()=a;u.back()=b;Q er=0;int it=0;for(;it<80;it++){er=calc(u,f,d,e,w);if(er<parse("2e-30"))break;for(auto &z:f)z=-z;tri(d,e,f);bool ok=false;for(Q s=1;s>parse("1e-8");s/=2){v=u;for(int i=1;i<q;i++)v[i]+=s*f[i-1];if(calc(v,ff,dd,ee,ww)<er){ok=true;break;}}if(!ok)throw std::runtime_error("damping");u.swap(v);}if(it==80)throw std::runtime_error("iterations");calc(u,f,d,e,w);V l(q-1),r(q-1);l[0]=w[0];r.back()=w.back();Q pv=tri(d,e,l);tri(d,e,r);Q W=0;for(int i=0;i<q;i++){Q du=u[i+1]-u[i]-(u0[(i+1)%q]-u0[i]);Q dz=tw*(u[i]-u0[i]);W+=w0[i]*expm1q(-h*du)/(h*h)+2*L/(tw*tw)*sinq(co[i]+dz/2)*sinq(dz/2);}W-=y*(b-a);W+=L/(tw*tw)*(sinq(tw*b/2)*sinq(tw*b/2)-sinq(tw*a/2)*sinq(tw*a/2));return {W/A,(w[0]/h+y+L/(2*tw)*sinq(tw*a))*g/A,(-w.back()/h-y+L/(2*tw)*sinq(tw*b))*g/A,(w[0]*(1-l[0])+L/2*cosq(tw*a))*g*g/A,-w[0]*r[0]*g*g/A,(w.back()*(1-r.back())+L/2*cosq(tw*b))*g*g/A,pv,er};}
+};
+int main(int argc,char**argv){int maxq=atoi(argv[1]),N=atoi(argv[2]);Q span=parse(argv[3]),L=parse(argv[4]),h=parse(".8694220281"),rho=2/(4+sqrtq(20));int p=1,q=4,pp=0,qq=1;Orbit old(1,4,0,h,rho);for(;q<=maxq;){try{Orbit o(p,q,0,h,rho);o.move(-L);if(q>4){Scale sc=measure(o,L);S a(o,L,sc),b(old,L,sc);printf("META %d",q);for(Q z:{sc.g,sc.A,sc.R})out(z);puts("");for(int i=0;i<=N;i++)for(int j=0;j<=N;j++){Q X=span*(2*Q(i)/N-1),Z=span*(2*Q(j)/N-1);try{auto v=a.eval(X,Z),w=b.eval(X,Z);printf("ROW %d %d %d",q,i,j);for(Q z:v)out(z);for(Q z:w)out(z);puts("");}catch(std::exception&e){printf("FAIL %d %d %d %s\n",q,i,j,e.what());}}}old=std::move(o);}catch(std::exception&e){printf("ORBIT_FAIL %d %s\n",q,e.what());break;}int pn=4*p+pp,qn=4*q+qq;pp=p;qq=q;p=pn;q=qn;}}
