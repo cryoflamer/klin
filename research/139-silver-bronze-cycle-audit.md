@@ -39,3 +39,14 @@ Silver n48 zero-padded 138 root2_40.npz, two-cycle, R=.95, Krylov30, penalty100.
 |1|1.640132352495962e-5|6.62923729244369e-8|2.4929078260016446e-7|14.870264693529194|
 
 Final residues -.2317764557299628,+.2274070283335012. Holdout phase discrepancy improves factor7.06, cycle residual factor1.18. This is not yet the accuracy of m4, no new silver spectrum or independent physical model comparison. Checkpoint phase2_48_100.0.npz. Reproduce OPENBLAS_NUM_THREADS=1 python phase.py 2 48 /tmp/klin138/root2_40.npz 100 1 30 > phase2.log. Exact executed source scripts/139/phase.py blob174e49a7e495aa312cf716b3c1896cd1711bbd3c. 
+
+
+## Bronze refinement using common phase domain
+
+Same phase.py algorithm, zero-pad 138 root3_48.npz to n56, R=1.05, reflected three-cycle, Krylov30, weight100. Train counts99/93/43, holdout118/108/58. Directional finite difference relative discrepancy1.092493861650162e-8. One accepted full step:
+|step|coefficient residual|max train phase defect|max holdout phase defect|Lambda|
+|--:|--:|--:|--:|--:|
+|0|2.038883744096636e-5|2.64285300477507e-7|1.3670071366544967e-7|40.174447431847774|
+|1|7.769429321091563e-7|2.651252885982336e-8|2.5592485131120668e-8|40.17458624515771|
+
+Final residues -.20524890305832932,+.20222995908761995,-.20524769728021383. Cycle residual improves factor26.24, holdout phase discrepancy factor5.34. No reference scale fitted. This accepts a much smaller residual at n56 without incompatible endpoint constraints, and improves both objectives. No spectrum recomputed for refined checkpoint, no n64 audit yet. Reproduce OPENBLAS_NUM_THREADS=1 python phase.py 3 56 /tmp/klin138/root3_48.npz 100 1 30 > phase3.log; checkpoint phase3_56_100.0.npz. All logs and checkpoints local /tmp/klin139. Both new refinements are still finite-dimensional numerical candidates. Next: continue common-domain refinement, higher-resolution audit and new spectrum using direct phase tangent on all phases; physically seed independent cycles only on admissible billiard branches. No physical billiard cross-model test in this study. No analytic relation between class functions established. No manuscript edits.
