@@ -1,0 +1,59 @@
+# 104. Геометрична фаза скірміона та топологічний потік дії
+
+2026-12-03. Continuation 77,95–96,103. PROVEN for the specified rigid-translation ansatz: continuum gyroform, discrete-cell flux by unfolding, proportionality of independently specified classical vector holonomy to symplectic flux, ambiguity of scale from integrality alone, no positive minimum of local action. VERIFIED: five profiles, 20 cell quadratures, 15 independent parallel-transport computations. OPEN: actual Hamiltonian stabilizing the rigid lattice profiles, realization of phase transport by a physical HB boundary, identification of a universal action. No fundamental hbar derived.
+
+## 1. Continuum geometry
+
+Let n:R²→S² be a sufficiently smooth unit-vector texture constant outside a compact region, Q=(1/4π)∫ n·(n_x×n_y) dxdy its signed degree. For a uniform classical spin angular-momentum density σ>0, choose the sign convention for the spin symplectic form
+ω_field(δ1n,δ2n)=σ∫ n·(δ1n×δ2n) dxdy.
+This sign is a convention; the absolute action scale is unaffected. For the rigid translated texture n_R(r)=n(r−R), R=(X,Y), derivatives in X,Y are minus the spatial derivatives. Its pullback is therefore
+ω_R=4πσ Q dX∧dY.
+For Q≠0 the two coordinates form a canonical pair after local rescaling. The magnitude of the action on any region in the center plane is 4πσ |Q| times its Euclidean area. This is known gyro-coupling, not a new magnetic soliton theorem. See H. Ochoa and Y. Tserkovnyak, Quantum skyrmionics, Int. J. Mod. Phys. B 33 (2019), 1930005, https://doi.org/10.1142/S0217979219300056 (publisher abstract checked); Colloquium: Quantum Properties and Functionalities of Magnetic Skyrmions, https://www.researchgate.net/publication/384936709_Colloquium_Quantum_Properties_and_Functionalities_of_Magnetic_Skyrmions (indexed equation 6 and effective Lagrangian 7 checked). The sign of the gyrocoupling vector in these conventions may be opposite. Do not invoke a quantum spin density expressed in terms of hbar to derive hbar; here σ is supplied classical angular momentum per area. No claim that rigid translation is an exact invariant dynamical manifold for arbitrary magnetic Hamiltonian.
+
+## 2. Discrete lattice and exact cell theorem
+
+Use square lattice a Z² with classical spins of identical fixed angular momentum magnitude j>0, units action. Specify n_i(R)=n(a i−R), a rigid texture sampled on the lattice, not a solution of an explicitly derived lattice Hamiltonian. Product spin symplectic form is the sum of j times oriented sphere area forms. Write f(r)=n·(n_x×n_y), F(R)=Σ_i f(a i−R). The pullback to center coordinates is ω_R=j F(R)dX∧dY. For a compactly supported derivative of n only finitely many terms contribute locally; F is periodic under lattice shifts. Translation by a lattice vector permutes spin labels; a cell is a quotient of parameter space by this symmetry, not a claim that a labeled microscopic configuration is identical to its translated configuration.
+
+Let C=[0,a]². By partition of the plane into translated/reflected cells (Jacobian +1 in two dimensions),
+∫_C F(R)d²R=∫_R² f(r)d²r=4πQ,
+and hence
+$$\boxed{\Phi_C=\int_C\omega_R=4\pi j Q.}$$
+This is exact regardless of the texture shape or size as long as its degree is unchanged. It is a global symplectic flux in a lattice cell of translation parameters, not a minimal phase area or quantum of action. If comparing to a uniform continuum density, j=σ a² and the continuum calculation gives the same full-cell flux. Local F can be highly nonuniform or vanish; then rigid translation pullback can be degenerate, and no canonical two-dimensional dynamics should be asserted there. In a regular region with F≠0, arbitrarily small areas exist. If F has strict constant sign on the cell, it can be flattened explicitly: define M(x)=∫_0^a F(x,y)dy and T=4πQ, u(x)=T^(-1)∫_0^x M(t)dt, v(x,y)=M(x)^(-1)∫_0^y F(x,t)dt. Both are periodic modulo 1 and the map is a diffeomorphism of quotient tori; du∧dv=(F/T)dx∧dy, so ω_R=4πjQ du∧dv. This gives a local canonical chart for comparison with HB maps; no physical HB dynamics or actual boundary shift laws are derived. The full compact torus is not canonically equivalent to the original HB open chart globally.
+
+## 3. A specified independent classical phase transport
+
+At each lattice spin attach an oriented unit tangent vector at n_i, transporting it by the Levi-Civita connection on the unit sphere along the path R(t). This is an additional classical geometrical transport law, not implied solely by the spin equations or the billiard map. It is a possible polarization/marker phase. For a contractible closed center path bounding a disk B, parallel transport rotates each tangent vector by the signed spherical area swept by n_i(B), modulo 2π, with our orientation convention. This follows from Gauss-Bonnet/unit-sphere curvature; see Nicola Manini, Berry's geometric phase: a review, https://materia.fisica.unimi.it/manini/berryphase.html (classical parallel transport example inspected). Sum the individual rotation angles modulo 2π, i.e. multiply their SO(2) phases (not add vectors). Since n is constant outside compact support, the number of nontrivial terms for a bounded path is finite. The specified phase satisfies
+$$\Gamma(B)=\int_B F(R)dX dY=\Phi(B)/j \pmod{2\pi}.$$
+Thus this physical choice of a phase carrier identifies a conversion scale j, independent of Q and texture size, and independent of the Hamiltonian used to move the center. On sufficiently small loops and with unwrapped phase one can infer j=Φ/Γ without assuming a quantum constant. This is a conditional geometric construction, not a demonstration that a real magnetic texture or an HB automatically supplies this product phase. Phase sums might need an actual interferometric or marker readout; none implemented. For the whole cell, ∫F=4πQ gives trivial holonomy modulo 2π for the boundary but nonzero integral of curvature. The tensor product of oriented tangent-plane complex lines has curvature F; under lattice translation relabel factors so the line descends to the quotient torus. Its first Chern number in this convention is 2Q.
+
+Other independently specified phase observables may have a different scale: measuring the m-th harmonic, m a positive integer, changes Γ to m Γ, hence inferred action j/m; a phase with half the sphere curvature would require a different bundle/phase carrier (do not assume it is supplied). Topology alone cannot choose the phase carrier. In particular if one instead merely imposes a U(1) connection with curvature ω_R/h on the compact center torus, integrality requires Φ_C/(2πh)∈Z, i.e. for Q≠0 and h>0, h=2j|Q|/n, n∈N. This is a necessary and sufficient prequantization existence condition on the torus, not physical quantization. See https://doi.org/10.1088/1751-8121/ad7427, Quantization, dequantization, and distinguished states (integrality condition at equation 37 checked). There is a largest permitted h at n=1, not a smallest nonzero h; n is not selected. The actual vector phase corresponds to n=2|Q|, not the largest permitted value. No quantum Hilbert space, quantized levels or quantum interference established. Multiplying every classical spin angular momentum and Hamiltonian by the same positive factor preserves the spin trajectories and normalized marker phases but scales Φ and j; this is a dimensional normalization obstruction analogous to 77 and 103.
+
+## 4. Numerical experiment actually executed
+
+Source /tmp/klin104/geometry.py, saved unchanged in research/scripts/104/geometry.py, SHA256 6535c862aa0c32520b1b4f7aa751191434cabe68a93d1738600ef468c35e1497. NumPy 2.3.5, float64, deterministic. Run OPENBLAS_NUM_THREADS=1 python research/scripts/104/geometry.py. a=1, j=.37 in normalized units. Profile for integer winding w=1,2 and radius R0:
+t=min(r/R0,1), u=t^w,
+theta=π[1−(15u−10u³+3u⁵)/8], azimuth=w arg(x+iy).
+n=(sin theta cos azimuth,sin theta sin azimuth,cos theta).
+It is regular at center (sin theta ~ r^w), joins constant field smoothly through second derivatives at radius R0, Q=−w. No claim these profiles minimize a material energy or are stable solutions. f=w sin theta theta_r/r (continuous center limit). Include all lattice points covering support for translated cell and loop with conservative padding. Midpoint quadrature N² in full cell for N16,32,64,128. Results at N128:
+|R0/a|w|∫F/(4π)|min F|max F|
+|---:|---:|---:|---:|---:|
+|.65|1|−1.0000000000000755|−82.0749289168901|0|
+|1.3|1|−.9999999999999997|−20.7716905618438|−6.24400290361791|
+|2.5|1|−1|−12.6161959575650|−12.5181664069234|
+|1.3|2|−1.999999999999978|−46.3009800231137|−8.83411780347040|
+|2.5|2|−2.0000000000000013|−25.3988015869092|−25.0149457613349|
+Maximum absolute degree error at N128 7.55e−14; at N16 9.73e−9. Note midpoint points can miss exact extrema; min/max above are sampled. For narrow .65 case there are open regions at cell center with no spin inside support (nearest-site distance a/√2>.65a), so degeneracy is real, not roundoff. For w=1,R0=1.3a or 2.5a every offset has a site within R0 with negative f including center; for w=2 with R0>a a distinct site lies inside support even at a lattice site, so strict negative F holds. The wide textures are near uniform but local density is not a topological constant. Φ_C=−4πj for w=1 (≈−4.64955713) or −8πj for w=2. Magnitude Φ_C/(2π)=2j w is not equal to j for w=1.
+
+Independent phase test: prescribed counterclockwise rectangle in center coordinates (.13,.19)→(.61,.19)→(.61,.72)→(.13,.72)→start, no assumption on time dependence. For each site choose an arbitrary tangent unit vector, apply minimal three-dimensional rotations between adjacent spin directions (exact parallel transport along short great-circle arcs) at N steps per rectangle side, compare final to initial tangent orientation using atan2. Sum angles modulo 2π. Independently integrate F over rectangle with 100×100 Gauss-Legendre quadrature. N=32,128,512 for each of five profiles, 15 tests. At N512:
+|R0/a|w|sum angles|integral F|wrapped absolute error (rad)|
+|---:|---:|---:|---:|---:|
+|.65|1|−.346443498790902|−.346447321061667|3.82227e−6|
+|1.3|1|−2.30842756428989|−2.30843074918445|3.18489e−6|
+|2.5|1|−3.19054856416238|−3.19054873921779|1.75055e−7|
+|1.3|2|−8.92172185345520|−8.92171873509248|3.11836e−6|
+|2.5|2|−6.42519052163699|−6.42519088976322|3.68126e−7|
+Errors decrease by about 16 upon quadrupling path resolution, consistent with second-order geodesic approximation. Max final tangent orthogonality defect 2.89e−15, norm defect 4.22e−15. This is genuine independent vector transport vs curvature quadrature, not physical wave evolution, not numerical integration of a magnetic Hamiltonian, and not a direct measurement of j. For these prescribed paths the action flux is j times the integral F; for any same unwrapped branch the relation is tested independently by phase angles. No universal action extracted from experiment.
+
+## 5. Consequences for Klin
+
+The geometric mechanism ties a topological degree to global action flux and a specified phase carrier to a phase-to-action conversion. It avoids the need to pick the minimum of E/Ω from 103, but does not give that Q-kink's Noether action a selected value, and does not identify its 4ρc with j. The lattice cell is a natural compact integration domain rather than a smallest possible invariant orbit. The phase carrier and microscopic spin angular momentum remain extra physical structure. Need a concrete classical HB boundary with a measurable transported phase (not chosen as exp(i action/h) by hand), derive its symplectic normalization from mechanical parameters, and check whether its curvature matches the HB canonical form on an open domain. A uniform marker density is a possible physical normalization, not proved universal. The first manuscript is unchanged; metallic scaling remains deferred.
