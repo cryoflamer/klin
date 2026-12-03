@@ -15,3 +15,14 @@ Transport norms [.00059453,.00043239,.00031896], all 308 direct hold points rema
 ## Second step of this series
 
 Restart from transport.npz in step2 directory, same parameters and full.py. Resampled base grids same counts, train8.684626439558139e-6, hold3.3557968689423845e-6, direct hold8.951054156425275e-5. Linear prediction block .0003901234527525871, transported [.00035473,.00010696,.00017286], direct .0004902645190128834, train3.4875616450530047e-6, correction norm .006972185639357662. Full trial rejected range/twist. Half accepted: block .0005308308070536556, transport [.00047299,.00028275,.00024559], direct .0006779139842897743, train6.003617576484114e-6, independent hold2.423509866678053e-6, direct hold6.254389609527955e-5. Full sampled direct coverage69/127/112 maintained. Reproduce from step2: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin139:/tmp/klin138 python ../full.py ../transport.npz 100 40 .1 > run.log. Actual checkpoint step2/transport.npz; process exited.
+
+
+## Third step: include direct phase commutator in linearized objective
+
+Extend full.py to direct.py. For the three direct phases (v0,T0(v0),T1(T0(v0))) use perturbations (u0,DT0 u0,DT1 DT0 u0); apply the existing direct phase commutator tangent at each phase. Add its sampled L2 norm with weight100 to the objective, in addition to the independent-phase penalty. Select feasible direct training subset of independent training points at base, fixed during trials; all 235 training points and 308 holdout points feasible initially. Require direct training L2 decrease in addition to prior acceptance criteria. Chain rule derivative implemented analytically; no separate finite-difference test for this new composite commutator was performed in this experiment. Start step2/transport.npz, weight100, Krylov50,ridge .1. Baseline direct train .0005080235145040681, independent train6.0036375653839696e-6, independent hold2.425818480755737e-6, direct hold6.254925847093418e-5. Linear predictions block .00029428031129360803, transported [.000250036305,.0000190150931,.000182439135], direct .00040584939197751057, independent train2.573764267945457e-6, direct train8.737047161546664e-6, correction norm .008306705012945165. Full and half trials rejected range/twist. Quarter accepted:
+- block .0004455860849451296;
+- transported [.00039834,.0002251,.00021873];
+- direct residual .0005872009485900731;
+- independent train4.755846062926942e-6, hold1.575149798704878e-6;
+- direct train .0003960531221379971, direct hold4.8709776566790985e-5.
+All 308 sampled direct hold points retained. This is a valid additional improvement, not a demonstration of a converged cycle. Reproduce from /tmp/klin145/direct: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin139:/tmp/klin138 python ../direct.py ../step2/transport.npz 100 50 .1 > run.log. Actual source blob4914c06178c981efb8505548ae8e1f7798498eac verified, checkpoint direct/transport.npz; process exited. No use of standard-map coefficients.
