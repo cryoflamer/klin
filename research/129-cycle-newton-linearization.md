@@ -17,3 +17,31 @@ n40: initial residual .6100084817; five accepted Newton steps (1,.25,.25,.5,1) r
 ## Reproduction
 
 Actual /tmp/klin129, same Python/NumPy/SciPy/Numba as 128. Scripts cycle.py (9300f76cc6040429ccd70b0ba4a06c7fbfb14403), refine.py (d862361ebb9fea6747890e5933c3fa0e19a698b2), warm.py (8925c42480fa2ac6617d073f488dd5fa829c370d), hashes match executed files. Reproduce degree48 input d48.log as 128. From 129 directory OPENBLAS_NUM_THREADS=1 python cycle.py 24 /path/to/d48.log 2; python refine.py 24 root24.npz 8; python warm.py 40 /path/to/d48.log. Same thread control for all. Scripts create npz checkpoints locally. Next: initialize from a later exact physically commuting pair rather than error-amplified autonomous warm-up; compare common-chart cycle residual, distinguish commutation tangent from other modes, consider constrained Newton. No interval certification or literature priority claim.
+
+
+## Later exact physical seed: identify the tangent eigenmode
+
+After the unconstrained Newton failures, independently sample the q305,q72 pair directly from binary128 standard-map stationary segments (128 samplek, same K0). Use n32 and n48 Lobatto grids R=.95, all initial samples completed. The sampler emits generations q17,72,305; load uses the last complete generation (q305). Apply common axis-balancing gauge to both actions and subtract each anchor constant before spectral tests. The following computations use only the sampled polynomials; no direct evaluator is used within the two-cycle. This is not a fixed pair, but a much better physically commuting base. For off-grid gradient/Hessian differences on 17x17 uniform nodes as above:
+|n|coefficient cycle residual|G action max|H action max|G mixed max|H mixed max|Lambda from cycle|
+|--:|--:|--:|--:|--:|--:|--:|
+|32|.00637890486989|.00058570|.01188637|.00101361|.00597675|92.1500775851|
+|48|.00560906742926|.00046896|.01043242|.00106742|.00554381|92.1475084464|
+At n48 input residue -.181045572266047, intermediate residue +.179234418706298; r,t,rt first .189505205273986,.097717064240935,.0185178923177497; second .241935242314526,.0262870660192725,.00635976768711063. Thus accurate local physical scales but nonzero function residual over wide square.
+
+Compute tangent of composition gradient defect D_c=grad(G star H-H star G) using analytic 126 formula with both regular joins. At 36 eligible endpoints of a 12x12 uniform grid [-.76,.76]^2 (same join detection as 126), measure RMS of D_c' applied to each eigenvector, with coefficient Euclidean norm one. At intermediate cycle member 54 endpoints eligible, additionally measure D_c' applied to the propagated eigenvector (not renormalized). This is a sampled constraint derivative, not a complete characterization of the commuting tangent space. The physical seed composition gradient max defects are 1.15624e-10 and 2.46317e-13 for n32 and n48; intermediate defects 1.53855e-6 and 1.73558e-8. Direct phase-space commutator P max n32 3.01313e-10 and 2.68653e-6; n48 7.06213e-13 and 2.65783e-8, on 9 and 25 admissible points respectively. Numerical eigenvalues and constraint tangents:
+|n|eigenvalue|input RMS commutation tangent|intermediate RMS|
+|--:|--:|--:|--:|
+|32|389.3414111244|.3754713782|7.435857123|
+|32|18.2026668678|1.153712e-5|2.745827e-5|
+|32|1.0041989982|.0244577320|.0421842250|
+|32|.8178639495|.0212796650|.0338040622|
+|48|389.3314768432|.3754163820|7.434949242|
+|48|18.1983823860|9.490673e-6|3.864360e-5|
+|48|1.0029741188|.0244312341|.0420962866|
+|48|.8166904005|.0212450024|.0337112257|
+
+Largest eigenmode violates the sampled commutation constraint by ~4e4 times the mode near 18.2; this is a strong diagnostic that the largest is not a tangent to physical commuting pairs. Do NOT assume all other modes are unphysical or claim a rigorous invariant tangent-space spectrum. The smaller unstable eigenvalue yields sqrt(18.198382386)=4.2659562 (approximately; compare 108 delta_R=4.26556049 and 128 physical response). These are eigenvalues of the discrete derivative at a finite-generation seed, NOT at a verified fixed point. Arnoldi residuals for n48 <=1.14e-9. No proof of convergence of operators or eigenvectors in the limit.
+
+Independent physical tangent: at n32 resample q305,q72 at K0±1e-7, apply the same common gauge and normalization; difference quotient, unit coefficient norm. Input RMS D_c' along this tangent 4.21142e-10. Propagate via analytic two-cycle derivative: ||Lu||=18.2244514526, inner product (u,Lu)=18.2244512825, relative orthogonal defect ||Lu-(u,Lu)u||/||Lu||=.000136638268. Absolute overlap with normalized right eigenvector of eigenvalue18.2026668715 is .9999999908418. Other right eigenvectors have high overlaps too (largest .9599303, near-unit .99617); operator is highly nonnormal and these overlaps are NOT spectral weights. The small parallelism defect and almost tangent eigenmode near physical sensitivity are strong finite-generation evidence for identifying the physically relevant mode, not a claim of exact eigenfunction or limiting exponent. No eigenvalues fitted to earlier R or action data. K perturbation does not set a new critical K.
+
+Reproduce: from 128 build samplek as documented. For n=32,48 run ./samplek 4 305 n .95 > exactN.log; for n32 also use optional K=.804725546277794 and .804725346277794 > exactplus32.log, exactminus32.log. From 129 run OPENBLAS_NUM_THREADS=1 python physical.py 32 exact32.log exactplus32.log exactminus32.log and similarly python physical.py 48 exact48.log. physical.py blob ee3c7ffc17eb310d24d7e220833ff151716b3e21 matches executed file; it imports project.py from 126 via local fallback, and cycle.py from 129. For repository runs set PYTHONPATH=../126 as well. No extrapolation of polynomials, no interval certification. Next: constrain Newton to the common commuting tangent, or compare later exact physical seeds with higher degree and precision; the fixed-cycle equation remains unsolved.
