@@ -12,3 +12,14 @@ Base training counts43/99/93, independent and direct holdout69/127/112. Fixed wi
 |direct train L2|2.919900024165573e-5|2.5369312196924543e-5|
 
 Transport norms [.000315677820,.0000318164594,.000150966586], independent train1.4827284871003458e-6. All 308 sampled direct hold points retained. Reproduce in /tmp/klin146: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin139:/tmp/klin138 python /tmp/klin145/direct.py /tmp/klin145/direct2/transport.npz 100 60 .1 > run.log. Actual saved transport.npz and correction.npz, process exited. Python3.13.5. No continuum or uniform domain proof.
+
+## Larger Krylov subspace: completed negative trials
+
+Restart from /tmp/klin146/transport.npz, weight100, Krylov80, ridge .1. Base direct residual .0004038104400700238, block .0003294913775804305, independent hold1.4633092677573956e-6, direct hold2.902503808854817e-6, direct train2.5370470216104487e-5. Linear predicted direct .00013599039481907257, block .00012839904198944872, direct train4.858678677809882e-7, correction norm .0016555412952640213. Full trial rejected due to direct commutator deterioration, timeout after printed full trial. Cached correction.npz then reused with trial.py (checks exact coefficient array, orientation and R, does not recompute Krylov solve). Half and quarter trials likewise rejected:
+|factor|direct residual|independent hold|direct hold|direct train L2|
+|--:|--:|--:|--:|--:|
+|1|.00019466797534448417|4.2011459076840563e-7|1.8986590681446813e-5|.00016646930290983126|
+|.5|.00025321541001436143|9.403845834254909e-7|6.194719655905345e-6|5.427448167887436e-5|
+|.25|.0003264039347622863|1.2140877396760175e-6|3.3610239793535612e-6|2.941239530914369e-5|
+
+All completed trials feasible on fixed sampled domains but not accepted. Timeout before .125 completed, no new accepted checkpoint. Reproduce in step2 directory using python ../direct.py ../transport.npz 100 80 .1, then python ../trial.py ../transport.npz 100 80 .1 correction.npz .5 .25 .125 (same environment as above). Exact trial.py blob86ade3f4cf0f7ad8fdc2b130e96e446ec2e006ee. This result motivates stronger step control rather than relying on the linear prediction alone.
