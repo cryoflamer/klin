@@ -29,3 +29,17 @@ Start /tmp/klin150/transport.npz, same n48, R1.05, m3, weight100, Krylov80, ridg
 |independent and direct validation max|4.699783915373956e-7|3.6201433317728515e-7|
 
 Transport norms [4.11495818e-5,1.84253067e-6,1.04599545e-5]. Full coverage of 308 guard and 269 validation points retained. No standard-map coefficients used. Actual step2/transport.npz, correction.npz and caches. Reproduce from /tmp/klin150/step2: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin139:/tmp/klin138 python ../cache.py ../transport.npz 100 80 .03 > run.log; repeat exact command to resume (resume.log). Both residuals decrease, but fifth step is not substantially faster than fourth; cannot attribute convergence rate to ridge alone. No convergence proof.
+
+
+## Untouched resolution audit
+
+Phase zero of step2/transport.npz, no reoptimization; unchanged 148/resolution.py. New phase grid N15 span .79 offset .47, counts88/167/152 at both degrees, independently selected.
+|quantity|n48|n56|
+|--|--:|--:|
+|direct residual|4.231986899366774e-5|4.4054178960380175e-5|
+|Lambda|40.172018230982964|40.17203406220803|
+|phase1 commutator max|2.556841399714571e-7|2.556841399714571e-7|
+|phase2 commutator max|2.985961064516651e-8|3.0529294078873725e-8|
+|phase3 commutator max|5.555782722765912e-8|1.8818850144874943e-8|
+
+Residues n48 [-.20514171459100497,-.20522979583984874,.20214454499249845], n56 [-.20514171459100497,-.20522980523674034,.20214441044654016]. Both executions exited successfully. Residual rises 4.10% on padding; larger than previous resolution audit but still same order. Lambda relative discrepancy from 140 standard-map value40.17453266180447 is ~.00622%. This is not n56 optimization. Reproduce in step2: same environment, python ../../klin148/resolution.py transport.npz 48 and 56 (audit48.log,audit56.log). 
