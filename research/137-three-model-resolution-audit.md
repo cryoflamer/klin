@@ -45,3 +45,29 @@ Run in /tmp/klin137/wedge: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin126:/tmp/k
 |1|1.1171965523212671e-7|4.253153385036512e-10|92.14017938147758|
 |2|8.244120145201619e-8|4.4494918860493726e-10|92.13993233612645|
 Final residues -.18103840341650906,+.1792417893248354. Off-grid max G,H action errors 7.56096480e-8,1.24389633e-7; mixed errors 2.58894616e-6,4.37596635e-6; pure second derivatives 1.07874813e-5,1.53812545e-5. Direct P commutator maxima 3.23949978e-10,2.02666217e-10 on9/25 admissible points. Checkpoint constrained64_100.0.npz and refine.log generated. No continuum certification.
+
+
+## Degree72 independent audit of all three refined degree64 pairs
+
+Apply existing audit.py with n=72 to std/lens/wedge/constrained64_100.0.npz, zero-pad (no reoptimization). All three completed; combined command timed out before wedge, which was rerun separately and completed. Same R=.95, 19x19 control grid, 36/54 eligible commutation endpoints and deterministic Arnoldi seed137.
+|model|coefficient residual|Lambda|physical candidate mu|max commutation-gradient defect input/intermediate|
+|--|--:|--:|--:|--|
+|standard|5.5491259923468026e-8|92.13938073569864|18.19777506896178|3.821233607315122e-10,3.02659119988391e-10|
+|lens|6.012213991680099e-8|92.13941255704373|18.19785326610944|4.773160477977711e-10,7.580625016601061e-11|
+|wedge|9.260912329391371e-8|92.13993223708573|18.19909569205055|4.449491886049373e-10,1.1989453874150513e-10|
+
+|model|max G,H action discrepancy|max G,H mixed derivative discrepancy|max G,H pure second discrepancy|
+|--|--|--|--|
+|standard|5.92938430e-8,8.84238034e-8|1.77682585e-6,2.60258645e-6|6.86946629e-6,1.11280797e-5|
+|lens|6.51182750e-8,9.71054455e-8|2.06230603e-6,2.77032540e-6|7.06356791e-6,1.25963553e-5|
+|wedge|8.42839858e-8,1.22328814e-7|2.98514826e-6,4.31922987e-6|1.05276519e-5,1.53558290e-5|
+
+Other eigenvalues (ambient derivative, not restricted spectrum):
+|mode|standard|lens|wedge|
+|--|--:|--:|--:|
+|largest|389.2877864945066|389.2878517971637|389.29121007756083|
+|near unit|1.000000419010145|1.0000022032211662|.9999988084716496|
+|next|.818535616420722|.8185332521198724|.8185435070565155|
+|small positive|.046743861260018664|.04641846182289679|.04669386675259128|
+
+Physical candidate input RMS commutation tangent 3.706698913915921e-8,3.542405575153638e-8,5.109052632116213e-8; largest ~.375418, small positive 7.532326500058557e-7,6.582652595021148e-7,4.5011768286765e-7. Max Arnoldi residual3.19e-9, max chain extent .790709, max stationarity residual2e-11. No continuum bounds. Cycle residuals remain below 1e-7 on higher resolution; not evidence for arbitrarily high precision or exact uniqueness. Reproduce from /tmp/klin137: OPENBLAS_NUM_THREADS=1 python audit.py 72 std/constrained64_100.0.npz 1 std72_seed.npz (repeat lens/wedge in distinct calls). Actual logs {std,lens,wedge}72_audit.log. No new solver changes.
