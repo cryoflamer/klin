@@ -71,3 +71,18 @@ Other eigenvalues (ambient derivative, not restricted spectrum):
 |small positive|.046743861260018664|.04641846182289679|.04669386675259128|
 
 Physical candidate input RMS commutation tangent 3.706698913915921e-8,3.542405575153638e-8,5.109052632116213e-8; largest ~.375418, small positive 7.532326500058557e-7,6.582652595021148e-7,4.5011768286765e-7. Max Arnoldi residual3.19e-9, max chain extent .790709, max stationarity residual2e-11. No continuum bounds. Cycle residuals remain below 1e-7 on higher resolution; not evidence for arbitrarily high precision or exact uniqueness. Reproduce from /tmp/klin137: OPENBLAS_NUM_THREADS=1 python audit.py 72 std/constrained64_100.0.npz 1 std72_seed.npz (repeat lens/wedge in distinct calls). Actual logs {std,lens,wedge}72_audit.log. No new solver changes.
+
+
+## Pairwise function comparison after degree64 refinement
+
+Recompute first step of each independently refined pair at n64, align sign using audit.py, compare both phases on identical 19x19 uniform [-.9,.9]^2 grid. Per function relative action discrepancy = max absolute difference / max absolute value of first named reference; mixed derivative difference is independent of endpoint gauge. No fitting. Results:
+|reference / other|phase|relative G|relative H|max mixed G|max mixed H|
+|--|--:|--:|--:|--:|--:|
+|standard / lens|1|2.64764700e-7|7.99141059e-7|2.33622477e-6|1.27008271e-5|
+|standard / lens|2|2.26392052e-7|4.63723565e-7|3.80168442e-6|1.41515302e-6|
+|standard / wedge|1|2.48716720e-6|7.54581226e-6|9.45886890e-6|1.37360728e-4|
+|standard / wedge|2|3.63159721e-6|9.69694705e-6|1.35674854e-4|2.64015698e-5|
+|lens / wedge|1|2.22240191e-6|6.74666581e-6|8.47321839e-6|1.24659901e-4|
+|lens / wedge|2|3.40520532e-6|9.23322777e-6|1.31873169e-4|2.57579675e-5|
+
+All four relative action discrepancies decreased from n56 for each comparison (134,136); mixed derivative discrepancies need not decrease monotonically for every component. Max absolute action differences standard/lens phase1 (5.56483177e-7,2.10527591e-5), phase2 (3.44678007e-7,3.46599856e-6); standard/wedge phase1 (5.22753489e-6,1.98788645e-4), phase2 (5.52904431e-6,7.24776722e-5); lens/wedge phase1 (4.67105171e-6,1.77735885e-4), phase2 (5.18436630e-6,6.90116736e-5). H includes large linear term; relative action agreement is not a derivative norm. All values are sampled, not certified uniform bounds. Reproduce from /tmp/klin137 with model subdirectories as above, OPENBLAS_NUM_THREADS=1 python compare.py 64. Executed script saved as scripts/137/compare.py blob e42dc353ebdc178608f2cc7a668225f8b2806383, output compare64.log. Degree72 is an audit, not an independent optimization at that degree. These results support a shared finite-dimensional cycle but do not demonstrate exact uniqueness, convergence of polynomial approximants or a restricted physical spectrum. The small positive mode remains resolution-sensitive. No manuscript edits. Next research choice: retain m4 as numerical benchmark, generalize stationary composition and phase selection for other metallic classes, with separate physical admissibility checks. Do not assume all classes share the m4 two-cycle symmetry.
