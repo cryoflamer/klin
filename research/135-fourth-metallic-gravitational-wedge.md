@@ -53,3 +53,38 @@ Action gaps by Decimal subtraction:
 Central finite difference at k_ref±1e-8 for positive R gives R_k=292.8545823235342694 (q305),1248.567701824617812 (q1292); ratio4.263439185135403. Compare finite-period standard-map estimates 108 Lambda92.138221927, delta_R4.26556049; relative discrepancies +.03976% and -.04973%. This is independent evidence of metallic scaling in a physically admissible gravitational wedge, not proof of the critical limit or equality of full normalized functions. No full canonical return pair has yet been computed for the wedge.
 
 Reproduction: /tmp/klin135, GCC/libquadmath binary128. roots.py blob a91e717915abe0a125a7fe05a894a58e44eef84f, precise.cpp e0ab790278d42bba3d6c1e4e1deae822e7e7c2af, audit.py f0f16eb136b7851d521d4e30e6bd2ff24492f63d, exact executed source readback. OPENBLAS_NUM_THREADS=1 python roots.py 1.180000 (and1.182000); g++ -O2 precise.cpp -lquadmath -o precise. For positive continuations ./precise p q kind root 1.180 1.182 step, with p,q,kind,root,step respectively (4,17,2,-.35580971473469614,.00005), (17,72,2,-.3572593354618724,.00005), (72,305,2,-.3572134719394044,.00005), (305,1292,2,-.3572150887047409,.00001). Negative continuations 1.180 1.18138 .00001 with roots (17,2,.5092337990114555),(72,1,.6653526301858133),(305,2,.5111630503874426),(1292,1,.66488807087552). Output p,q,kind,k,root,R,closure,height,flight,-vx,W,sep,winding. Use scipy CubicSpline on k/R and Brent on differences in [1.180,1.182]; then run each table root at k_ref (set k0=k1=k_ref, step1e-8), save f<q>p.log or f<q>n.log. Run python audit.py. Central difference from q305 and1292 positive table roots at k_ref±1e-8. No manuscript changes or literature priority claim.
+
+
+## Higher-period continuation: q5473 and q23184
+
+After the first result was saved, use q1292/305 roots at k_ref to seed the next reduced periods, with the same physical and closure/winding acceptance. At k0=1.1813714997082354 the following roots were directly polished (binary128):
+|q|kind|root|R|
+|--:|--:|--:|--:|
+|5473|2|-.3587406688834186618494308548827757|.16190190596605854|
+|5473|2|.5137357189727671519472092213186998|-.16337849610399963|
+|23184|2|-.3587406700442591005514140617969294|.11650212414935935|
+|23184|1|.6687587900416813729139801487696088|-.11729825111648614|
+
+The positive residues decrease at this k, so refine crossings at higher k. Brent on [k0,k0+.000005], exact binary128 orbit evaluations at each double parameter, initial roots predicted linearly from k0. Positive roots shift by about -1.1098 dk. q1292→5473 gives 1.1813749984081585, crossing residue .18002742985, mismatch -3.294e-13. q5473→23184 first failed damping because half-shot tolerance 2e-29 was too restrictive; relax it to 2e-26 in high.cpp, retaining closure acceptance <1e-23, min separation, winding and all physical inequalities. Final crossing at k_high=1.1813748223512412, positive residues mismatch -9.88723e-13. The two finite crossings differ by 1.760569173e-7, not a rigorous critical-parameter uncertainty. At k_high alpha=67.0694732507914 degrees, beta=180-alpha, opening45.86105349841719 degrees.
+
+At k_high the six independently polished orbits are:
+|q|kind|root|R|W|
+|--:|--:|--:|--:|--:|
+|1292|2|-.3587443950650444639223371379797781|.17980222424938919442|-7.924050000761450951269616592479915|
+|1292|1|.668769847782515330511259540343722|-.18161546892221599538|-7.924050000658841692471433768546854|
+|5473|2|-.3587443563055058497842270668719323|.17906867226310921164|-33.56633372226465360857757167216796|
+|5473|2|.5137418825166759016508151376207502|-.18085178744523731325|-33.56633372226354405569451397117138|
+|23184|2|-.3587443574602988127180119599179815|.17906867226212048887|-142.1893848896806424691842125924334|
+|23184|1|.6687681355155319721213561024494427|-.18085528084478413524|-142.1893848896806304270008334701599|
+
+Max closure 1.181e-26, min separation9.10449e-6, max binary128 winding error<6e-27. Independent float64 ballistic audit 59898 reduced collision states, all physically admissible, maximum difference including normal collision position and reconstructed outgoing canonical coordinates 2.220446049250313e-15, minimum height .12200402065596494, minimum flight margin .0783436926603487, min -vx .10368758915566878. Winding errors <1e-9 in float64. This audit uses independent ballistic propagation/reflection at each iterated functional-map state, not an independent long orbit integrator.
+
+|q|action gap|central difference R_k (k_high +/-1e-9)|
+|--:|--:|--:|
+|1292|1.02609258798182823933061e-10|1278.3645323813380827982327141|
+|5473|1.10955288305770099658e-12|5431.2049113324015399783655870|
+|23184|1.20421833791222735e-14|23166.68374363491261258133220725|
+
+Adjacent gap ratios 92.47802458537413 and 92.13884626448644; adjacent positive residue derivative ratios 4.24855725715039 and 4.26547775711736. Last ratios differ from 108 standard-map finite-period estimates by +.00067761% and -.00193955% respectively. Earlier lower-period estimates improved; all models' values are numerical finite-period estimates and should not be treated as known exact limits. In particular equality of action scaling and normalized canonical area scaling not yet checked here. This is strong independent evidence for the fourth-metallic scaling in the physical symmetric gravitational wedge, not merely the formal quadratic map. No full normalized return surfaces or autonomous wedge-seeded cycle yet; next construct them in a canonical angular chart with reversor and hull phase matching, as in 132–134. No satellite or asymmetric search performed, as the central alternating branch sufficed.
+
+Reproduce: at k0 use precise.cpp with p=1292,q=5473,kind=2, seeds -.3587407076887868873 and .5137320835013243365, k0=k1=k0, step1e-8; save f5473p.log,f5473n.log. For p=5473,q=23184 use kind2 seed -.35874066888341866184943 and kind1 seed .668760514965931038381086; save f23184p.log,f23184n.log. Existing f1292*.log above. Build high.cpp with g++ -O2 high.cpp -lquadmath -o high. OPENBLAS_NUM_THREADS=1 python crossing.py (q5473→23184); for the previous crossing set the loop to [(1292,5473)] and executable to ./precise. Run python audit_high.py on the resulting h*.log. Exact executed blobs high.cpp d222dec41b136b6b24fa80c7a5e239f28af6377e, crossing.py 9a5fdd3911684d381080110c74f0c145bf16a08e, audit_high.py fbcb05ebda71849825078dd63579543fcd84c05d verified. No interval certification, manuscript edits, literature priority claim or inference of Planck's constant.
