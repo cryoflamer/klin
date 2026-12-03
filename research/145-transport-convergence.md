@@ -26,3 +26,18 @@ Extend full.py to direct.py. For the three direct phases (v0,T0(v0),T1(T0(v0))) 
 - independent train4.755846062926942e-6, hold1.575149798704878e-6;
 - direct train .0003960531221379971, direct hold4.8709776566790985e-5.
 All 308 sampled direct hold points retained. This is a valid additional improvement, not a demonstration of a converged cycle. Reproduce from /tmp/klin145/direct: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin139:/tmp/klin138 python ../direct.py ../step2/transport.npz 100 50 .1 > run.log. Actual source blob4914c06178c981efb8505548ae8e1f7798498eac verified, checkpoint direct/transport.npz; process exited. No use of standard-map coefficients.
+
+
+## Fourth step: stronger regularization of the direct-phase objective
+
+Restart from direct/transport.npz, unchanged direct.py, Krylov60, penalty100, Tikhonov .3. Resampled base direct train .0003960810016973953, independent train4.755836412038866e-6, hold1.5750301903816322e-6, direct hold4.871324253585829e-5; all 235 training and 308 holdout points feasible for direct composition. Linear predictions block .00038034849227450265, transported [.000358869119,.0000246877541,.000193641151], direct .00048427526703257763, independent train1.6732764084932227e-6, direct train1.980848877094818e-6, correction norm .0007766258145827208. Full step accepted:
+|quantity|before|after|
+|--|--:|--:|
+|block residual|.0004455860849451296|.0003804084754115193|
+|direct residual|.0005872009485900731|.0004819632648437383|
+|independent train L2|4.755836412038866e-6|2.3889797155912452e-6|
+|independent hold max|1.5750301903816322e-6|1.5649860343192046e-6|
+|direct train L2|.0003960810016973953|.00002919821577583936|
+|direct hold max|4.871324253585829e-5|3.3246641620854334e-6|
+
+Transport norms [.000358867421,.0000385222326,.000193544169]. All 308 sampled direct holdout points retained. Stronger ridge and inclusion of direct commutation in objective together yield a particularly large reduction of direct commutator; separate causal effects not isolated. Direct residual remains above the target 1e-7. Reproduce from /tmp/klin145/direct2: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin139:/tmp/klin138 python ../direct.py ../direct/transport.npz 100 60 .3 > run.log. Checkpoint direct2/transport.npz, correction.npz, process exited. No independent higher-resolution verification or cross-model comparison yet. No manuscript edits.
