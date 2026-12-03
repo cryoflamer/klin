@@ -25,3 +25,13 @@ Base ||f||=.027157408527713197, ||g||=.0009451113146224683, max train=.000193219
 Rank-one full nonlinear trial accepted: ||f||=.026809146914067026, ||g||=.0008037901876051115, max train=.00015829266083533522, max hold=.00016059451506456046, Lambda40.2004075764365. Predicted norms .026809152267360994 and .0008037931878070497 agree closely. The dominant mode alone reduces holdout max by17.46%, cycle residual by1.28%. Local checkpoint modes1_0.npz.
 
 Rank-two commutator-only predicted ||f||=.3783322019835852, ||g||=.000318369112384123; joint weighted predicted .307144043226313,.0003510258082849744. All trial factors1,.5,.25 for both rejected with range/twist. Do not count as improvements. Need wider correction subspace and preserve common phase domain. Reproduce in /tmp/klin142: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin139:/tmp/klin138 python modes.py /tmp/klin141/refine/phase3_48_1000.0.npz > modes.log. Exact executed script scripts/142/modes.py blob040e93e1d0e72233d447c1eb94e034d8bda95c95. No use of standard-map coefficients in optimization.
+
+
+## Follow-up constrained Newton step
+
+Use rank-one corrected checkpoint modes1_0.npz with unchanged 139/phase.py, n48, penalty1000, Krylov40, one step. Train counts43/99/93, holdout55/118/108 (new grid as defined in 139). FD relative discrepancy1.2949836476520984e-8. Full, half and quarter trials rejected by combined merit/holdout; accepted 1/8 trial:
+- cycle residual .026809146914067026 -> .023769952526158593;
+- max train .00015829279517842743 -> .00015536051862818923;
+- max holdout .00015934554314533944 -> .00015606593674755143;
+- Lambda40.20088368047951; residues [-.20622508385175015,-.20421405889019256,.1994265811953729].
+Actual checkpoint /tmp/klin142/phase3_48_1000.0.npz. Reproduce OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin139:/tmp/klin138 python /tmp/klin139/phase.py 3 48 modes1_0.npz 1000 1 40 > refine.log. This modest improvement leaves substantial cycle residual; single-shooting derivative propagates perturbations through all three steps and is highly sensitive to leading nonphysical direction. A multiple-shooting formulation with independently varied cycle phases is a natural alternative to test.
