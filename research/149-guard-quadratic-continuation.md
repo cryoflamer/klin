@@ -30,3 +30,18 @@ Restart from /tmp/klin149/transport.npz, n48,R1.05,m3, weight100,ridge .1,Krylov
 |independent and direct validation max|9.430998669790469e-7|7.855375768750505e-7|
 
 Transport norms [6.65127709e-5,7.48775910e-6,2.84820421e-5]; 308 guard and 269 validation points remain feasible. Independent training L2 increased by ~0.99%, permitted by unchanged acceptance rule (aggregate merit and both guard/validation maxima improve; do not claim every diagnostic decreases). Full step factor1. Tool returned timeout but actual bounded process completed, log and checkpoint read back, process no longer running. Actual checkpoint /tmp/klin149/step2/transport.npz. Reproduce in step2: OPENBLAS_NUM_THREADS=1 PYTHONPATH=/tmp/klin139:/tmp/klin138 python ../reuse.py ../transport.npz 100 80 .1 > run.log. Exact script scripts/149/reuse.py blob cbbb46c0ff08d4714f560c6f8d466d3141334ac7 verified. No standard-map coefficients used. No global convergence claim.
+
+
+## Independent resolution audit after the third full step
+
+Use phase zero from step2/transport.npz, no reoptimization, same resolution.py from 148. Fresh N15 span .79 offset .47 points, independently selected at n48,n56 (equal counts but not necessarily equal phase points), 88/167/152.
+
+|quantity|n48|n56|
+|--|--:|--:|
+|direct residual|7.360463185061281e-5|7.355631650847976e-5|
+|Lambda|40.1712601559663|40.17127591998854|
+|phase1 max commutator|6.009902695502944e-7|6.009902695502944e-7|
+|phase2 max commutator|4.963882271891151e-8|4.934455666294468e-8|
+|phase3 max commutator|5.4896491907818756e-8|2.3397740189778915e-8|
+
+Residues n48 [-.2051439039287678,-.20522036703712543,.2021034029056611], n56 [-.2051439039287678,-.20522037643072297,.20210326889227023]. n56 residual differs by ~.066% from n48. Lambda n56 relative discrepancy from standard map 140 reference 40.17453266180447 ~.00811%. Both executions exited0; logs audit48.log and audit56.log. Reproduce in step2 directory with same environment: python ../../klin148/resolution.py transport.npz 48 and 56. No independent n56 optimization, no new spectrum or function comparison. Direct residual still ~736 times above 1e-7; need continue guard-constrained refinement and subsequent genuinely higher-resolution optimization. No manuscript changes.
