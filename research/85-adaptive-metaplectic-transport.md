@@ -37,3 +37,12 @@ Phi275=4.495211524578032e−9, Phi1885=2.089395691586756e−10 (ratio 21.51), r=
 |10|.00810042193|.0000172837368|.0000000151081478|.081177207800|.008117720775|.008943680312|
 
 At r=1 h≈3.3254e−11. At r=.3 h≈9.976e−12. Compared with n275 p_mix at equal r, absolute differences .0256613,.0195290,.0072200,.00043167. Approximate collapse, not universality, especially because frames fit matched lobes independently and geometry determines preparation/measurement. No distinct transition at r=1. For r=1 n1885 sum/best alignment≈.99808, n275≈.99544. Much of observed behavior attributable to matched geometry and localization, not independently established dynamical suppression. At r≫1 expected leading rank-one behavior from finite window POVM: if coherent states approach the respective centers at increasing h in a fixed physical frame, A_i≈a_i |0_i><0_i| and A_o analogously; p_mix≈a_o |<0_o|U_G|0_i>|², conditional on this asymptotic and overlap. Not an established asymptotic of full nonlinear physical map. Future tests with independently chosen regions and wrong-window controls remain necessary. No literature priority assertion; no new bibliographic audit.
+
+## 4. Intermediate rational barriers at r=1
+
+Additional actual runs n445 and n1165, same k and lobe construction, independent grid/quadrature/cutoff controls. 
+|n|Phi|s1²|s2²|s3²|p_mix|
+|---:|---:|---:|---:|---:|---:|
+|445|1.2500516758640683e−9|.37717341|.06922158|.00787104|.45484360468688734|
+|1165|2.733110657910989e−10|.37716094|.06914734|.00786791|.45475455248221947|
+For both initially N32768 L32 nf40 order8, then N65536 L32 nf48 order12. n1165 p_mix change 8.35e−12, max tails ~1e−30. n445 L32 tail .0027, due to a narrow intermediate dilation l≈.09285; despite weighted sum convergence, rejected as insufficient resolution. Enlarged N65536 L64 nf48 order12 gives propagation tail 7.84e−9, then N131072 L96 nf48 order12 gives 1.29e−14, p_mix change <1e−15 at double precision. Across these controls Gram error <1.6e−15. These results establish four-barrier comparison at r=1: .42785122,.45484360,.45475455,.44738017, max spread .0270 (2.70 percentage points). It is not monotone with period; n445 and n1165 agreement is particularly close (8.91e−5 absolute). No claim of convergence to a unique irrational transport curve. Shapes and adapted POVMs differ; these are matched-window transmission experiments and not whole-barrier quantum flux. No independently chosen outside-region test yet.
