@@ -28,3 +28,27 @@ Run 129 physical.obs on final n48 candidate, unconstrained derivative (not the d
 Eigenpair residual <=5.28e-10. The near-18.2 mode's constraint tangent is substantially smaller than before refinement (129), but sampled tests do not prove invariant tangent spectrum. A near-unit eigenvalue can also make unconstrained Newton ill-conditioned; its nature not established. sqrt(18.20085367766) is a candidate per-generation multiplier, not a rigorous critical exponent. No physical spectrum proven. Need resolution/weight controls, branch/domain certification, and exact constraint approach.
 
 Reproduction: actual /tmp/klin130, float64, same libraries as 129. Source constrained.py blob 2103c757a5ec954e77eb463a3d574610ee434310 matches git hash-object of executed file. Generate exactpair32.npz and exactpair48.npz via 129 physical.py, then from scripts/130 with PYTHONPATH=../126 and OPENBLAS_NUM_THREADS=1 run python constrained.py 32 /path/to/exactpair32.npz 24 10 2 and python constrained.py 48 /path/to/exactpair48.npz 24 10 3. For spectrum import from constrained and call obs(unpack(np.load('constrained48_10.0.npz')['c'],48,.95),1,48). Checkpoint saved locally by solver; no original-map data used after seed. No interval certification or novelty claim.
+
+
+## Stronger penalty and larger Krylov space
+
+Restart from constrained48_10.0.npz (above), w=100, Krylov dimension40, three accepted full steps. Same fixed train and holdout sets and regularizer. No new physical samples. 
+|step|coefficient residual|max train defect|max holdout defect|R first|R intermediate|Lambda|
+|--:|--:|--:|--:|--:|--:|--:|
+|1|5.91552188738189e-7|1.501199364817296e-8|1.4453954921833656e-8|-.18103108503497514|.17923984819744873|92.13892646450265|
+|2|3.2527853080869166e-7|1.2780694502723122e-8|1.2422108897069961e-8|-.18104421420194192|.17924078373260868|92.13997809256024|
+|3|3.029178437890942e-7|1.2421193962275368e-8|1.0310079456843368e-8|-.18104112805806313|.17924057948557257|92.1397193198707|
+
+Overall coefficient norm reduced by factor 18516.8 relative to initial n48 seed; max independent composition gradient defect also reduced relative to seed (1.73558e-8 to 1.03101e-8). Off-grid max action differences G 3.28381166e-7 H 4.38334086e-7, gradient G 2.42753462e-6 H 2.80255726e-6, mixed G 9.00541843e-6 H 1.28592447e-5, pure second G 2.94260301e-5 H 6.56655801e-5. Direct commutator P max 4.84708973e-9 and 3.66321218e-8 on 9 and25 successful points respectively (intermediate not improved relative to seed). New scales r=.18952428968358753,.241937748856746; t=.0977251410454614,.026286418091906183; area=.018521287940869477,.006359676818663022. Geometric Lambda differs by +.00162516% from 108 finite-period reference 92.138221927. This is a promising finite-dimensional approximate cycle, not a verified root of the exact infinite-dimensional operator.
+
+Unpenalized two-cycle derivative at refined candidate, eigenvalues and input/intermediate constraint tangents:
+|eigenvalue|input RMS|intermediate RMS|
+|--:|--:|--:|
+|389.2925504185542|.37541928272537256|7.43410446989743|
+|18.19804755493558|5.291938441208661e-8|3.6372400840487795e-7|
+|1.0000076986617286|.024364386712051996|.041937108136908895|
+|.818547805854396|.02126047865335537|.033771852568554854|
+|.04755152032669587|3.8225120576533874e-7|1.1877440488446207e-7|
+|.004037547724196979 ± .00014894122084618117i|3.858129367133738e-5|7.2933216108969075e-6|
+
+Eigenpair residual <=1.24e-9. Physical-mode candidate delta=sqrt(18.19804755493558)=4.265916965311864, +.00835706% vs 108 finite-period reference4.26556049. Input commutation tangent ~179 times smaller than n48 seed in 129. The mode near unity still strongly violates sampled commutation, not identified as gauge. The larger eigenvalue is not suppressed in the ambient derivative; the solver penalizes its violations rather than removing it from spectrum. No certified physical restricted spectrum, no continuum error bars. Reproduce python constrained.py 48 constrained48_10.0.npz 40 100 3 and obs on constrained48_100.0.npz as above. Next compare degree and domain with stronger constraint/regularization controls and study the near-unit mode; use independent two-cycle residual on additional patches and cross-model physical seeds before universality claim.
