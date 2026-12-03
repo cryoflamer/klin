@@ -1,0 +1,41 @@
+# 84. Квантова матриця пропускання транспортного вікна
+
+2026-12-03. Продовження 83. PROVEN: measurement-specific transmission bounds. NUMERICAL: full nonlinear local five-step transmission matrix for rational barrier n=275, with independent grid/quadrature control at r=1; n=1885 attempt did not pass resolution controls. OPEN: independent regions across a barrier, long-time transport, irrational cantorus and physical lens quantization.
+
+## 1. Definition and rigorous bounds
+
+For G=F^5, let D be the rational barrier interior (82–83), L_out=G(D)\D and L_in=G^(-1)(L_out) (in the exact geometry, L_in=D\G^(-1)(D)). Use the largest connected outgoing polygon component as the numerical window. These are matched classical windows, not independently chosen entire inside/outside regions. For each define its own adapted Gaussian coherent-state POVM effect A_i and A_o as in 83, transported back through explicitly unitary shear/squeeze maps. They are positive contractions of trace a_i,a_o equal to their canonical areas/(2πℏ). Let U_G=U^5, T=A_o^(1/2) U_G A_i^(1/2).
+
+For normalized ψ, ||Tψ||² is the joint success probability for a Lüders preparation filter A_i^(1/2) and final effect A_o after U_G. The maximum is s_1(T)^2 ≤ ||A_i|| ||A_o|| ≤ min(1,a_i)min(1,a_o). Do not call this the conditional probability after successful filtering of arbitrary ψ (which would require division by <ψ,A_iψ>). Instead an explicit preparation ensemble ρ_i=A_i/tr(A_i) is obtained by mixing normalized adapted coherent states uniformly over L_in. Its probability of passing the output effect is
+$$p_{\rm mix}=\operatorname{tr}(A_o U_G A_i U_G^\dagger)/\operatorname{tr}A_i=\sum_j s_j(T)^2/a_i.$$
+Consequently p_mix≤||A_o||≤min(1,a_o). The trace inequality for positive compact operators (von Neumann / rearrangement; follows by expanding in both eigenbases, using doubly stochastic overlaps and rearrangement) gives
+$$\sum_j s_j^2\le\sum_j \lambda_j(A_i)\lambda_j(A_o)$$
+with eigenvalues sorted decreasing. This provides a kinematic best-alignment benchmark, not the transmission of a distinct physical map. In particular for equal-area windows and r=2πℏ/Φ, p_mix≤min(1,1/r), s_1²≤min(1,1/r)^2. No deduction that every quantum crossing of a classical barrier has this bound. Quantum tunneling, alternative channels and different POVMs are not covered. No threshold at r=1 follows from inequalities.
+
+## 2. Numerical method
+
+Use actual local script 83 barrier reconstruction at k=1.4975, m513. Quadrature of largest outgoing polygon using constrained triangulation and triangular Duffy Gaussian weights (83); compute each input point by exact classical inverse G (canonical area preservation), same weights. Transform to canonical (P,t), t=asin P+Y, and moving centers z_i=G^(-1)(outgoing centroid), z_o=centroid. This uses a common geometrically matched lobe and not a fitted quantum preimage.
+
+In scaled fluctuation coordinates u=(P-P_c)/sqrt(ℏ), v=(t-t_c)/sqrt(ℏ), [u,v]=i, fit u≈b(v) by weighted cubic polynomial separately for each window. Scale l=(<v²>/<[u-b(v)]²>)^(1/4), where brackets denote normalized area weights. Define canonical oscillator Q=v/l, Pi=−l(u−b(v)), [Q,Pi]=i. Fock coherent coefficients with α=(Q+i Pi)/sqrt(2); numerical A from quadrature. In v-representation, u=i∂_v, the adapted Fock basis is l^(-1/2) h_j(v/l) exp(−i∫_0^v b(s)ds), so shear is an exact phase unitary (not an identification with a fixed original Husimi POVM). Use quadrature weighting in discrete v grid and unitary inverse FFT for u representation. Cut Fock basis at nf=40 (control nf48); retain eigenmodes eigenvalue>1e−10. Independently propagate every retained input mode with moving-grid nonlinear phase residuals (83); common phase omitted, singular values invariant under it. Matrix C=O†U_G I between adapted eigenbasis samples, T=diag(sqrt(e_o)) C diag(sqrt(e_i)). Linear control uses exact center trajectory but only quadratic residual phases, same input/output modes, not a different normalization. Tail diagnostic at initial and after each individual shear: max probability beyond .85 times coordinate/Fourier extent; Gram errors computed independently for both bases. No rigorous error intervals. The spectrum of compressed effects and discrete transfer matrix depends on the chosen frames. Full physical S matrix not computed.
+
+## 3. Validated n275 experiment
+
+Executed /tmp/klin84/transmit.py 275 131072 256 40 8, deterministic, NumPy 2.3.5, SciPy 1.17.0, Shapely 2.1.2, OPENBLAS_NUM_THREADS=1. Local grid [-256,256) in u. Φ_out=4.495211524578032e−9, largest polygon quadrature area=4.4952115245740465e−9, center closure 6.75e−16. Input/output squeeze widths l=13.272892614,43.385151405. Gram error ≤1.8e−15 across four cases, max nonlinear recorded tail 1.14e−7 (r10), max linear tail 1.67e−7. Both computed traces match 1/r within 1.0e−10. No independent grid/quadrature convergence run at every r: control at r=1 below, other numbers indicative. 
+|r|ℏ|s1²|s2²|s3²|sum s²|p_mix|best alignment sum|
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|.3|2.14630540314e−10|.87137821|.60985749|.35292442|2.113626803|.634088041|2.116465434|
+|1|7.15435134380e−10|.34918863|.06768243|.00990390|.4278512173|.4278512174|.4298125188|
+|3|2.14630540314e−9|.0733400426|.00238755403|.00005076771|.0757789181|.2273367543|.0771317879|
+|10|7.15435134380e−9|.00805353387|.0000209938623|.000000025814|.00807455355|.0807455355|.00884531828|
+
+At r=1 λmax input=.5870762182, output=.5959819112. The measured sum is 99.54% of best alignment bound. This high value is consistent with matched classical geometry and adapted frames, not independent evidence of long-time quantum barrier crossover. For r=.3,1,3,10 linear control p_mix computed from sums 2.06373445745,.420017187345,.0734356681664,.00760541942231 divided by trace input: .619120337,.420017187,.220307005,.0760541942. Full nonlinear versus quadratic changes p_mix by ~.015,.00783,.00703,.00469 respectively. The norm difference of matrices includes common phase convention and is not used as physical probability. Dominant channel decreases smoothly over sampled range; four ratios cannot exclude finer features.
+
+Independent control at r=1: executed 275 65536 128 48 12 1 (changed u window and sampling, Fock cutoff, quadrature order). Gram error 1.42e−15; nonlinear max recorded tail 2.12e−6, linear 5.26e−6; λmax_i=.58707622159, λmax_o=.59598191371; s1²=.34918863, s2²=.06768241, s3²=.00990392, sum=.4278512172468803, p_mix=.427851217289432. Absolute sum difference 7.58e−11, individual smaller modes change at ~2e−8. This is numerical consistency, not rigorous precision certificate. 
+
+## 4. Failed resolution attempts (not accepted results)
+
+First n275 run 32768 256 40 8 had Gram errors up to .515 and tails .451. Rejected before increasing resolution; weighted sums can look close even when individual small modes unresolved. For n1885, 131072 256 40 8 gave input/output l~89.76 and124.58, Gram error up to .1084, max tails .518; rejected. 524288 1024 40 8 produced r=.3 with Gram .10836 and tail .1972, then timed out; no accepted 1885 quantum transmission matrix. Need independent adaptive symplectic frames at *intermediate* shear steps, not just translating center or squeezing input/output. Could track linear chirps/metaplectic factors and conjugate nonlinear residuals, or propagate batches with anisotropic local FFT and resampling; phase-coherent multi-patch evolution needed for long time. No claim of cross-barrier universal curve.
+
+## 5. Reproducibility and scope
+
+Saved actually executed transmit.py, only import path changed from adjacent /tmp/klin83 to repository scripts/83. Run OPENBLAS_NUM_THREADS=1 python research/scripts/84/transmit.py 275 131072 256 40 8 (default ratios .3,1,3,10); independent control command above. Local work was actually executed, not a prediction; scripts/83 dependencies already saved. No random seeds. No manuscript modifications. Next scientifically discriminating step: compute transfer with independently specified inside/outside effects (and wrong-window controls), so that matching the exact classical preimage does not explain the result by itself; compare barriers after adaptive propagation. The identity and bounds are elementary positive-operator facts, not a novelty claim. No new literature audit performed.
