@@ -1,0 +1,46 @@
+{
+  "status": "analytic local equality curve, six numerical roots and periodic orbits",
+  "source_revision": "7db36cc77957515dfa4dca14579047a754ee7d32",
+  "files": {
+    "research/scripts/197/action.py": {
+      "bytes": 2622,
+      "sha256": "e5740b7fceb9798118badd9185088eba8699f062b33493314d57ae8ba889d70c",
+      "git_blob": "0b694bc9df3796c2ab03505ad593d0e07b40d01a"
+    },
+    "research/scripts/197/action.txt": {
+      "bytes": 1922,
+      "sha256": "06fb3849219398a0071a5d38243c4d9f82330095ec84e39ae65668553a834502",
+      "git_blob": "a62988c48d5d9df21cc41b68d1a5d20e3fe8dc81"
+    },
+    "research/scripts/197/results.json": {
+      "bytes": 27044,
+      "sha256": "19fc300d9fa756708912217bb288bbe8cf83abc2f5c9c1ed889f07913a618780",
+      "git_blob": "11808e48b6e3607cd80362167ae349e677657c9b"
+    }
+  },
+  "format": "UTF-8 Python, stdout and JSON 65 significant decimal digits",
+  "parameters": {
+    "lambda": [
+      ".1",
+      ".05",
+      ".025",
+      ".01",
+      ".005",
+      ".002"
+    ],
+    "xi_controls": [
+      "8.7",
+      "9.1"
+    ],
+    "precision": 75
+  },
+  "dependencies": [
+    "Python3.13.5",
+    "mpmath1.3.0",
+    "Research 185,186,196"
+  ],
+  "commands": [
+    "cd research/scripts/197; python action.py"
+  ],
+  "next": "Compare stable and unstable manifolds on transverse section; equality alone insufficient."
+}
