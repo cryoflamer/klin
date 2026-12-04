@@ -1,0 +1,70 @@
+{
+  "status": "26 nonlinear section crossings, unresolved intrinsic splitting",
+  "source_revision": "de255238dd5e264a8e4f0fce4531442ecdad51ee",
+  "files": {
+    "research/scripts/200/trace.py": {
+      "bytes": 3671,
+      "sha256": "011f17419845d2beddd24b1eac2d343e3cbab17e92312a5017eb16db94d60f49",
+      "git_blob": "44910d13690d12d7380aa01f324011b2d51260aa"
+    },
+    "research/scripts/200/trace.txt": {
+      "bytes": 941,
+      "sha256": "f0fc91c9a336f3f8d6e7a327d2f1be99afaf78796518093224c3e18452056a80",
+      "git_blob": "c76177dd5367f87415393766f7fcf6019f8f2fd0"
+    },
+    "research/scripts/200/trace.json": {
+      "bytes": 15803,
+      "sha256": "edec04ce1e56a1cd01af215d6b37a0c5250867f39dc84cc1e2b6324c84dcc806",
+      "git_blob": "da2aca71b22c13a5c3d913ac17422232f228c99b"
+    }
+  },
+  "dependencies": [
+    {
+      "path": "research/scripts/199/local.py",
+      "sha256": "fff316f15006e5aeb96722e51b58272c9d6452d362884c0da9524541070c56af"
+    },
+    {
+      "path": "research/scripts/199/local.json",
+      "sha256": "c8c120320cf928b2756c52585536a407db088bb4e903e24cfad52a81bc8f07b0"
+    },
+    {
+      "path": "research/scripts/197/action.py",
+      "sha256": "e5740b7fceb9798118badd9185088eba8699f062b33493314d57ae8ba889d70c"
+    },
+    "Python3.13.5",
+    "mpmath1.3.0"
+  ],
+  "parameters": {
+    "runs": [
+      [
+        ".48",
+        ".001",
+        16,
+        45,
+        5
+      ],
+      [
+        ".48",
+        ".0005",
+        16,
+        65,
+        5
+      ],
+      [
+        ".4",
+        ".001",
+        16,
+        45,
+        3
+      ]
+    ],
+    "max_anchor_returns": 10000,
+    "max_secant": 12
+  },
+  "format": "UTF-8 source, stdout, JSON decimal strings",
+  "commands": [
+    "copy ../199/local.py and local.json; copy ../197/action.py as action197.py",
+    "python trace.py"
+  ],
+  "next": "Finite modified-Hamiltonian theory or independent refinements; no resolved splitting."
+}
