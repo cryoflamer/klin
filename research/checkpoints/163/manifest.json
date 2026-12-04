@@ -1,5 +1,5 @@
 {
-  "status": "physical three-phase degree48 baseline ready, no new correction accepted",
+  "status": "physical analytic proposal computed, not yet nonlinear accepted",
   "source_revision": "b8246f3b61f9ec35d8db4bdf0c83267f89ec2aac",
   "script": "research/scripts/163/physical_trial.py",
   "script_blob": "22de171afa1658fe9ce831b6855b53a53f9b8d86",
@@ -69,6 +69,72 @@
         0.00019181924491129543,
         0.0009451113146224683
       ]
+    },
+    {
+      "name": "proposal.npz",
+      "bytes": 6096269,
+      "sha256": "9ae77cb04388e9d12c06bd5ea49417418905ebaa01d2d1a0d4108a196aeb5a7c",
+      "file_id": "file_0000000049ec82438d12e3056bc7d084",
+      "library_file_id": "libfile_e92767105c0c8191b159921983304a18",
+      "library_path": "/Klin-163-proposal.npz",
+      "arrays": {
+        "dv": [
+          3,
+          4802
+        ],
+        "acc": [
+          3,
+          4802
+        ],
+        "Q": [
+          14406,
+          40
+        ],
+        "J": [
+          34554,
+          40
+        ],
+        "K": [
+          1232,
+          40
+        ],
+        "q": [
+          34554
+        ],
+        "cq": [
+          1232
+        ],
+        "base": [
+          34554
+        ],
+        "cb": [
+          1232
+        ],
+        "caps": [
+          1232
+        ],
+        "a": [
+          40
+        ],
+        "ac": [
+          40
+        ]
+      },
+      "norm_dv": 0.0345349704139255,
+      "norm_acc": 0.0008681148117897589,
+      "jet_relative_errors": [
+        4.278123493372136e-9,
+        3.444044935973971e-9
+      ],
+      "curvature_norms": [
+        0.07039088503664011,
+        0.0004265939506271201
+      ],
+      "qp_normalized_max": [
+        0.19755743326981104,
+        0.19575184343443447
+      ],
+      "verification": "rematerialized, cmp and SHA256 matched, np.load allow_pickle=False all arrays finite"
     }
   ],
   "verification": "Library rematerialized and byte-compared, SHA-256, np.load allow_pickle=False, finite V and grid shapes checked",
@@ -82,5 +148,5 @@
     "ridge": 0.1
   },
   "command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=<138>:<139>:<154>:<156>:<157>:<158> python /path/to/163/physical_trial.py seed phase48-accepted2.npz",
-  "next": "proposal 40 .1; verify and preserve before trial"
+  "next": "trial (same fixed grids and proposal); preserve accepted candidate if any"
 }
