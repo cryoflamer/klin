@@ -1,0 +1,60 @@
+{
+  "status": "central and satellite area quadratures and local prescribed-domain asymptotic; exact map field verified",
+  "source_revision": "828bacae7eb947e96d600b9b7b1e81e8098dcd75",
+  "files": {
+    "research/scripts/193/verify.py": {
+      "bytes": 2194,
+      "sha256": "4d528a05ef24f65e08b091603fd64c5382c7ddcb816333d0ae84b5c39c2cc6c6",
+      "git_blob": "003c3297f4f21bee29075b624460ecf550422ba9"
+    },
+    "research/scripts/193/verify.txt": {
+      "bytes": 1238,
+      "sha256": "c643957473a77b2b2337667046d3d2216b804eb2a10d2cc28828616d9fb1a360",
+      "git_blob": "a0b8af860dd0cb4f731ebb798ed941c25f997a80"
+    },
+    "research/scripts/193/results.json": {
+      "bytes": 6695,
+      "sha256": "ceb426b52ae3bc6386e6d220bce2ec5dafdc7b8c8d012834b684ccaa0b9f39cc",
+      "git_blob": "b4e8c37020dfecfa952fa612ba41549e02b5f273"
+    }
+  },
+  "format": "UTF-8 source, stdout, JSON decimal strings (65 significant digits)",
+  "parameters": {
+    "radii": [
+      1,
+      1
+    ],
+    "D0": "sqrt(3)/2",
+    "c": "3sqrt(3)/128",
+    "lambda": [
+      ".03",
+      ".01",
+      ".003",
+      ".001"
+    ],
+    "precision": 75,
+    "samples": [
+      [
+        ".25",
+        ".4"
+      ],
+      [
+        ".8",
+        "-.7"
+      ],
+      [
+        "1.2",
+        ".3"
+      ]
+    ]
+  },
+  "dependencies": [
+    "Python 3.13.5",
+    "mpmath 1.3.0",
+    "Research 185–187,191–192"
+  ],
+  "commands": [
+    "cd research/scripts/193; python verify.py"
+  ],
+  "next": "Optional area ratios in unequal-radius unfolding; no universal quantum claim."
+}
