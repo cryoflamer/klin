@@ -1,5 +1,5 @@
 {
-  "status": "restricted branch continuation verified; stopped at imposed t-domain boundary",
+  "status": "central functional branch numerically traced to s=.99398676; endpoint not reached on accepted branch",
   "source_revision": "231aa764b5a6d4c3cbf82a00a6d1257d0b4acf9d",
   "parameters": {
     "family": "f_s=(1-s)(t+t²/2)+s sin(t)",
@@ -52,7 +52,7 @@
     "C": -0.0007899196916885313,
     "delta": 4.263366916565944
   },
-  "next": "resume from extended.json index80 with nonzero residue branch guard; no claim of critical continuation past s=.96919",
+  "next": "if needed, binary128 shooting and monodromy continuation from guarded.json final row; independently audit derivatives and lens physical admissibility at endpoint, compare central branch versus previously studied period-five branch; do not reuse rejected near-zero residues",
   "extension": {
     "status": "81 retained crossing rows; last 8 rows rejected as near-parabolic branch",
     "file": {
@@ -95,5 +95,43 @@
       "max_closure": 3.2325508948180415e-10,
       "min_fp": 0.5481560366234779
     }
+  },
+  "guarded": {
+    "status": "72 positive-residue crossing rows including restart",
+    "file": {
+      "name": "guarded.tar.gz",
+      "bytes": 38556,
+      "sha256": "94949dee3bfb4d873bc2d1a8ab6687466fc7ff5a5c22602ae2cdea387966abc9",
+      "file_id": "file_000000002e988210b8b625ad0404bc61",
+      "library_file_id": "libfile_0a5a8a59a9448191bc438ec1cb4bcafa",
+      "members": {
+        "guarded.py": "4dcfe8ad279e34f799d361f59a3e088b2c930c50993b7724800cb82f2b3f695f",
+        "guarded.json": "7361b74158b8981dd995f3a5f20331fe92969e5b4634c9dd91546c42c31b3762",
+        "guarded.log": "af26cee96da2ae71b05f17462e3eb4631e9bab133cfe0e800c9f2a9b4fba6622"
+      }
+    },
+    "verification": "rematerialized archive, cmp and all extracted members byte identical, JSON parsed 72 rows",
+    "last": {
+      "s": 0.9939867626743478,
+      "k": 1.234033265187507,
+      "roots": [
+        -0.7120895885701369,
+        -0.7120900902340317
+      ],
+      "C": 2.0804517477098856,
+      "delta": 4.260259950813461
+    },
+    "diagnostics": {
+      "delta_min": 4.255461332501532,
+      "delta_max": 4.268491711022388,
+      "R_min": 0.17442218214765048,
+      "R_max": 0.17503714890128114,
+      "max_F": 0.000004977273636186386,
+      "max_closure": 5.26364285514022e-10,
+      "min_sep": 0.022090330820940418,
+      "min_inverse_fp": 0.7541770921549421,
+      "max_det_error": 2.004452159809489e-10
+    },
+    "stop": "shot damping with step below 1e-7, no mathematical singularity established"
   }
 }
