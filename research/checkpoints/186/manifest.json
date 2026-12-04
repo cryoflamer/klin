@@ -1,0 +1,55 @@
+{
+  "status": "exact quartic factorization, weighted unfolding, 16 high-precision tests",
+  "source_revision": "8cf3b61562959426a99da983452eaf72f1679e6f",
+  "files": {
+    "research/scripts/186/derive.py": {
+      "bytes": 1692,
+      "sha256": "c260abc1469cffb7e8d0518c2223003ac3253723589e3c548bbb37f17ee31d23",
+      "git_blob": "b85c5790b70e97697d02defaebf1022dd21d67c2"
+    },
+    "research/scripts/186/derive.txt": {
+      "bytes": 705,
+      "sha256": "bad20ddee122edf8cc06fe67a0962b16994798ed109e5e2dbc13d5cd3c09735a",
+      "git_blob": "89fb9fba26ce5a886f6a41229da6121018d6ce73"
+    },
+    "research/scripts/186/check.py": {
+      "bytes": 1727,
+      "sha256": "2a41970917449ab522d6d22612de1eae9b7cd725d73761c22c34c4b5801e0921",
+      "git_blob": "89acadcf2e428483081f38a5bb30b3c97b7a75c2"
+    },
+    "research/scripts/186/check.txt": {
+      "bytes": 1790,
+      "sha256": "bc6bfddf219a0e7c1c77ce8e8a200195c108f7105c068cc5f40f221991250de9",
+      "git_blob": "3ed02ad6b7f34b7ddb5316f3875d3041f77ef062"
+    },
+    "research/scripts/186/check.json": {
+      "bytes": 9441,
+      "sha256": "6dbc5bac7844ac3fe8d79e2b53bfe898320dfa8fa8725b73ab175cb90c163a46",
+      "git_blob": "dbd162ee77c9b43b475d1c21d92ee948cff0fd17"
+    }
+  },
+  "format": "UTF-8 source, stdout, JSON decimal strings",
+  "parameters": {
+    "R1": 1,
+    "amplitudes": [
+      ".001",
+      ".0001"
+    ],
+    "e": [
+      -4,
+      0,
+      4,
+      32
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "precision": 80
+  },
+  "commands": [
+    "cd research/scripts/186; python derive.py",
+    "cd research/scripts/186; python check.py"
+  ],
+  "next": "Optional exact fold locus or nonlinear stability."
+}
