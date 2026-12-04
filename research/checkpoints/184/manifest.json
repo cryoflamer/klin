@@ -1,0 +1,78 @@
+{
+  "status": "completed symmetry-guided satellite bridge; numerical fold diagnostic and endpoint scaling",
+  "source_revision": "389ffbbcdff26b385a6179ed7eaf7e80d5759df4",
+  "dependencies": [
+    {
+      "path": "research/scripts/182/bridge.py",
+      "sha256": "b2f20863e45dccffcd2ac7a1ffff4f2dd8062f1f63481283947f7905708746a3"
+    },
+    {
+      "path": "research/scripts/183/satellite.py",
+      "sha256": "2a34e4cf300461cb34466b5ba6aad183081738d0c82534e21d53c78734b5c194"
+    },
+    {
+      "path": "research/scripts/183/satellite.json",
+      "sha256": "520249da5df69367278e6572e92efd2b9fefea47902fe2a3ac66d9593971e8d5"
+    }
+  ],
+  "file": {
+    "name": "bridge184.tar.gz",
+    "bytes": 50308,
+    "sha256": "9dd5f3488c579202cc536f39039765a897f877449d66b2edae0b9fb7b08165a0",
+    "file_id": "file_00000000c2f082109208cfdad481eaf2",
+    "library_file_id": "libfile_b7714b3e45808191af7e94c1ffaa2afd",
+    "members": {
+      "continue184.py": "394b04af2166412ef441cccade58965f8be68136fc63ddb9b04806bb200382f4",
+      "symmetric.py": "9fc7f0b8fda88bf5580ddb38e917950eb9a7182fdeb096764bd8a909ecd2237f",
+      "endpoint_mp.py": "5d261d12ace28136eb483c703444878a8ffe208136ea2c7f39cc2ab16e783e1c",
+      "fixedx.json": "3f28b587a838db91189d7236335c5795b2f8ded87efcc96f16c2a2b88eac842f",
+      "symmetric.json": "72881d64e0bf95e95eb8df06d48beb8ce57b81f15a11887ee9fbf10636c6b39d",
+      "endpoint_mp.json": "9b5306b2888adb33d78b7e05ed535443f508c186b190261d7e476244045cd597",
+      "fold.log": "669943bc9c44b2d10877a0f0dc2518706b8fd34bb099589bd5a713ed92625ec8",
+      "symmetric.log": "4439536fe601deea3f3f98fd65fe183000871c4bba679e1af4454e662bd920eb",
+      "endpoint_mp.log": "21f8500ba0a4d4c0ff4b4bb70bc7b7db74c9c9a36bcb67d82a20d7a362677442"
+    }
+  },
+  "accepted": {
+    "shape": [
+      501,
+      9
+    ],
+    "columns": [
+      "s",
+      "x",
+      "y",
+      "k",
+      "central_trace",
+      "satellite_trace",
+      "closure",
+      "one_return_separation",
+      "scalar_derivative"
+    ],
+    "dtype": "float64 JSON",
+    "last": [
+      1,
+      -0.0026677192409799797,
+      -0.0038228710230534197,
+      0.998337488492595,
+      -1.000000000198403,
+      2.000000000000001,
+      4.5271380700677496e-17,
+      0.005035231030433863,
+      -0.027771103142983086
+    ],
+    "high_precision": {
+      "digits": 70,
+      "D": "0.866025403813076042248701471810659340202852821868786558681719",
+      "trace_minus_2": "-1.417199397028809720601830540599626287009e-18"
+    }
+  },
+  "verification": "Rematerialized exact archive; cmp all nine members; accepted 501x9 finite, five decimal records finite.",
+  "commands": [
+    "copy three dependencies into extracted archive directory",
+    "OPENBLAS_NUM_THREADS=1 python continue184.py > fold.log",
+    "OPENBLAS_NUM_THREADS=1 python symmetric.py > symmetric.log",
+    "python endpoint_mp.py > endpoint_mp.log"
+  ],
+  "next": "Optional analytic local normal form of equal-radius crescent endpoint; no further path refinement required."
+}
