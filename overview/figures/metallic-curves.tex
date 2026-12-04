@@ -1,0 +1,20 @@
+% Exact parameterization from article 01, metallic-param.
+% x=alpha, y=beta-90 degrees. z>=1 is the sector alpha<=90<=beta.
+\begin{tikzpicture}[x=.092cm,y=.092cm,>=Stealth]
+ \draw[gray!40,thin] (0,90)--(90,0);
+ \draw[thin] (0,0) rectangle (90,90);
+ \foreach \j in {0,30,60,90}{
+  \draw (\j,0)--++(0,-1.4) node[below] {\scriptsize $\j^\circ$};
+  \pgfmathtruncatemacro{\b}{90+\j}
+  \draw (0,\j)--++(-1.4,0) node[left] {\scriptsize $\b^\circ$};}
+ \node[below=15pt] at (45,0) {$\alpha$};
+ \node[left=33pt] at (0,45) {$\beta$};
+ \draw[blue!65!black,line width=.9pt,domain=0:1,samples=201,variable=\t] plot ({atan2(\t,1-\t*\t)},{atan(\t^3)});
+ \draw[blue!65!black,dashed,line width=.9pt,domain=0:1,samples=201,variable=\t] plot ({90-atan(\t^3)},{90-atan2(\t,1-\t*\t)});
+ \pgfmathsetmacro{\gold}{(1+sqrt(5))/2}
+ \pgfmathsetmacro{\ga}{atan2(sqrt(\gold),\gold-1)}
+ \fill[black] (\ga,{90-\ga}) circle[radius=1.6pt] node[above left] {$G$};
+ \foreach \k in {1,2}{\pgfmathsetmacro{\m}{(\k+sqrt(\k^2+4))/2}
+  \fill[orange!70!black] ({atan(1/\k)},{atan(1/\m^3)}) circle[radius=1.6pt] node[above left] {$M_{\k}$};}
+ \node[gray!80!black,rotate=-45] at (28,66) {$\alpha+\beta=\pi$};
+\end{tikzpicture}
