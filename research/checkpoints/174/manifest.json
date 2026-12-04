@@ -52,5 +52,48 @@
     "C": -0.0007899196916885313,
     "delta": 4.263366916565944
   },
-  "next": "Test removal of artificial kick argument interval only (f evaluated directly, not inverted); retain inverse interval and closure/winding checks; resume from last accepted row."
+  "next": "resume from extended.json index80 with nonzero residue branch guard; no claim of critical continuation past s=.96919",
+  "extension": {
+    "status": "81 retained crossing rows; last 8 rows rejected as near-parabolic branch",
+    "file": {
+      "name": "extended.tar.gz",
+      "bytes": 47719,
+      "sha256": "38f2b11b382c93f8f272be780987da894e6d4b393d77cfdc4825fb0750045cf8",
+      "file_id": "file_00000000e2dc81f4b066697f970cd942",
+      "library_file_id": "libfile_465f13e4f55c81918092956ba5e04ff7",
+      "members": {
+        "extended.py": "4fb84151ea93c711c020435489c56f5e17dfe226f21dd0e980a860fa36457392",
+        "extended.json": "04effbaeba3be4f5676511b6c8d429dc984e99c6f70fbc49c60a310a2e4b55eb",
+        "extended.log": "18b3097079dee2d62ff9ac81f86ccf3531e851fcb937c1464b23c6621d929b5d"
+      }
+    },
+    "verification": "rematerialized cmp and each extracted member byte identical; JSON parsed",
+    "last": {
+      "s": 0.9691895082480033,
+      "k": 1.2136193227494905,
+      "roots": [
+        -0.6867906460556483,
+        -0.686791634494642
+      ],
+      "C": 0.3931849177427758,
+      "delta": 4.263702803944663
+    },
+    "accepted_indices": [
+      0,
+      80
+    ],
+    "rejected_indices": [
+      81,
+      88
+    ],
+    "diagnostics": {
+      "delta_min": 4.263269095227976,
+      "delta_max": 4.263803003875632,
+      "R_min": 0.17503469864883725,
+      "R_max": 0.1756246112313361,
+      "max_F": 0.000004719364621597055,
+      "max_closure": 3.2325508948180415e-10,
+      "min_fp": 0.5481560366234779
+    }
+  }
 }
