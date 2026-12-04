@@ -1,5 +1,5 @@
 {
-  "status": "guarded continuation stopped at residue floor near endpoint; critical scaling no longer constant",
+  "status": "mathematical continuation completed at s=1; physical endpoint ray audit passed; constant critical scaling fails near endpoint",
   "source_revision": "6b2c8ba56a08661bf7db9dae93ed6879607f5dae",
   "dependency": "research/checkpoints/174/manifest.json guarded.last",
   "parameters": {
@@ -48,7 +48,7 @@
     "restart with last ROW s,k,x0,x1; ./bridge s k x0 x1 .0002 .997 > bridge2.log",
     "restart from previous last ROW, ./bridge s k x0 x1 .0002 .999 > bridge3.log; restart .0001 .9999 > bridge4.log; restart .00001 .99999 > bridge5.log"
   ],
-  "next": "Relax residue floor solely for labeled mathematical branch diagnostic, retain winding, closure, separation and root proximity; test endpoint separately.",
+  "next": "completed requested finite continuation; investigate exact additional inversion symmetry separately if desired, not numerical polishing. No identification with old period-five lens critical branch.",
   "extensions": [
     {
       "name": "segment2.tar.gz",
@@ -82,5 +82,77 @@
     "R": 0.12000019802204683,
     "delta": 3.6933928936485283,
     "dkds": 58.87759445498848
+  },
+  "endpoint": {
+    "status": "relaxed residue floor diagnostic, not unchanged critical criterion",
+    "parameters": {
+      "residue_guard": [
+        -0.23,
+        0.23
+      ],
+      "min_step": 1e-13,
+      "initial_step": 5e-7
+    },
+    "s": 1,
+    "k": "1.264325419549889518094256248903154",
+    "roots": [
+      "-0.7602214334585200729101016187248584",
+      "-0.7602215149060228767526219459241879"
+    ],
+    "R": [
+      "0.03597237153279477837130359390932982",
+      "0.035972371532794778371491039612711"
+    ],
+    "delta": 2.0573067067215245,
+    "Rk": [
+      56.47095051315155,
+      116.17806522564598
+    ],
+    "dkds": -260.4011643747088,
+    "closure": [
+      2.057289922175013e-28,
+      1.3323108613540476e-27
+    ],
+    "physical_audit": {
+      "states": 1597,
+      "bad": 0,
+      "min_disk": 0.41432769445277395,
+      "min_flight": 0.3289413044378375,
+      "max_ray_error": 1.4953316362920077e-15,
+      "max_float64_closure": 7.769737075949492e-10
+    },
+    "file": {
+      "name": "endpoint.tar.gz",
+      "bytes": 49693,
+      "sha256": "3bf0e52bb57fc1f9bd6f89210652f6c51daa4ea76e652708a2ecb593f0ddaae2",
+      "file_id": "file_0000000018b082438dfc0fc17d54222c",
+      "library_file_id": "libfile_e15bf58cffa0819188d271378db37629",
+      "members": {
+        "relaxed.cpp": "00b375c3811940543bcea31fe4f7a2a8b9b6c2ee1d34a8f06d284fdb3904e37f",
+        "relaxed.log": "7d284d67433e234e3337ed8a3830100e0a9b4b9e046660240e77284cffd91a71",
+        "endpoint.py": "858258bcae89fd6cdbdba6b6c710731377012c59b0eb334ef3af6925fbcf71ef",
+        "endpoint.json": "008a8a833b7ea87ab7fa14cd15491ec268f1d4e76f177aaa0e5568a7e44d9f3d",
+        "endpoint.log": "11a9ae0812b1e9f673a20bf2d4998832bcbb3790eca360d1d08504a2d4af12f0",
+        "endpoint305.npy": "7a59743ddf72640a3ceb18e806a1b52ad92dd53c1b15800d0f465d42cac6a8ed",
+        "endpoint1292.npy": "7b4ca32a3acf141d322a40722eee7faee8077a2b7c805177769749ebecddd7c1"
+      },
+      "arrays": {
+        "endpoint305.npy": [
+          305,
+          4
+        ],
+        "endpoint1292.npy": [
+          1292,
+          4
+        ]
+      },
+      "array_dtype": "float64, columns t,P,disk_margin,flight_margin"
+    },
+    "verification": "rematerialized archive and all extracted members cmp identical; both arrays loaded allow_pickle=False, shape and finite verified; JSON parsed",
+    "commands": [
+      "g++ -O2 relaxed.cpp -lquadmath -o relaxed",
+      "./relaxed 0.99998781176639853040375 1.263686713661306325785365331985699 -0.7591653326371821497371470010105855 -0.7591654507244086377740672038970959 .0000005 1 > relaxed.log",
+      "OPENBLAS_NUM_THREADS=1 python endpoint.py > endpoint.log"
+    ]
   }
 }
