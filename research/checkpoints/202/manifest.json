@@ -1,0 +1,48 @@
+{
+  "status": "exact leading-flow complex strip, numerical checks; map exponent conjectural",
+  "source_revision": "e6e6a734729e1d6e26085485908e483b21649666",
+  "files": {
+    "research/scripts/202/verify.py": {
+      "bytes": 2884,
+      "sha256": "98dc78df05761828f1a0bdebf2fbf0a67a0403ec7c5cd15ed1af8453c2e745f2",
+      "git_blob": "b6fde058c20e2690e50aabea7852cc5bfa336b24"
+    },
+    "research/scripts/202/verify.txt": {
+      "bytes": 2236,
+      "sha256": "4c39dfdd64b8e90f9d415ac33b9e43cd20454dc1f63e079b040c394556495178",
+      "git_blob": "e3e68e0304f1e91c46378a23c862686bb4ba2a66"
+    },
+    "research/scripts/202/results.json": {
+      "bytes": 7831,
+      "sha256": "71cd9937399cbe6377b9989ee4578e180b217e1f541cd836333184616c37f362",
+      "git_blob": "4672bd3e78044cef3ac55deb70535d25910f8932"
+    }
+  },
+  "format": "UTF-8 source, stdout, JSON 70-significant-digit decimal strings",
+  "parameters": {
+    "precision": 80,
+    "complex_paths": 3,
+    "real_quadratures": 2,
+    "local_tests": [
+      ".01",
+      ".001",
+      ".0001",
+      ".00001"
+    ],
+    "lambda_examples": [
+      ".48",
+      ".4",
+      ".3",
+      ".1"
+    ]
+  },
+  "dependencies": [
+    "Python3.13.5",
+    "mpmath1.3.0",
+    "Research 196,201"
+  ],
+  "commands": [
+    "cd research/scripts/202; python verify.py"
+  ],
+  "next": "Overall research synthesis; inner-equation/Stokes analysis deferred."
+}
