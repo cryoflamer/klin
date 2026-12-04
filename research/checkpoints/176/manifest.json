@@ -1,0 +1,59 @@
+{
+  "status": "completed symmetry and quotient diagnostic; no new critical point",
+  "source_revision": "2c3b22635a7cb0a0dade52ec385b84f6ba2eea72",
+  "input": {
+    "manifest": "research/checkpoints/175/manifest.json",
+    "endpoint_archive_sha256": "3bf0e52bb57fc1f9bd6f89210652f6c51daa4ea76e652708a2ecb593f0ddaae2",
+    "relaxed_cpp_sha256": "00b375c3811940543bcea31fe4f7a2a8b9b6c2ee1d34a8f06d284fdb3904e37f"
+  },
+  "parameters": {
+    "k": "1.264325419549889518094256248903154",
+    "s": 1,
+    "arithmetic": "GCC14.2.0 binary128/libquadmath",
+    "periods": [
+      72,
+      305,
+      1292,
+      5473,
+      23184
+    ],
+    "windings": [
+      17,
+      72,
+      305,
+      1292,
+      5473
+    ],
+    "fd_periods": [
+      305,
+      1292
+    ],
+    "fd_steps": [
+      1e-9,
+      1e-10,
+      1e-11
+    ]
+  },
+  "file": {
+    "name": "symmetry-data.tar.gz",
+    "bytes": 5343,
+    "sha256": "dc12104d83024b364df2a38f286697860d20efc94790cdf489e04f589200fed8",
+    "file_id": "file_0000000018d882109d0808e076b7b73e",
+    "library_file_id": "libfile_953200606eb481919b980b9e49bd5959",
+    "library_path": "/Klin-176-symmetry-data.tar.gz",
+    "members": {
+      "symmetry.cpp": "70f4a214bb0cdec16a4be4e36b36a0db8bb00bb362d76c37695c25f2d0a23e2a",
+      "check.cpp": "31f71c1a4ffb5fb3975c503b56d664009fe651b70883d0f829276b70388502db",
+      "q1292.log": "499ceed9a410c3de1d7a4c6fbe7d554aa727e3f915b27c88a06619fb58bdd2ff",
+      "q23184.log": "111c6c44c88bb8ceca4c229c6fb54c2824f67da580b7b45afa878ee657547188",
+      "q305.log": "5c1760be6cbce3f1a5ae57e1789234cd796ef47fa87ad043af53b3e3a6f47b56",
+      "q5473.log": "4f306d41b25b63553dfc583446e4e332e65a7c1190fe4617cb1ef8c76ceca1aa",
+      "q72.log": "f3e3242a982fed4a537df531f3d8d4cfa3599fc93c6d04b8d180e49e7e1d4eaa",
+      "fd1292.log": "af035ab178b25ebfd2092fa6b398b043a38feadd6a7961992bb5787247b8bfd5",
+      "fd305.log": "84fe1c1d56520dfa5f1214a15cc6a74a8575ffe44d1b2460f51c68a91ce0aa4d"
+    }
+  },
+  "verification": "Archive rematerialized by canonical library_file_id; cmp identical, extracted all 9 members and compared each byte-for-byte, SHA256 verified.",
+  "command": "See research/176-inversion-symmetry-quotient.md reproduction section; all scripts in archive.",
+  "next": "If continued, identify independent critical central-lens branch using quotient same-phase residues; no claim that previous endpoint is critical."
+}
