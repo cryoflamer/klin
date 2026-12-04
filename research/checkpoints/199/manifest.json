@@ -1,0 +1,49 @@
+{
+  "status": "six local order-16 parameterizations, ready for section experiment",
+  "source_revision": "b79f55f8ccf3e57fb3a4519ddf1095b121e5dcd3",
+  "files": {
+    "research/scripts/199/local.py": {
+      "bytes": 3176,
+      "sha256": "fff316f15006e5aeb96722e51b58272c9d6452d362884c0da9524541070c56af",
+      "git_blob": "fa5c3bd30416aa17e02fbb848e4bf32b772e64a7"
+    },
+    "research/scripts/199/local.json": {
+      "bytes": 37096,
+      "sha256": "c8c120320cf928b2756c52585536a407db088bb4e903e24cfad52a81bc8f07b0",
+      "git_blob": "f261ce14bd7d798ce20345dfbcab6277af5e518d"
+    },
+    "research/scripts/199/local.txt": {
+      "bytes": 921,
+      "sha256": "92def1543fccc161fffbf6d369fe81b7551a0f51af8b868356b313ccdff5a045",
+      "git_blob": "06b7355e1a233aee22353637191099057e69a261"
+    }
+  },
+  "dependencies": [
+    {
+      "path": "research/scripts/197/action.py",
+      "sha256": "e5740b7fceb9798118badd9185088eba8699f062b33493314d57ae8ba889d70c"
+    },
+    "Python3.13.5",
+    "mpmath1.3.0"
+  ],
+  "parameters": {
+    "lambda": [
+      ".3",
+      ".4",
+      ".48"
+    ],
+    "degree": 16,
+    "precision": 90,
+    "seeds": [
+      ".001",
+      ".002",
+      ".004"
+    ]
+  },
+  "format": "UTF-8 source, stdout, JSON 78-digit decimal strings",
+  "commands": [
+    "cp ../197/action.py action197.py",
+    "python local.py"
+  ],
+  "next": "Phase-resolved propagation and physical first-hit checks."
+}
