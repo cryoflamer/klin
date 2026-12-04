@@ -1,0 +1,63 @@
+{
+  "status": "completed physical response diagnostic; not new optimized cycle",
+  "source_revision": "91d98befafc42e02c083d6d03b563a6252bda3ab",
+  "scripts": {
+    "research/scripts/171/response.py": {
+      "sha256": "97287e5cedf977bbf1ccc542cc90d60dec098aee9ca01b20f8fe6692c6cdd748",
+      "git_blob": "f3105e056907d6ad73b7d9c78aa19e81a8f89b"
+    },
+    "research/scripts/171/check.py": {
+      "sha256": "3d976003fa28365a600190711a25d74675240ebd2cf058a7e2e474b7b69c4479",
+      "git_blob": "9c969e03affb20735c6982ca894b72c6c82cf853"
+    }
+  },
+  "dependency": {
+    "path": "research/scripts/168/finite.py",
+    "git_blob": "2c80da1de51d2641848b425f05ef83dcf857902f"
+  },
+  "parameters": {
+    "m": 4,
+    "K": 0.804725446277794,
+    "harmonics": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "periods": [
+      4,
+      17,
+      72,
+      305,
+      1292,
+      5473,
+      23184
+    ],
+    "orbit_arithmetic": "float64",
+    "product_arithmetic": "longdouble",
+    "finite_difference_steps": [
+      0.000001,
+      1e-7
+    ],
+    "finite_difference_periods": [
+      305,
+      1292
+    ]
+  },
+  "file": {
+    "name": "response-data.tar.gz",
+    "format": "gzip tar of text logs",
+    "bytes": 3223,
+    "sha256": "ce4105c37b2a527efcbc1c94675768234c6b709f4bcdcb31dc2bf2af4ff90a33",
+    "file_id": "file_0000000057d08210b5d38884403a1c50",
+    "library_file_id": "libfile_96aa7607de908191b271a277c7665967",
+    "library_path": "/Klin-171-response-data.tar.gz",
+    "members": {
+      "response.log": "87ed230f85b2db5c9d6b058bc413927984a30315f1cdd633e94cb988e7dabdc8",
+      "check.log": "2bcec8774e31d7cbf1fa0045fe0dd5eb66a7e6a4f61f1858a31f1ee714a7420d"
+    }
+  },
+  "verification": "Rematerialized archive by canonical library_file_id; cmp matched, tar extraction succeeded, both logs byte identical, SHA-256 verified.",
+  "restore": "Materialize archive by library_file_id or use local matching archive; verify digest, tar -xzf and verify members.",
+  "next": "Finite nonlinear critical crossing test along predicted compensation direction; no further bronze refinement."
+}
