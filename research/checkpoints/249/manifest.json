@@ -1,0 +1,13 @@
+{
+  "status": "accepted finite symbolic jet",
+  "degree": 15,
+  "code_blob": "53a8884aff289f031f20e3ec34b798ad36c7cb99",
+  "source_parent": "cfdc2cc5d4b6c788f2005cc39b21fde6dfd3736d",
+  "format": "UTF-8 JSON, exact rational strings",
+  "file": "degree15.json",
+  "bytes": 3383,
+  "sha256": "98aaba989d62f3509e584338e6a399f305a322f3d777f074520b70cdaf7da4f0",
+  "sympy": "1.14.0",
+  "restore": "Read coefficient records directly; use bcode to reconstruct the boundary jet; use script to reproduce determinant and --verify-columns to reproduce sensitivity.",
+  "next": "degree 17 / sensitivity proof"
+}
