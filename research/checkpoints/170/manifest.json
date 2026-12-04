@@ -1,0 +1,104 @@
+{
+  "status": "numerical reconstructed m4 spectral benchmark, not exact cycle",
+  "source_revision": "b3ba8a3620214e5909817febe94311302426c347",
+  "dependencies": [
+    "research/scripts/169/refine.py",
+    "research/scripts/138/cycle.py (relevant definitions used as 169)",
+    "research/scripts/138/iterate.py (relevant definitions used as 169)",
+    "research/scripts/139/phase.py (forward)"
+  ],
+  "input": {
+    "manifest": "research/checkpoints/169/manifest.json",
+    "sha256": "816c2f34cd93dbc10d4f90ebaa680349f5aee6f600d57a619fa7c51fcaac8c02"
+  },
+  "scripts": {
+    "spectral": "research/scripts/170/spectral.py",
+    "symmetry": "research/scripts/170/symmetry.py"
+  },
+  "file": {
+    "name": "spectrum.npz",
+    "bytes": 224583,
+    "sha256": "192b84b5c31413307b24cbcb9775c6a3a5a0f98b48ee9a6d8842703b42a5a2b2",
+    "file_id": "file_000000005b788210b286eb3ae5682283",
+    "library_file_id": "libfile_46d5bce6f0c881919220631fddc6ae58",
+    "library_path": "/Klin-170-standard-spectrum.npz",
+    "arrays": {
+      "c": [
+        4802
+      ],
+      "phase1": [
+        4802
+      ],
+      "phase2": [
+        4802
+      ],
+      "eigenvalues": [
+        5
+      ],
+      "eigenvectors": [
+        4802,
+        5
+      ],
+      "scales": [
+        4
+      ],
+      "grid0": [
+        36,
+        2
+      ],
+      "grid1": [
+        54,
+        2
+      ]
+    },
+    "types": "float64 except sign int64 and eigenvalues/eigenvectors complex128"
+  },
+  "parameters": {
+    "n": 48,
+    "m": 4,
+    "R": 0.95,
+    "sign": 1,
+    "Arnoldi_seed": 170,
+    "k": 5,
+    "tol": 1e-9,
+    "maxiter": 150
+  },
+  "diagnostics": {
+    "cycle_residual": 0.00005171812147598064,
+    "eigenvalues": [
+      389.2946472610163,
+      18.19458397812156,
+      1.0000438516577832,
+      0.8185026280771669,
+      0.04728163668903837
+    ],
+    "z0": [
+      -0.3253226088863775,
+      0.309785606120231
+    ],
+    "M": [
+      [
+        0.0351799199497279,
+        -0.0259075969457654
+      ],
+      [
+        -0.0134387727645263,
+        0.0132449784647609
+      ]
+    ],
+    "M_eigenvalues": [
+      0.0458561947868872,
+      0.0025687036276016
+    ],
+    "mu_geom": 389.30143176,
+    "chi_gradient": [
+      -0.5300054009037987,
+      0.4210702524756839
+    ],
+    "chi_projected_multiplier": 389.29975414261594,
+    "chi_eigen_defect": 0.00774574826231018
+  },
+  "verification": "Library file rematerialized by canonical library_file_id; cmp SHA256 and np.load allow_pickle=False, all arrays finite. Root and gradient verified by separate script using saved eigenvector. Exact logs in GitHub.",
+  "commands": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=<138>:<139>:<169> python /path/to/170/spectral.py refined.npz; then same PYTHONPATH plus <170> python /path/to/170/symmetry.py in directory containing spectrum.npz",
+  "next": "Do not need further numerical optimization for this identification unless finer error control desired. Investigate physical restricted spectrum and convergence; analytic fixed-cycle existence and hyperbolicity remain open."
+}
