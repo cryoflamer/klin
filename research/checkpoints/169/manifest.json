@@ -1,5 +1,5 @@
 {
-  "status": "independent float64 standard m4 seed reconstructed; not optimized",
+  "status": "first 130-style refinement reconstructed (not identical to historical result)",
   "source_revision": "b147c2c65d967143bcd14fca0eb249f92b34c4d9",
   "source": "research/scripts/169/sample.py",
   "script_sha256": "1faa6011b71ef9748a6ab54ac634fac3686099c0ad3dce7797ba99aae7e9968a",
@@ -50,5 +50,88 @@
   },
   "verification": "All 4802 solves completed; difference residual <=1.9949319973733282e-17, min LDL .5339829098816016, negative sampled twist. Actual snapshot rematerialized, cmp SHA256, finite array types and shapes verified. Raw array is axis-balanced jet samples, not original unbalanced actions.",
   "command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=<138>:<168> python /path/to/169/sample.py 48",
-  "next": "compute two-cycle derivative and refine if needed; compare with 129/130, then test geometric commutator embedding"
+  "next": "test leading spectrum at approximate refined pair, using fixed independent control; optionally refine with higher penalty",
+  "refinement": {
+    "status": "one accepted 130-style step under joint score and cycle decrease, not a close commuting cycle",
+    "script": "research/scripts/169/refine.py",
+    "script_sha256": "029b159315575823deba227e20af0ff8be508bf9fd26e0322270c02c42457ff0",
+    "source_revision": "32cc57d833bd4fee665dc4421481000bfd1be4d3",
+    "kmax": 24,
+    "weight": 10,
+    "ridge": 0.001,
+    "fac": 1,
+    "counts": [
+      43,
+      67,
+      36,
+      54
+    ],
+    "file": {
+      "name": "refined.npz",
+      "bytes": 1295658,
+      "sha256": "816c2f34cd93dbc10d4f90ebaa680349f5aee6f600d57a619fa7c51fcaac8c02",
+      "file_id": "file_000000005b5082109b4207d5e15e907f",
+      "library_file_id": "libfile_e5797953ff2c8191b6fe0c7ac6da01e3",
+      "library_path": "/Klin-169-standard-refined1.npz",
+      "arrays": {
+        "c": [
+          4802
+        ],
+        "Q": [
+          4802,
+          24
+        ],
+        "F": [
+          4802,
+          24
+        ],
+        "C": [
+          220,
+          24
+        ],
+        "d": [
+          24
+        ],
+        "dv": [
+          4802
+        ],
+        "grid0": [
+          43,
+          2
+        ],
+        "grid1": [
+          67,
+          2
+        ],
+        "grid2": [
+          36,
+          2
+        ],
+        "grid3": [
+          54,
+          2
+        ]
+      }
+    },
+    "base": [
+      0.00560552577934728,
+      1.9806795092947027e-8,
+      1.665592841426644e-8,
+      92.14749656316597
+    ],
+    "accepted": [
+      0.00005171812147598064,
+      0.000004130934599944069,
+      0.0000036537259937574618,
+      92.13910592074946
+    ],
+    "scales": [
+      0.18952512658409013,
+      0.09772450896140542,
+      0.24193526170641064,
+      0.026287092267745484
+    ],
+    "verification": "readback by library_file_id succeeded after initial file_id visibility failure; cmp, SHA256, np.load finite shape checks",
+    "command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=<138> python /path/to/169/refine.py seed48.npz 24 10"
+  }
 }
