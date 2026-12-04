@@ -1,0 +1,69 @@
+{
+  "status": "exact local four-collision classification, Hill identity, physical audit",
+  "source_revision": "e86e400ceddf23a885caf7f1a1bc606354bcd721",
+  "files": {
+    "research/scripts/190/derive.py": {
+      "bytes": 1593,
+      "sha256": "a9f3c72ca971151cc1e84c24e92329184dffea1be06ecd2aecca3a5f5d616b64",
+      "git_blob": "1b7073c719639f1829ef01b5d333420d69108831"
+    },
+    "research/scripts/190/derive.txt": {
+      "bytes": 199,
+      "sha256": "5a59f0cbdda17caad7c4e88cf2f0101ac057f64788577f30a55d573bbc988532",
+      "git_blob": "3608281c3fae26240bdd99ada983b588ae03d4e4"
+    },
+    "research/scripts/190/check.py": {
+      "bytes": 2935,
+      "sha256": "d6056a4172bcdeae8c0d3926a82311121bac4f292bae9877cad26d51a9960200",
+      "git_blob": "4baaf738c75a89b752c14ac0482867fbcda61d8b"
+    },
+    "research/scripts/190/check.txt": {
+      "bytes": 829,
+      "sha256": "61fc1787ef3423cb3c7d82d9c4e2983c940d0f2657ef316d1501b8c5cac4a088",
+      "git_blob": "7fa102e2d570002ef3bab17958f8566134668896"
+    },
+    "research/scripts/190/check.json": {
+      "bytes": 6285,
+      "sha256": "771af39436d5cf415052487b903ef5a3eb6399e418e71e80db0823497cf53a32",
+      "git_blob": "c9586da93567caa1e857e23049c3d37079fe4a28"
+    }
+  },
+  "format": "UTF-8 Python, exact symbolic stdout and float64 JSON",
+  "parameters": {
+    "mu_nu": [
+      [
+        -0.01,
+        -0.01
+      ],
+      [
+        -0.01,
+        -0.02
+      ],
+      [
+        0.01,
+        0.01
+      ],
+      [
+        -0.01,
+        0.01
+      ],
+      [
+        0.01,
+        -0.01
+      ]
+    ],
+    "energy": 1,
+    "gravity": 1
+  },
+  "dependencies": [
+    "Python 3.13.5",
+    "SymPy 1.14.0",
+    "NumPy 2.3.5",
+    "SciPy 1.17.0"
+  ],
+  "commands": [
+    "cd research/scripts/190; python derive.py",
+    "cd research/scripts/190; python check.py"
+  ],
+  "next": "detuned central twist and invariant curves; local separatrix geometry"
+}
