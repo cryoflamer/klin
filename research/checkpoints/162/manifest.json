@@ -1,0 +1,39 @@
+{
+  "status": "second historical degree48 refinement restored; accepted under 139 criteria",
+  "source_revision": "6beb091c3f18a8de3bddf23fd180a915aca56a10",
+  "source": "research/scripts/139/phase.py",
+  "source_blob": "174e49a7e495aa312cf716b3c1896cd1711bbd3c",
+  "input_sha256": "4e5cec0ddaf646bdb46530b43b637bf0f2f4b4c51ce90b56ab7842466fd19f1a",
+  "file": {
+    "name": "phase48-accepted2.npz",
+    "file_id": "file_0000000055d8821094c6978fd4328e06",
+    "library_file_id": "libfile_0d18a4d5fb9081919984006dcdf7cb43",
+    "library_path": "/Klin-162-phase48-accepted2.npz",
+    "bytes": 39162,
+    "sha256": "26d3363e1dfafd47c1e56ab7b3cdd380fedbf6ad4849b98f17b4eb379ac605c6",
+    "shape": [
+      4802
+    ],
+    "dtype": "float64",
+    "norm": 9.678475558932393,
+    "sign": 1,
+    "R": 1.05
+  },
+  "parameters": {
+    "m": 3,
+    "n": 48,
+    "weight": 1000,
+    "kmax": 40,
+    "ridge": 0.001,
+    "fac": 0.5
+  },
+  "metrics": {
+    "cycle": 0.027157408527713197,
+    "train_max": 0.0001932204748897881,
+    "hold_max": 0.00019380476224595267,
+    "Lambda": 40.20089752169243
+  },
+  "verification": "local input SHA-256 matched 161; exact phase.py blob verified; snapshot rematerialized, byte-compared, SHA-256 checked and np.load allow_pickle=False passed",
+  "command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/scripts/138:research/scripts/139 python /path/to/research/scripts/139/phase.py 3 48 phase48-accepted1.npz 1000 1 40",
+  "next": "compare analytic constrained multiple shooting on actual physical pair; preserve proposal before nonlinear trials"
+}
