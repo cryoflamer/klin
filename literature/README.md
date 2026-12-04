@@ -14,3 +14,14 @@ R. S. MacKay, *Equivariant universality classes*, Physics Letters A **106**(3), 
 - [Бібліографічний запис Warwick](https://wrap.warwick.ac.uk/id/eprint/26378/).
 - SHA-256: `a3de51e50e9900c421a6e47bc2a97d2a7799f5b76c6ea0ed9ca6d90995eea605`.
 - Зв'язок: [Research 176](../research/176-inversion-symmetry-quotient.md), [Research 179](../research/179-symmetry-renormalization-literature.md), [Research 180](../research/180-mackay-1984-and-holographic-scope.md), [Issue #6](https://github.com/cryoflamer/klin/issues/6).
+
+## Нелінійна стійкість і резонанси
+
+### Simó (1982)
+
+C. Simó, *Stability of degenerate fixed points of analytic area preserving mappings*, Astérisque **98–99**, 184–194 (1982). MR724447.
+
+- [Бібліографічний запис Numdam](https://www.numdam.org/item/AST_1983__98-99__184_0/).
+- [PDF першоджерела](https://www.numdam.org/article/AST_1983__98-99__184_0.pdf).
+- Перевірено теорему 1.3, с. 186, і достатню частину доведення, §3, с. 191. PDF доступний за посиланням, не дубльовано.
+- Зв'язок: [Research 187](../research/187-crescent-nonlinear-stability.md) — строгий критерій стійкості центральної орбіти серпа на резонансі 1:3.
