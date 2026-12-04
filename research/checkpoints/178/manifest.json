@@ -1,0 +1,110 @@
+{
+  "status": "completed high-period independent comparison; no limiting exponent proof",
+  "source_revision": "29cb292d6f51b90e23afe17b67a94e318348b6cb",
+  "dependencies": {
+    "manifest": "research/checkpoints/177/manifest.json",
+    "archive_sha256": "69a5b6f555fb2149dba51b949b0fe5eac234a4175c0e18f307baea373f394eda",
+    "lens_cross_cpp_sha256": "6aa700e87b05d985b74d5edcb1b6534ec60d238c60c3688e52627dbfe56f02a8",
+    "audit_cpp_sha256": "8248c25bc9090f56d3e198e1ab057d7f9c1ee97979f31efed7d1877517e14fba"
+  },
+  "parameters": {
+    "full_periods": [
+      1292,
+      23184
+    ],
+    "quotient_periods": [
+      646,
+      11592
+    ],
+    "windings": [
+      305,
+      5473
+    ],
+    "initial_k": "1.26517442486694926322371955389522",
+    "seed_root": "-.7616345915990293830909100203237486",
+    "arithmetic": "float64 seed, binary128 final"
+  },
+  "result": {
+    "k": "1.2651635706954771728892805981123809",
+    "roots": [
+      "-.761616531252891965037046484270687627",
+      "-.761616526687163020330923590526690586"
+    ],
+    "residues": [
+      ".135073224778789419916079294599868803",
+      ".135073224778789419963933871080388871"
+    ],
+    "slopes": [
+      "430.078987664672207512436987823662495",
+      "6893.82904686867315096246179460166065"
+    ],
+    "mu": "16.0292161314416848740000212705837521",
+    "standard_mu": 16.030501304904256,
+    "relative_difference": 0.00008017050983788944,
+    "full_closure": [
+      1.3829761078081255e-27,
+      1.676842555850488e-25
+    ],
+    "antipodal": [
+      1.1696056996467377e-27,
+      1.9542257995748105e-25
+    ],
+    "physical": {
+      "states": 24476,
+      "min_disk": 0.4120233484093147,
+      "min_flight": 0.3269200555582741,
+      "max_ray_error": 1.5708366108908392e-33
+    },
+    "fd_relative_at_1e_10": [
+      1.6454774172523212e-14,
+      4.241417448267143e-12
+    ]
+  },
+  "file": {
+    "name": "high-lens.tar.gz",
+    "bytes": 232768,
+    "sha256": "9c383603029213d024412f3ae42f99597467280355db875b1eeb1ef0c2e18a0b",
+    "file_id": "file_0000000063c88210a57756807eba4091",
+    "library_file_id": "libfile_d05947d2971c8191a81da53093e6fc93",
+    "library_path": "/Klin-178-high-lens.tar.gz",
+    "members": {
+      "seed.py": "bdc6274b618abb4641d462c021595b7b5a795184fb6e19786f84c5d921e3f203",
+      "quarter.cpp": "2840a3dc6d9c0e832966da892b4b09d6565ccca1f34ec8748ba5ff25adee8e7a",
+      "check.cpp": "1fdf5b41e2bb415f58df0468f05729d28a7fcfbb9f04610f153794b61f806431",
+      "accepted1292.txt": "dbe10498c2031a3f6c234937b9d4177e6bf0427d753ee615e1a86b3f6cb2295b",
+      "accepted23184.txt": "a2cc7cb5d2f9d1d3b40cdf1bd0c87a69bf01e427d7731afe73e981b49a445637",
+      "initial23184.txt": "205d710b2f70e281f585e7d32f90311aec7f8f00b8afd62c1a0fdd15d50fbb34",
+      "seed1292.txt": "fb99dc1a77fc9381858053a8f91f95633c07525af00a73b371d6aaab99cab2ec",
+      "seed23184.txt": "22232008052a96f4eabb1d0b62a04019c2440d9fa016e10c5073405c3df8bd4e",
+      "audit.log": "bf0058eff7fd1a413b1db246cff7bcad16bfc487a51a06d4c8ff886ea9738497",
+      "check.log": "2957dea49b2018e4ffa3f7ebfffba16be5532736212ab14831382aeb59db10b9",
+      "independent.log": "c3ff8a441b425afc793a74399cdc3e59266dd21020bea00490f0ae3396c3b017",
+      "quarter.log": "7965f24f890e20f8532adad5be496819480edf36881001c05acd44d6c8c81290",
+      "seed.log": "159c4500e6c02d0a7d0ff9ade0ef479f2ee3ba6d69a6ca751f4b02e71e88bdf7"
+    },
+    "accepted_arrays": {
+      "accepted1292.txt": {
+        "shape": [
+          323
+        ],
+        "bytes": 12709
+      },
+      "accepted23184.txt": {
+        "shape": [
+          5796
+        ],
+        "bytes": 228017
+      }
+    },
+    "format": "binary128 angles serialized %.36Qg, quarter orbit, one value per line; float64 seed %.17g",
+    "verification": "Rematerialized exact archive, cmp and SHA256, extracted and cmp each of 13 members; accepted arrays parsed Decimal finite, shape checks passed."
+  },
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 python seed.py",
+    "g++ -O2 quarter.cpp -lquadmath -o quarter",
+    "./quarter 1.26517442486694926322371955389522 > quarter.log",
+    "g++ -O2 check.cpp -lquadmath -o check",
+    "./check 1.2651635706954771728892805981123809 > check.log"
+  ],
+  "next": "Requested finite direction-of-convergence test complete. No further numerical refinement necessary now."
+}
