@@ -1,0 +1,56 @@
+{
+  "status": "restricted branch continuation verified; stopped at imposed t-domain boundary",
+  "source_revision": "231aa764b5a6d4c3cbf82a00a6d1257d0b4acf9d",
+  "parameters": {
+    "family": "f_s=(1-s)(t+t²/2)+s sin(t)",
+    "periods": [
+      305,
+      1292
+    ],
+    "windings": [
+      72,
+      305
+    ],
+    "base_k": 1.1813714997082354,
+    "base_roots_P": [
+      -0.3587394145525122,
+      -0.3587407076887869
+    ],
+    "float": "float64",
+    "inverse_interval": [
+      -0.999999999,
+      1.5707963267
+    ],
+    "kick_interval": [
+      -1,
+      1.5707963267948966
+    ]
+  },
+  "file": {
+    "name": "restricted.tar.gz",
+    "bytes": 16361,
+    "sha256": "06973e1ea9548e0b5ec7086b8ee41c0c394e943159900fc51c3ee337b2cfa265",
+    "file_id": "file_00000000074c821096eecdd630f13d97",
+    "library_file_id": "libfile_5ca523d9177081918fe41c1b97e54517",
+    "members": {
+      "first.py": "4879f72f7562741b4033c26149093df213bf7b8e1d299efaebbc778b819ab669",
+      "first.json": "225dda343175002e5d8cff63dec23eb8ea6fed587cae008026c4515cc28373e7",
+      "first.log": "ba3e937492e2f7ab4932fdfc385e9e5559f447853670a812e69c26666faf812a",
+      "restricted.py": "fcabfa49299da467436d9de514b4b78db49eebefcf53c5d57a4588682cdeac1e",
+      "restricted.json": "44904ad4c0b1ee37b231c58b65121c8cd6b805d065f856557c2150615899fb3e",
+      "restricted.log": "babf20c8f15570f81525bbe31c1bde27978871685c20eaab6adc9fde583fe64f"
+    }
+  },
+  "verification": "Rematerialized by canonical library_file_id; cmp archive and every extracted member; JSON parsed 26 rows. Scripts exact executed in archive.",
+  "last": {
+    "s": 0.24015615648115185,
+    "k": 1.1809017028495328,
+    "roots": [
+      -0.5483169473726064,
+      -0.5483198177771703
+    ],
+    "C": -0.0007899196916885313,
+    "delta": 4.263366916565944
+  },
+  "next": "Test removal of artificial kick argument interval only (f evaluated directly, not inverted); retain inverse interval and closure/winding checks; resume from last accepted row."
+}
