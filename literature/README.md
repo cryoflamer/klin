@@ -35,3 +35,7 @@ C. Simó, *Stability of degenerate fixed points of analytic area preserving mapp
 - Petrisor (2002), Chaos Solitons & Fractals 14, 117–127, [видавець](https://www.sciencedirect.com/science/article/pii/S0960077901002399); Wurm, Apte & Morrison (2004), [DOI](https://doi.org/10.1590/S0103-97332004000800035). Рівність дій і reconnection у nontwist maps; 197–201.
 - Gelfreich & Lazutkin (2001), [DOI](https://doi.org/10.1070/RM2001v056n03ABEH000394); Gelfreich & Vieiro (2026), [DOI](https://doi.org/10.3934/dcds.2026004). Експоненційна малість і вкладення near-identity maps; майбутній аудит 201–202.
 - Drivas, Glukhovskiy & Khesin (2025), [DOI](https://doi.org/10.1017/fms.2025.10119); Katz (2023), [DOI](https://doi.org/10.3934/ipi.2023009). HB: попередники граничних зсувів і голографічних представлень.
+
+## Повні тексти кругових більярдів (Research 205)
+
+Автор надав чотири PDF; переглянуто зміст і формули. [Research 205](../research/205-circular-billiard-map-prior-art.md) містить точні SHA-256, сторінки, результати зіставлення та явне канонічне зведення карти Jin–Zhang. Журнальні PDF не поширюємо без встановлених прав. DOI: 10.1063/1.4850815, 10.1063/1.166156, 10.1063/1.4928594, 10.1016/j.aim.2024.109588 (наданий текст [arXiv:2203.06477v2](https://arxiv.org/abs/2203.06477v2)). Попередня позначка про недоступність повного тексту Correia–Zhang більше не актуальна.
