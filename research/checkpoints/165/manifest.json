@@ -1,0 +1,82 @@
+{
+  "status": "accepted linear control, not selected continuation",
+  "source_revision": "f47042331f1a4cbf94f9f194315b4bb01653d669",
+  "script": "research/scripts/165/compare.py",
+  "script_sha256": "4e6bb8d36c3e55371e410ad54f90fe5502479267fa2f764bb06bb9d8edd62800",
+  "dependencies": [
+    "research/scripts/164/trial164.py",
+    "research/scripts/138/iterate.py",
+    "research/scripts/138/cycle.py",
+    "research/scripts/139/phase.py"
+  ],
+  "input": {
+    "manifest": "research/checkpoints/163/manifest.json",
+    "base_sha256": "31d77109330df9db211a8e3c4c20037dd385bbb5b109faf1a350ed80ccf7948e",
+    "proposal_sha256": "9ae77cb04388e9d12c06bd5ea49417418905ebaa01d2d1a0d4108a196aeb5a7c"
+  },
+  "quadratic_input_sha256": "83851c1b9f037b69192927b9f37ff6921d0143f0e3a1fb8d73c4f6a173796d5a",
+  "parameters": {
+    "n": 48,
+    "m": 3,
+    "R": 1.05,
+    "sign": 1,
+    "weight": 100,
+    "direct_weight": 300,
+    "kmax": 40,
+    "ridge": 0.1,
+    "fac": 0.125
+  },
+  "file": {
+    "name": "linear-0.125.npz",
+    "file_id": "file_000000004f2881f4bff9ecc7ecda973c",
+    "library_file_id": "libfile_d4318097784881918c77fbf33c196233",
+    "library_path": "/Klin-165-linear-0.125.npz",
+    "bytes": 77304,
+    "sha256": "2470f91b880c61a7a66871459fa5ce5b477ec22cbf8500a794e85f3a490f20b1",
+    "shape": [
+      3,
+      4802
+    ],
+    "dtype": "float64",
+    "norm": 11.833138600793708
+  },
+  "metric_order": [
+    "weighted norm",
+    "direct train L2",
+    "block L2",
+    "transport L2",
+    "direct closure L2",
+    "independent guard max",
+    "direct guard max",
+    "independent validation max",
+    "direct validation max",
+    "independent train L2"
+  ],
+  "linear": [
+    0.26514286886038513,
+    0.000828147167324054,
+    0.024038020974901507,
+    0.02403849225176095,
+    0.02421087849245447,
+    0.00017020766782938068,
+    0.0001706032036681293,
+    0.00016781389893216758,
+    0.0001682016251958185,
+    0.0008267044780811521
+  ],
+  "quadratic": [
+    0.26493399240946475,
+    0.0008273613110528724,
+    0.02403796292717555,
+    0.02403840959951692,
+    0.02421361283764679,
+    0.00017017883752901142,
+    0.0001704986026536126,
+    0.00016778729452704422,
+    0.00016809767350178806,
+    0.0008270819776275483
+  ],
+  "verification": "Local SHA256 matched 163/164, exact quadratic input identity checked, linear nonlinear model accepted, output rematerialized byte identical and np.load allow_pickle=False all finite",
+  "command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=<138>:<139>:<164> python /path/to/165/compare.py base.npz proposal.npz accepted-0.125.npz .125",
+  "next": "Continue from quadratic 164, not linear control; relinearize fixed grids."
+}
