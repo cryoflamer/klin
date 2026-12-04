@@ -208,17 +208,45 @@
       "library_path": "/Klin-159-batch002.txt",
       "file_id": "file_000000007f28820aa6bb1d935a3c1b97",
       "library_file_id": "libfile_c9b92dea16b48191b86c915632b7c68f"
+    },
+    {
+      "name": "batch003-rows01-08.json.gz",
+      "bytes": 84545,
+      "sha256": "30c10e912ccf319eec2b895c96c6cdafb50599a80ffd7569477ebb272473c716",
+      "format": "gzip compressed JSON object mapping filenames to verbatim stdout",
+      "row_range": [
+        1,
+        8
+      ],
+      "node_count": 292,
+      "repaired": [
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          30
+        ]
+      ],
+      "library_path": "/Klin-159-batch003-rows01-08.json.gz",
+      "file_id": "file_0000000064f081f4ac97d876acf2b3b0",
+      "library_file_id": "libfile_775be2f122ac8191901da294495ffc45"
     }
   ],
-  "completed_nodes": 41,
+  "completed_nodes": 333,
   "total_nodes": 861,
   "next": {
-    "i": 1,
+    "i": 9,
     "j": 0
   },
   "build": "g++ -O2 research/scripts/141/lens_seed.cpp -lquadmath -o lens_seed",
   "command": "./lens_seed 3 40 1.05 109 33 2 -.89860644263487324754 33 10 2 -.88824537176938580150 0 0 0 2",
-  "restore": "Read local copies if present, otherwise batch000.txt from GitHub and the immutable file_id snapshots via Library materialize. Verify SHA-256, parse and merge unique triangular ROW indices; require all 861 before interpolation, no unresolved FAIL. Use one META header. Continue at next node.",
-  "acceptance": "82 endpoint shoots completed, no FAIL, min disk .0899175316901459, min flight .07050823237972753; no complete interpolation or cycle. Library files were rematerialized in a separate directory and byte-compared to originals; node ordering, finite positive physical margins and negative twist checked.",
+  "restore": "Read local copies if present, otherwise batch000.txt from GitHub and the immutable file_id snapshots via Library materialize. Verify SHA-256, parse and merge unique triangular ROW indices; require all 861 before interpolation, no unresolved FAIL. Use one META header. Continue at next node. For .json.gz batches use gzip.decompress then json.loads; each value is original stdout. Retain FAIL records for audit but require a successful unique ROW for every failure index before interpolation.",
+  "acceptance": "666 endpoint shoots completed on 333 distinct nodes, all failures in initial scans resolved using documented 141 seeds; min disk .08989886743883807, min flight .07049525107354071. Archive rematerialized, SHA-256 and decompressed contents verified against originals. No complete interpolation or cycle.",
   "compiler": "g++ Debian 14.2.0-19, existing executable from 159"
 }
