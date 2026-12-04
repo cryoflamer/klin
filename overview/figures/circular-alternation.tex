@@ -1,0 +1,33 @@
+% Exact circle intersection: x=(R1^2-R2^2+c2^2-c1^2)/(2*(c2-c1)),
+% y=+-sqrt(R1^2-(x-c1)^2). Axial normal orbit endpoints: c1-R1,
+% c2+R2 (lens) or c2-R2 (crescent). Both segments inside physical domains.
+\begin{tikzpicture}[x=2.05cm,y=2.05cm,>=Stealth,
+ wall/.style={black,line width=.85pt},helper/.style={gray,densely dashed,line width=.35pt},
+ orbit/.style={blue!65!black,line width=.95pt}]
+ \foreach \kind/\shift/\cOne/\cTwo in {0/0/.55/-.55,1/3.65/-.45/.45}{
+  \begin{scope}[shift={(\shift,0)}]
+   \pgfmathsetmacro{\xi}{(1.2^2-1+(\cTwo)^2-(\cOne)^2)/(2*(\cTwo-\cOne))}
+   \pgfmathsetmacro{\yi}{sqrt(1.2^2-(\xi-\cOne)^2)}
+   \pgfmathsetmacro{\aOne}{atan2(\yi,\xi-\cOne)}
+   \pgfmathsetmacro{\aTwo}{atan2(\yi,\xi-\cTwo)}
+   \draw[helper] (\cOne,0) circle[radius=2.46cm];
+   \draw[helper] (\cTwo,0) circle[radius=2.05cm];
+   \draw[wall] (\xi,\yi) arc[start angle=\aOne,end angle=360-\aOne,radius=2.46cm];
+   \ifnum\kind=0
+    \draw[wall] (\xi,\yi) arc[start angle=\aTwo,end angle=-\aTwo,radius=2.05cm];
+    \pgfmathsetmacro{\pTwo}{\cTwo+1}
+   \else
+    \draw[wall] (\xi,\yi) arc[start angle=\aTwo,end angle=360-\aTwo,radius=2.05cm];
+    \pgfmathsetmacro{\pTwo}{\cTwo-1}
+   \fi
+   \pgfmathsetmacro{\pOne}{\cOne-1.2}
+   \draw[orbit] (\pOne,0)--(\pTwo,0);
+   \draw[orbit,->] ({.65*\pOne+.35*\pTwo},0)--({.5*\pOne+.5*\pTwo},0);
+   \draw[orbit,->] ({.25*\pOne+.75*\pTwo},0)--({.4*\pOne+.6*\pTwo},0);
+   \fill (\pOne,0) circle(1.2pt) node[below left] {$P_1$};
+   \fill (\pTwo,0) circle(1.2pt) node[below right] {$P_2$};
+   \fill (\cOne,0) circle(1pt) node[above left] {$C_1$};
+   \fill (\cTwo,0) circle(1pt) node[above right] {$C_2$};
+   \node[font=\small] at (0,-1.42) {\ifnum\kind=0 $\mathcal D_1\cap\mathcal D_2$\else $\mathcal D_1\setminus\mathcal D_2$\fi};
+  \end{scope}}
+\end{tikzpicture}
