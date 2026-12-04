@@ -1,0 +1,26 @@
+% Research 68: V/b = (a^2/b)*sinh(s)^2-tanh(s)^2.
+% Left: ratio 1.2, .25, 0; right: recorded first four E for A=B,
+% hbar_scaled=1, chi=(3+sqrt(5))/4; abscissa log10(A).
+\begin{tikzpicture}[>=Stealth]
+\begin{scope}[x=1.75cm,y=1.3cm]
+ \draw[->,thin] (-1.3,0)--(1.32,0) node[right,font=\small] {$s$};
+ \draw[->,thin] (0,-1.1)--(0,2.55) node[above,font=\small] {$V/b$};
+ \foreach \y in {-1,1,2}{\draw (-.035,\y)--(.035,\y) node[left=3pt,font=\scriptsize] {$\y$};}
+ \draw[blue!65!black,line width=.9pt,domain=-1.2:1.2,samples=121] plot (\x,{1.2*((exp(\x)-exp(-\x))/2)^2-((exp(\x)-exp(-\x))/(exp(\x)+exp(-\x)))^2});
+ \draw[orange!70!black,line width=.9pt,domain=-1.2:1.2,samples=121] plot (\x,{.25*((exp(\x)-exp(-\x))/2)^2-((exp(\x)-exp(-\x))/(exp(\x)+exp(-\x)))^2});
+ \draw[gray,densely dashed,line width=.8pt,domain=-1.2:1.2,samples=121] plot (\x,{-((exp(\x)-exp(-\x))/(exp(\x)+exp(-\x)))^2});
+ \node[blue!65!black,font=\scriptsize,anchor=west] at (.76,1.65) {$1.2$};
+ \node[orange!70!black,font=\scriptsize,anchor=west] at (.85,-.13) {$0.25$};
+ \node[gray,font=\scriptsize,anchor=west] at (1,-.88) {$0$};
+ \node[font=\scriptsize,anchor=west] at (-1.3,2.55) {$a^2/b:$};
+\end{scope}
+\begin{scope}[shift={(8.8cm,-1.3cm)},x=1.8cm,y=.36cm]
+ \draw[->,thin] (-2.82,-.32)--(.17,-.32) node[right,font=\small] {$A=B$};
+ \draw[->,thin] (-2.82,-.32)--(-2.82,12.9) node[above,font=\small] {$E_n$};
+ \foreach \y in {0,4,8,12}{\draw[gray!25,thin] (-2.82,\y+.327254)--(.05,\y+.327254);\node[left,font=\scriptsize] at (-2.82,\y+.327254) {$\y$};}
+ \foreach \x/\lab in {-2.698970/.002,-2/.01,-1.301030/.05,-.698970/.2,0/1}{\draw (\x,-.32)--(\x,-.5) node[below,font=\scriptsize] {$\lab$};}
+ \draw[gray,densely dashed] (-2.82,0)--(.05,0);
+ \foreach \pts in {{(-2.698970,.132224)(-2,.194424)(-1.301030,.320054)(-.698970,.573934)(0,1.508804)},{(-2.698970,.248714)(-2,.404634)(-1.301030,.753074)(-.698970,1.508634)(0,4.358394)},{(-2.698970,.599024)(-2,.920784)(-1.301030,1.602894)(-.698970,3.005784)(0,8.015084)},{(-2.698970,.942744)(-2,1.483494)(-1.301030,2.604714)(-.698970,4.815824)(0,12.278774)}}{
+  \draw[blue!65!black,line width=.8pt,mark=*,mark size=1.2pt] plot coordinates {\pts};}
+\end{scope}
+\end{tikzpicture}

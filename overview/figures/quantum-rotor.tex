@@ -1,0 +1,24 @@
+% Research 72: V(theta)=cos(6 theta)-4 sigma sin(3 theta).
+% PGF angles in degrees. Research 75, eta_rot=.04, rho=sigma=0,.025,.1.
+% Relative phases in units W/hbar, not energies of the physical wedge.
+\begin{tikzpicture}[>=Stealth]
+\begin{scope}[x=.017cm,y=.7cm]
+ \draw[->,thin] (0,-3)--(0,3.25) node[above,font=\small] {$V_{\rm rot}$};
+ \draw[->,thin] (0,0)--(370,0) node[right,font=\small] {$\theta$};
+ \foreach \v/\lab in {0/0,90/{\pi/2},180/\pi,270/{3\pi/2},360/2\pi}{\draw[gray!35,thin] (\v,-3)--(\v,3);\node[below,font=\scriptsize] at (\v,-3) {$\lab$};}
+ \foreach \y in {-2,-1,1,2}{\node[left,font=\scriptsize] at (0,\y) {$\y$};}
+ \draw[gray,densely dashed,line width=.8pt,domain=0:360,samples=181] plot (\x,{cos(6*\x)});
+ \draw[blue!65!black,line width=.9pt,domain=0:360,samples=181] plot (\x,{cos(6*\x)-1.8*sin(3*\x)});
+ \node[font=\scriptsize,anchor=west,gray] at (12,3.1) {$\sigma=0$};
+ \node[font=\scriptsize,anchor=west,blue!65!black] at (175,3.1) {$\sigma=0.45$};
+\end{scope}
+\begin{scope}[shift={(8cm,-2.1cm)},x=1.3cm,y=6cm]
+ \draw[->,thin] (0,0)--(0,.77) node[above,font=\scriptsize] {$-\Delta\phi/(W/\hbar)$};
+ \foreach \v in {0,.2,.4,.6}{\draw[gray!30,thin] (0,\v)--(3.6,\v);\node[left,font=\scriptsize] at (0,\v) {$\v$};}
+ \foreach \x/\lab in {.75/0,1.95/.025,3.15/.1}{\node[below,font=\scriptsize] at (\x,-.015) {$\lab$};}
+ \node[right,font=\small] at (3.55,-.015) {$\sigma$};
+ \foreach \v in {0,.01671151,.022479406664,.06068412,.06761581,.090034830669}{\draw[blue!65!black,line width=.7pt] (.4,\v)--(1.1,\v);}
+ \foreach \v in {0,.00502494,.006146984322,.18037401,.18269516,.193608446660}{\draw[blue!65!black,line width=.7pt] (1.6,\v)--(2.3,\v);}
+ \foreach \v in {0,.000529443627,.000642213929,.678655798,.680647872,.690648453484}{\draw[blue!65!black,line width=.7pt] (2.8,\v)--(3.5,\v);}
+\end{scope}
+\end{tikzpicture}
