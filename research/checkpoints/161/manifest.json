@@ -1,5 +1,5 @@
 {
-  "status": "reconstructed autonomous step1, not refined cycle",
+  "status": "two autonomous steps reconstructed, not refined cycle",
   "source_revision": "6c2abebdafc7f8d494d76509b309b65a328da1b0",
   "source": "research/scripts/161/restore_step.py",
   "source_blob": "1660995911f7bb1d5e0f6169927be60c71e57c64",
@@ -42,9 +42,42 @@
         0
       ],
       "diagonal_force": -2.2879109051743285e-8
+    },
+    {
+      "name": "bronze40_step2.npz",
+      "file_id": "file_000000006cd8821081316356916b91dd",
+      "library_file_id": "libfile_c54258b52f6c8191a557dc6ad4fd7685",
+      "library_path": "/Klin-161-bronze40_step2.npz",
+      "input_sha256": "195f31cdc3c39e3270ec98bb67bb9db1ab81f9af5415750a26037e95d3a47cf6",
+      "sha256": "928c5488ea03ed01ab5f22322f9f096e25f2da81252a3d16854dfc6208ccf97e",
+      "bytes": 27642,
+      "shape": [
+        3362
+      ],
+      "dtype": "float64",
+      "norm": 9.620945512079148,
+      "sign": 1,
+      "R": 1.05,
+      "n": 40,
+      "area": 0.014665288056854365,
+      "residue": -0.20589161263660882,
+      "asym": [
+        0.0000010641203874450778,
+        2.3092638912203256e-14
+      ],
+      "extent": 0.8494059112414162,
+      "max_force": 1.943945004967418e-12,
+      "anchor": [
+        0,
+        -0.28906206211649016,
+        0.5266247951461718,
+        0.28906206565791004,
+        0
+      ],
+      "diagonal_force": -3.202255349776806e-9
     }
   ],
   "verification": "Library snapshot rematerialized and byte-compared, loaded with allow_pickle=False, finite coefficients, correct sign and radius",
-  "command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/scripts/138 python research/scripts/161/restore_step.py bronze40_initial.npz bronze40_step1.npz",
-  "next": "restore step2 from step1; then pad/refine n48"
+  "command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/scripts/138 python research/scripts/161/restore_step.py bronze40_initial.npz bronze40_step1.npz; repeat with bronze40_step1.npz bronze40_step2.npz",
+  "next": "zero-pad step2 to n48 and restore first phase refinement as in 141; weight1000 Krylov30 ridge .001"
 }
