@@ -10,6 +10,7 @@ Research on gravitational wedge billiards, circular billiards, and classical–q
 - [archive/legacy/](archive/legacy/): historical figures, editor project files, bibliography and Mathematica notebooks.
 - [papers/](papers/): three planned publications, not completed manuscripts.
 - [research/](research/README.md): derivations, literature, working hypotheses and audit notes.
+- [literature/](literature/README.md): shared source library and bibliographic index.
 
 See the [publication plan](research/18-publication-plan.md). Research notes require independent verification before publication.
 

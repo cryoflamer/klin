@@ -7,6 +7,7 @@
 *.out
 *.pdf
 !archive/2021-02-13/main.pdf
+!literature/**/*.pdf
 *.synctex
 *.synctex.gz
 *.pdfsync
