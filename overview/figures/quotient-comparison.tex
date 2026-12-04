@@ -1,0 +1,17 @@
+% Research 177--178: quotient periods (36,646), (646,11592).
+% Standard: 16.032135439999499, 16.030501304904256.
+% Lens: 16.011131586536578, 16.029216131441685.
+% Relative discrepancy = 100*abs(lens-standard)/standard.
+\begin{tikzpicture}[x=1cm,y=24cm,>=Stealth]
+ \draw[->,thin] (0,0)--(0,.155) node[above right,font=\small] {Розбіжність, \%};
+ \draw[thin] (0,0)--(6.8,0);
+ \foreach \v/\lab in {0/0,.05/0.05,.10/0.10,.15/0.15}{
+  \draw[gray!30,thin] (0,\v)--(6.5,\v);
+  \node[left,font=\scriptsize] at (0,\v) {$\lab$};}
+ \fill[blue!65!black] (1,0) rectangle (2.5,.13101095);
+ \fill[blue!65!black] (4,0) rectangle (5.5,.00801705);
+ \node[above,font=\small] at (1.75,.13101095) {$0.1310$};
+ \node[above,font=\small] at (4.75,.00801705) {$0.00802$};
+ \node[below,font=\small] at (1.75,0) {$36\to646$};
+ \node[below,font=\small] at (4.75,0) {$646\to11592$};
+\end{tikzpicture}
