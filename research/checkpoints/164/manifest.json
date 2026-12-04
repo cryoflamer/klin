@@ -1,0 +1,95 @@
+{
+  "status": "accepted first physical analytic-curvature step under 158 criteria, n48",
+  "source_revision": "b2e962025d9df79415613338ab89ba7d2bf319a7",
+  "script": "research/scripts/164/trial164.py",
+  "script_sha256": "322501545bf8d44e81c1d2144350683ccead8a8bd24e6bce4095d390882268e2",
+  "dependencies": {
+    "iterate": "research/scripts/138/iterate.py",
+    "cycle": "research/scripts/138/cycle.py",
+    "phase": "research/scripts/139/phase.py",
+    "environment": "NumPy2.3.5 SciPy1.17.0 Numba0.65.1; local relevant definitions copied, Step derivative-only caches omitted"
+  },
+  "input": {
+    "manifest": "research/checkpoints/163/manifest.json",
+    "base_sha256": "31d77109330df9db211a8e3c4c20037dd385bbb5b109faf1a350ed80ccf7948e",
+    "proposal_sha256": "9ae77cb04388e9d12c06bd5ea49417418905ebaa01d2d1a0d4108a196aeb5a7c"
+  },
+  "parameters": {
+    "n": 48,
+    "m": 3,
+    "R": 1.05,
+    "sign": 1,
+    "weight": 100,
+    "direct_weight": 300,
+    "kmax": 40,
+    "ridge": 0.1,
+    "fac": 0.125
+  },
+  "file": {
+    "name": "accepted-0.125.npz",
+    "file_id": "file_0000000092cc82439c0263e51052e134",
+    "library_file_id": "libfile_73d2130ca8808191b21300b11ce529df",
+    "library_path": "/Klin-164-accepted-0.125.npz",
+    "bytes": 77332,
+    "sha256": "83851c1b9f037b69192927b9f37ff6921d0143f0e3a1fb8d73c4f6a173796d5a",
+    "arrays": {
+      "c": {
+        "shape": [
+          3,
+          4802
+        ],
+        "dtype": "float64"
+      },
+      "sign": 1,
+      "R": 1.05,
+      "fac": 0.125,
+      "metrics": {
+        "shape": [
+          10
+        ],
+        "dtype": "float64"
+      }
+    },
+    "norm": 11.833148239028569
+  },
+  "metric_order": [
+    "weighted norm",
+    "direct train L2",
+    "block L2",
+    "transport L2",
+    "direct closure L2",
+    "independent guard max",
+    "direct guard max",
+    "independent validation max",
+    "direct validation max",
+    "independent train L2"
+  ],
+  "base": [
+    0.30254935831458035,
+    0.0009451113146224683,
+    0.027157408527713197,
+    0.027157408527713197,
+    0.027157408527713197,
+    0.00019455905946386132,
+    0.00019455905946386132,
+    0.00019181924491129543,
+    0.00019181924491129543,
+    0.0009451113146224683
+  ],
+  "accepted_metrics": [
+    0.26493399240946475,
+    0.0008273613110528724,
+    0.02403796292717555,
+    0.02403840959951692,
+    0.02421361283764679,
+    0.00017017883752901142,
+    0.0001704986026536126,
+    0.00016778729452704422,
+    0.00016809767350178806,
+    0.0008270819776275483
+  ],
+  "verification": "Input files rematerialized, SHA-256 matched, np.load finite, Q@a and Q@ac exactly reproduced corrections; baseline nonlinear metrics reproduced exactly; candidate array equal to V+fac*dv+fac**2*acc; accepted snapshot rematerialized, cmp and SHA-256 matched, finite shape and dtype checked.",
+  "commands": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=<138>:<139> python /path/to/164/trial164.py base.npz proposal.npz base; repeat with .25 and .125 separately",
+  "restore": "Use local matching NPZ or materialize exact file_id; load allow_pickle=False. Fixed grids come from 163 base.npz. Keep both accepted states.",
+  "next": "Relinearize at accepted c on the same fixed grids, preserve full proposal before trial. Compare analytic vs purely linear trial at same fac to assess curvature benefit separately."
+}
