@@ -1,0 +1,66 @@
+{
+  "status": "numerical section comparison; all 36 trajectories reached section; unresolved splitting",
+  "source_revision": "8d600a7289c8f6079c13c04c83086f8e78a61ca7",
+  "files": {
+    "research/scripts/198/section_inputs.py": {
+      "bytes": 873,
+      "sha256": "fc5c2856ded8f9cc1d5f5a66c8abaee7a6c046778273a43deab58cee0922f46b",
+      "git_blob": "455bfd5e9b3de8f19f4c104b90c3ac060c9c8fe0"
+    },
+    "research/scripts/198/section_inputs.txt": {
+      "bytes": 2658,
+      "sha256": "e830d2279125c5283d572d2c9cf018ca644269a7906d02c93123ad81e8d11af4",
+      "git_blob": "6370538e955d3f2edfdbbcd1e03a92875da5f3fd"
+    },
+    "research/scripts/198/section.cpp": {
+      "bytes": 1454,
+      "sha256": "f1acd8ed879e756a738023b641d60adac5a1fd9507f64072a26bca547ea35728",
+      "git_blob": "63300194328bc701abf629dbb4680e6dbd604b9b"
+    },
+    "research/scripts/198/section_ld.txt": {
+      "bytes": 2399,
+      "sha256": "7dbde0d3cd9897a20eb8eace8a7dbbd4ff0f6ea8eb3c4d2b9e3145d07b68b89a",
+      "git_blob": "a9f8298deafac24bc18218015a7403c6a24c0576"
+    },
+    "research/scripts/198/section_double.txt": {
+      "bytes": 1944,
+      "sha256": "10d4615361b427fce035c78ef1de1f0c882464c193cab3f40041b12d9f691650",
+      "git_blob": "f88efb416104ace9ff0d2db53ba6d2411cb80266"
+    }
+  },
+  "format": "UTF-8 source and whitespace-delimited decimal data",
+  "parameters": {
+    "lambda": ".1",
+    "xi_offsets": [
+      "-.01",
+      "0",
+      ".01"
+    ],
+    "seeds": [
+      "1e-4",
+      "1e-5",
+      "1e-6"
+    ],
+    "section": "q=0,p>0",
+    "max_iterations": 3000000,
+    "precision": [
+      "double",
+      "long double"
+    ],
+    "input_digits": 65
+  },
+  "dependencies": [
+    "Research 197 action.py and results.json",
+    "mpmath 1.3.0",
+    "g++ 14.2.0"
+  ],
+  "commands": [
+    "copy dependencies from ../197 into temporary directory",
+    "python section_inputs.py",
+    "g++ -O3 -std=c++17 section.cpp -o section_ld",
+    "g++ -O3 -std=c++17 -DDOUBLE section.cpp -o section_double",
+    "./section_ld < section_inputs.txt > section_ld.txt",
+    "./section_double < section_inputs.txt > section_double.txt"
+  ],
+  "next": "Phase-resolved high precision splitting; no exact connection claim."
+}
