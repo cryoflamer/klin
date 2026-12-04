@@ -1,0 +1,58 @@
+{
+  "status": "leading negative-detuning classification, reconnection, newborn area law; 8 quadratures and 9 exact-map field checks",
+  "source_revision": "4ea6dbd30ecb20fe59ec5a26046accfb244a366b",
+  "files": {
+    "research/scripts/196/verify.py": {
+      "bytes": 2588,
+      "sha256": "58eadd939458265fc408b7ea029a13c14112cafc2b68d65108a6969507726521",
+      "git_blob": "2c55165b9dd8aa72e92609c9ffe9f2bbb7b80f96"
+    },
+    "research/scripts/196/verify.txt": {
+      "bytes": 2193,
+      "sha256": "905e5c02290483a9f70141c1a05c4eb78cdbb5e743e05bbdf7b28a5ca873c55a",
+      "git_blob": "0aff4ee5fe2a7685094fcbf522d3f88e33ba1ae1"
+    },
+    "research/scripts/196/results.json": {
+      "bytes": 6627,
+      "sha256": "a7a6e3d999394ed8ddd32e3e534736c200a374426ccb55c879b36e4a0a84d4e0",
+      "git_blob": "7fd1a1cbc96ab8603849b46a31ff856f6590c314"
+    }
+  },
+  "format": "UTF-8 Python, stdout and JSON 48-digit decimal strings",
+  "parameters": {
+    "delta": [
+      ".001",
+      ".0001",
+      ".00001",
+      ".000001"
+    ],
+    "k": [
+      2,
+      4
+    ],
+    "xi": [
+      "7",
+      "8.6",
+      "9"
+    ],
+    "lambda": [
+      ".01",
+      ".003",
+      ".001"
+    ],
+    "sample": [
+      ".25",
+      ".4"
+    ],
+    "precision": 60
+  },
+  "dependencies": [
+    "Python3.13.5",
+    "mpmath1.3.0",
+    "Research 186,193–195"
+  ],
+  "commands": [
+    "cd research/scripts/196; python verify.py"
+  ],
+  "next": "Exact fold shifts, saddle-action equality, or area across reconnection; wedge comparison reserved in 195."
+}
