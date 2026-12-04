@@ -1,0 +1,34 @@
+{
+  "status": "partial detuned satellite continuation, stopped at step floor",
+  "source_revision": "09c0adb44a27262988d8567f7adee983f9e9b0d8",
+  "dependency": {
+    "path": "research/scripts/182/bridge.py",
+    "git_blob": "7f43b85b86189dbc74b0080f1fe3c6c126e3a2d0"
+  },
+  "files": {
+    "research/scripts/183/satellite.py": {
+      "bytes": 2701,
+      "sha256": "2a34e4cf300461cb34466b5ba6aad183081738d0c82534e21d53c78734b5c194",
+      "git_blob": "143a7f003196e4f76eb5f904f432da52eb0d4b91"
+    },
+    "research/scripts/183/satellite.json": {
+      "bytes": 7326,
+      "sha256": "520249da5df69367278e6572e92efd2b9fefea47902fe2a3ac66d9593971e8d5",
+      "git_blob": "917001eaecbb4f5bc81f3b16fc35be66a3608824"
+    }
+  },
+  "format": "UTF-8 JSON, 28 rows of 9 float64 values: s,k,x,y,closure,one-return separation,trace,det,min argument margin",
+  "command": "cd research/scripts/183; OPENBLAS_NUM_THREADS=1 PYTHONPATH=../182 python satellite.py",
+  "last": [
+    0.09576461821875001,
+    0.9288211673806954,
+    -0.070912503864723,
+    0.01087121144133207,
+    3.122502256758253e-17,
+    0.16615471420755212,
+    2.000001654491046,
+    0.9999999999568681,
+    0.7096505449037325
+  ],
+  "next": "Augmented fold classification; optional two-parameter detuning path."
+}
