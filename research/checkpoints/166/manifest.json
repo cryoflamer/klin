@@ -1,0 +1,84 @@
+{
+  "status": "new linearization computed at accepted 164; not nonlinear accepted",
+  "source_revision": "347af2993ab7c8b07f4035e04c4bcef303af21e6",
+  "script": "research/scripts/166/relinearize.py",
+  "script_sha256": "00b50601d81f7e193e59397bf62977b96370c2af42ff5c40dbd15c0ef9952733",
+  "dependencies": [
+    "research/scripts/138/iterate.py",
+    "research/scripts/138/cycle.py",
+    "research/scripts/139/phase.py",
+    "research/scripts/164/trial164.py",
+    "research/scripts/158/optimize.py (algorithm)"
+  ],
+  "environment": "Python3.13.5 NumPy2.3.5 SciPy1.17.0 Numba0.65.1; local copies of relevant definitions",
+  "input": {
+    "accepted_sha256": "83851c1b9f037b69192927b9f37ff6921d0143f0e3a1fb8d73c4f6a173796d5a",
+    "grids_sha256": "31d77109330df9db211a8e3c4c20037dd385bbb5b109faf1a350ed80ccf7948e"
+  },
+  "parameters": {
+    "n": 48,
+    "m": 3,
+    "R": 1.05,
+    "sign": 1,
+    "weight": 100,
+    "direct_weight": 300,
+    "kmax": 40,
+    "ridge": 0.1
+  },
+  "file": {
+    "name": "linearization.npz",
+    "file_id": "file_0000000077fc81f4bbd78034797c7d61",
+    "library_file_id": "libfile_22fbb77fa7cc81919411f1d8cb50bb3d",
+    "library_path": "/Klin-166-linearization.npz",
+    "bytes": 11208839,
+    "sha256": "31e8c7d72696f036147b58738fdf8be62481cf48dbc97568c9ea0e7112496da5",
+    "arrays": {
+      "V": [
+        3,
+        4802
+      ],
+      "Q": [
+        14406,
+        40
+      ],
+      "J": [
+        34554,
+        40
+      ],
+      "K": [
+        1232,
+        40
+      ],
+      "dv": [
+        3,
+        4802
+      ],
+      "a": [
+        40
+      ],
+      "base": [
+        34554
+      ],
+      "cb": [
+        1232
+      ],
+      "caps": [
+        1232
+      ],
+      "metrics": [
+        10
+      ],
+      "grids": "18 float64 arrays, unchanged from 163"
+    }
+  },
+  "diagnostics": {
+    "orthogonality_Frobenius": 9.720047151217232e-15,
+    "qp_normalized_max": 0.2280753355603152,
+    "dv_norm": 0.02880202935089776,
+    "base_weighted": 0.26493399240946475,
+    "predicted_weighted": 0.021299972323624856
+  },
+  "verification": "Baseline metrics exactly reproduced 164, QP success; rematerialized snapshot byte identical and SHA256 matches, all arrays finite; Q@a exactly reproduces dv.",
+  "command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=<138>:<139>:<164> python /path/to/166/relinearize.py accepted-0.125.npz base.npz",
+  "next": "Use saved J,K,Q,a,dv,cb,caps; reconstruct base Step and paths, compute residual_jet for dv, cross-check first jet against J@a and K@a, solve second QP and preserve proposal before nonlinear trials."
+}
