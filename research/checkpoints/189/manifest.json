@@ -1,0 +1,25 @@
+{
+  "status": "exact analytic periodic-family and instability proof, symbolic identities verified",
+  "source_revision": "1eb4919978c8d297375e239a0697854338abf2c4",
+  "files": {
+    "research/scripts/189/verify.py": {
+      "bytes": 1628,
+      "sha256": "f79046701eb3c04778b4a28aa5133b18f2d8ebfe375965424c87dc3e5566eff5",
+      "git_blob": "988a153324f99f296174fb09b68eaa30f9a1674c"
+    },
+    "research/scripts/189/verify.txt": {
+      "bytes": 314,
+      "sha256": "3b1267205986c5f7b85bc864777b73c22adb9e966dd2666ede2c424b1953222c",
+      "git_blob": "a784c6ddf214fb6e04174ffe9a78f047c89236d2"
+    }
+  },
+  "format": "UTF-8 source and stdout; no numeric state",
+  "commands": [
+    "python research/scripts/189/verify.py"
+  ],
+  "dependencies": [
+    "SymPy 1.14.0",
+    "Research 66,67,188"
+  ],
+  "next": "Optional off-resonance unfolding; exact branch instability resolved."
+}

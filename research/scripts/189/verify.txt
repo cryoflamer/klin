@@ -1,0 +1,4 @@
+B1-B2=4C2 exact 4-hit family verified -A1 + B2*a**2 + 2*B2*a*u + B2*u**2 + 4*C1*u**2 + 4*C2*a**2 + 8*C2*a*u + 4*C2*u**2
+B1-B2=-4C1 exact 4-hit family verified -A1 + B2*a**2 + 2*B2*a*u + B2*u**2
+acute u²= 2*t**6/((t**2 + 1)**2*(t**4 - t**2 + 1)) heights= [t**2/(t**2 + 1), (2*t**2 + 1)/(t**2 + 1)**2]
+sympy 1.14.0
