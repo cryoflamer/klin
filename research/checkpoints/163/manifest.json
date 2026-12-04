@@ -1,0 +1,86 @@
+{
+  "status": "physical three-phase degree48 baseline ready, no new correction accepted",
+  "source_revision": "b8246f3b61f9ec35d8db4bdf0c83267f89ec2aac",
+  "script": "research/scripts/163/physical_trial.py",
+  "script_blob": "22de171afa1658fe9ce831b6855b53a53f9b8d86",
+  "dependencies": {
+    "138": "local relevant unchanged definitions as 161",
+    "139": "phase.py 174e49a7e495aa312cf716b3c1896cd1711bbd3c",
+    "154": "aa6dd476048c9a9d1c1d955c76cc750283b5b6e2",
+    "156": "b86eba9b7cd8063d79aed559cc85d95c67de47b4",
+    "157": "0ef4b01ca2af2135e86129396f10c15e3755cedc",
+    "158": "efa0868660208f9c3db4671f4ed56882fc438c66"
+  },
+  "input_sha256": "26d3363e1dfafd47c1e56ab7b3cdd380fedbf6ad4849b98f17b4eb379ac605c6",
+  "files": [
+    {
+      "name": "base.npz",
+      "bytes": 95613,
+      "sha256": "31d77109330df9db211a8e3c4c20037dd385bbb5b109faf1a350ed80ccf7948e",
+      "file_id": "file_0000000094b881f4b92c23a93ef95fa7",
+      "library_file_id": "libfile_ebf5adb4d7d88191ada484f46db9112b",
+      "library_path": "/Klin-163-base.npz",
+      "shape": [
+        3,
+        4802
+      ],
+      "dtype": "float64",
+      "grid_counts": [
+        [
+          43,
+          99,
+          93
+        ],
+        [
+          43,
+          99,
+          93
+        ],
+        [
+          69,
+          127,
+          112
+        ],
+        [
+          69,
+          127,
+          112
+        ],
+        [
+          58,
+          115,
+          96
+        ],
+        [
+          58,
+          115,
+          96
+        ]
+      ],
+      "metrics": [
+        0.30254935831458035,
+        0.0009451113146224683,
+        0.027157408527713197,
+        0.027157408527713197,
+        0.027157408527713197,
+        0.00019455905946386132,
+        0.00019455905946386132,
+        0.00019181924491129543,
+        0.00019181924491129543,
+        0.0009451113146224683
+      ]
+    }
+  ],
+  "verification": "Library rematerialized and byte-compared, SHA-256, np.load allow_pickle=False, finite V and grid shapes checked",
+  "parameters": {
+    "n": 48,
+    "R": 1.05,
+    "sign": 1,
+    "weight": 100,
+    "direct_weight": 300,
+    "kmax": 40,
+    "ridge": 0.1
+  },
+  "command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=<138>:<139>:<154>:<156>:<157>:<158> python /path/to/163/physical_trial.py seed phase48-accepted2.npz",
+  "next": "proposal 40 .1; verify and preserve before trial"
+}
