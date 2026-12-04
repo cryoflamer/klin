@@ -1,0 +1,51 @@
+{
+  "status": "binary128 continuation accepted to s=.997, endpoint pending",
+  "source_revision": "6b2c8ba56a08661bf7db9dae93ed6879607f5dae",
+  "dependency": "research/checkpoints/174/manifest.json guarded.last",
+  "parameters": {
+    "periods": [
+      305,
+      1292
+    ],
+    "windings": [
+      72,
+      305
+    ],
+    "arithmetic": "GCC14.2.0 binary128",
+    "shot_tolerance": 1e-26,
+    "cross_tolerance": 1e-18,
+    "residue_guard": [
+      0.12,
+      0.23
+    ],
+    "max_step": 0.0002
+  },
+  "file": {
+    "name": "segment1.tar.gz",
+    "bytes": 11929,
+    "sha256": "9912a22d48e6e4add8ec562f580ca43d1083b021617a29136acc76883212dcaf",
+    "file_id": "file_0000000018188243b81915ab53e5c7a9",
+    "library_file_id": "libfile_b85e6fc5bd748191b2076a73768b4259",
+    "members": {
+      "bridge.cpp": "49f817120dd72372650a77c4c6f4d5407bc05c3d7cd5f067126ed48b76a62a43",
+      "bridge.log": "5634ffe3bb9f3d7f5965bc067f3c69332fb308759449b7a9ba2816135daa5e4a",
+      "bridge2.log": "aa0d4a522ac8b96701320df787ccd1bdcb64498695816bb2528c0170b7b387b8"
+    }
+  },
+  "last": {
+    "s": ".997",
+    "k": "1.242417262478146611349792981435252",
+    "roots": [
+      "-0.7249909551261031824851819311017301",
+      "-0.7249913497540091605068861827537559"
+    ],
+    "delta": 4.262755017585412
+  },
+  "verification": "Archive rematerialized; cmp identical; tar extracted and each member cmp identical. 20 ROWs incl repeated restart, max crossing 1.216728069346035e-19, closure1.338e-24, det3.158e-28.",
+  "commands": [
+    "g++ -O2 bridge.cpp -lquadmath -o bridge",
+    "./bridge .9939867626743478 1.234033265187507 -.7120895885701369 -.7120900902340317 .00005 .9944 > bridge.log",
+    "restart with last ROW s,k,x0,x1; ./bridge s k x0 x1 .0002 .997 > bridge2.log"
+  ],
+  "next": "continue near s=1, monitor growth of dk/ds; independently audit lens geometry if endpoint reached"
+}
