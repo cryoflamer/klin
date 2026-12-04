@@ -1,5 +1,5 @@
 {
-  "status": "binary128 continuation accepted to s=.997, endpoint pending",
+  "status": "guarded continuation stopped at residue floor near endpoint; critical scaling no longer constant",
   "source_revision": "6b2c8ba56a08661bf7db9dae93ed6879607f5dae",
   "dependency": "research/checkpoints/174/manifest.json guarded.last",
   "parameters": {
@@ -41,11 +41,46 @@
     ],
     "delta": 4.262755017585412
   },
-  "verification": "Archive rematerialized; cmp identical; tar extracted and each member cmp identical. 20 ROWs incl repeated restart, max crossing 1.216728069346035e-19, closure1.338e-24, det3.158e-28.",
+  "verification": "Archive rematerialized; cmp identical; tar extracted and each member cmp identical. 20 ROWs incl repeated restart, max crossing 1.216728069346035e-19, closure1.338e-24, det3.158e-28. Both extensions also rematerialized, cmp archives and extracted logs byte-identical. Segment2 12 rows; segment3 27 rows. Maximum F6.106e-19, closure2.415e-24, determinant error8.491e-28.",
   "commands": [
     "g++ -O2 bridge.cpp -lquadmath -o bridge",
     "./bridge .9939867626743478 1.234033265187507 -.7120895885701369 -.7120900902340317 .00005 .9944 > bridge.log",
-    "restart with last ROW s,k,x0,x1; ./bridge s k x0 x1 .0002 .997 > bridge2.log"
+    "restart with last ROW s,k,x0,x1; ./bridge s k x0 x1 .0002 .997 > bridge2.log",
+    "restart from previous last ROW, ./bridge s k x0 x1 .0002 .999 > bridge3.log; restart .0001 .9999 > bridge4.log; restart .00001 .99999 > bridge5.log"
   ],
-  "next": "continue near s=1, monitor growth of dk/ds; independently audit lens geometry if endpoint reached"
+  "next": "Relax residue floor solely for labeled mathematical branch diagnostic, retain winding, closure, separation and root proximity; test endpoint separately.",
+  "extensions": [
+    {
+      "name": "segment2.tar.gz",
+      "bytes": 5772,
+      "sha256": "83357622ead0beada1bec60042cd7bc102242fef834018fffc5038e430f935ba",
+      "file_id": "file_0000000058bc81f48ae6179d2a3f33c7",
+      "library_file_id": "libfile_13158a903c6481918af17cbaa1b91931",
+      "members": {
+        "bridge3.log": "cffc938c87da7aaa1d9beea2545ade72933dcfa8967a49eebe96f048f581bfcb"
+      }
+    },
+    {
+      "name": "segment3.tar.gz",
+      "bytes": 13550,
+      "sha256": "2e37db1ef3e4d0d37839b06b02c31171a68fa2e806ba763d5a89de02e6c30e58",
+      "file_id": "file_0000000096b88210aee86f34a1817ada",
+      "library_file_id": "libfile_63d6eda7049881919df4e6345e2f8fb7",
+      "members": {
+        "bridge4.log": "8d159e38c5206c26c4b4393f6df097affa58db01dfbcd00d88f32bbd030f723f",
+        "bridge5.log": "108b50add4a9ea2213577c4918d2bfc37068b5429cf76e04e417a027518110b4"
+      }
+    }
+  ],
+  "last_guarded": {
+    "s": "0.99998781176639853040375",
+    "k": "1.263686713661306325785365331985699",
+    "roots": [
+      "-0.7591653326371821497371470010105855",
+      "-0.7591654507244086377740672038970959"
+    ],
+    "R": 0.12000019802204683,
+    "delta": 3.6933928936485283,
+    "dkds": 58.87759445498848
+  }
 }
