@@ -36,16 +36,189 @@
           2
         ]
       ]
+    },
+    {
+      "name": "batch001.txt",
+      "bytes": 6191,
+      "sha256": "8204abd463800a13f1a5d203a17edfff5adfb3c9e40b38599c815ca15612c4db",
+      "nodes": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "library_path": "/Klin-159-batch001.txt",
+      "file_id": "file_000000009f3c81f483aa9328ee9457ce",
+      "library_file_id": "libfile_58d871c5c2008191912238722a163e16"
+    },
+    {
+      "name": "batch002.txt",
+      "bytes": 19465,
+      "sha256": "627deb04a99d40b32529ef507f782bfd9e0d36f8f204ad891cd60a342919ddf1",
+      "nodes": [
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          23
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          0,
+          25
+        ],
+        [
+          0,
+          26
+        ],
+        [
+          0,
+          27
+        ],
+        [
+          0,
+          28
+        ],
+        [
+          0,
+          29
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          0,
+          31
+        ],
+        [
+          0,
+          32
+        ],
+        [
+          0,
+          33
+        ],
+        [
+          0,
+          34
+        ],
+        [
+          0,
+          35
+        ],
+        [
+          0,
+          36
+        ],
+        [
+          0,
+          37
+        ],
+        [
+          0,
+          38
+        ],
+        [
+          0,
+          39
+        ],
+        [
+          0,
+          40
+        ]
+      ],
+      "library_path": "/Klin-159-batch002.txt",
+      "file_id": "file_000000007f28820aa6bb1d935a3c1b97",
+      "library_file_id": "libfile_c9b92dea16b48191b86c915632b7c68f"
     }
   ],
-  "completed_nodes": 3,
+  "completed_nodes": 41,
   "total_nodes": 861,
   "next": {
-    "i": 0,
-    "j": 3
+    "i": 1,
+    "j": 0
   },
   "build": "g++ -O2 research/scripts/141/lens_seed.cpp -lquadmath -o lens_seed",
   "command": "./lens_seed 3 40 1.05 109 33 2 -.89860644263487324754 33 10 2 -.88824537176938580150 0 0 0 2",
-  "restore": "Verify sha256sum and parse ROW lines; continue with i=0,j=3. Merge unique triangular ROW indices only; require all 861 before interpolation, no FAIL. The original 141 loader consumes the merged text with one META header.",
-  "acceptance": "All 6 endpoint shoots completed; physical checks unchanged; no complete interpolation or cycle."
+  "restore": "Read local copies if present, otherwise batch000.txt from GitHub and the immutable file_id snapshots via Library materialize. Verify SHA-256, parse and merge unique triangular ROW indices; require all 861 before interpolation, no unresolved FAIL. Use one META header. Continue at next node.",
+  "acceptance": "82 endpoint shoots completed, no FAIL, min disk .0899175316901459, min flight .07050823237972753; no complete interpolation or cycle. Library files were rematerialized in a separate directory and byte-compared to originals; node ordering, finite positive physical margins and negative twist checked.",
+  "compiler": "g++ Debian 14.2.0-19, existing executable from 159"
 }
