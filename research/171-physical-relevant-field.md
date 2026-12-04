@@ -32,4 +32,4 @@ If exact commuting/gauge-reduced full-cycle RG has a simple isolated dominant ei
 
 ## Reproduction
 
-Scripts response.py/check.py, exact executed blobs f3105e056907d6ad73b7d9c78aa19e81a8f89b and 9c969e03affb20735c6982ca894b72c6c82cf853. OPENBLAS_NUM_THREADS=1 PYTHONPATH=<repo>/research/scripts/168 python response.py > response.log; same for check.py > check.log, in scripts/171. All numerical results in archive specified by checkpoints/171/manifest.json, rematerialized and byte-verified, archive and extracted logs. These are cheap deterministic calculations, no new optimized state or expensive caches needed.
+Scripts response.py/check.py, exact executed blobs 9c969e03affb20735c6982ca894b72c6c82cf853 and f3105e056907d6ad73b7d9c78aa19e81a8f89b. OPENBLAS_NUM_THREADS=1 PYTHONPATH=<repo>/research/scripts/168 python response.py > response.log; same for check.py > check.log, in scripts/171. All numerical results in archive specified by checkpoints/171/manifest.json, rematerialized and byte-verified, archive and extracted logs. These are cheap deterministic calculations, no new optimized state or expensive caches needed.
