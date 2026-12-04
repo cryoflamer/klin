@@ -1,5 +1,5 @@
 {
-  "status": "partial physical sampling, not an accepted cycle",
+  "status": "complete physical sampling, not an accepted cycle",
   "source_revision": "eab193cc2b94570df644122454bdc985d78a5cb0",
   "source": "research/scripts/141/lens_seed.cpp",
   "source_blob": "a22e62413102948c2d69f37f0992108f0264e5fd",
@@ -250,17 +250,36 @@
       "library_path": "/Klin-159-batch004-rows09-20.json.gz",
       "file_id": "file_00000000f4a4821080b771c8a46f6760",
       "library_file_id": "libfile_36dde84fb70c81918d497712066b9455"
+    },
+    {
+      "name": "batch005-rows21-40.json.gz",
+      "bytes": 60777,
+      "sha256": "e018f129c54ac852e8fafd324272406ba5169283783c9a6d832fa18e7282debd",
+      "format": "gzip compressed JSON object mapping filenames to verbatim stdout",
+      "row_range": [
+        21,
+        40
+      ],
+      "node_count": 210,
+      "library_path": "/Klin-159-batch005-rows21-40.json.gz",
+      "file_id": "file_00000000e37c81f4be010c7b2a3ad816",
+      "library_file_id": "libfile_b7781de979a88191a91ce51e4d2ae833"
     }
   ],
-  "completed_nodes": 651,
+  "completed_nodes": 861,
   "total_nodes": 861,
   "next": {
-    "i": 21,
-    "j": 0
+    "stage": "interpolation n40 using 138/iterate.load"
   },
   "build": "g++ -O2 research/scripts/141/lens_seed.cpp -lquadmath -o lens_seed",
   "command": "./lens_seed 3 40 1.05 109 33 2 -.89860644263487324754 33 10 2 -.88824537176938580150 0 0 0 2",
   "restore": "Read local copies if present, otherwise batch000.txt from GitHub and the immutable file_id snapshots via Library materialize. Verify SHA-256, parse and merge unique triangular ROW indices; require all 861 before interpolation, no unresolved FAIL. Use one META header. Continue at next node. For .json.gz batches use gzip.decompress then json.loads; each value is original stdout. Retain FAIL records for audit but require a successful unique ROW for every failure index before interpolation.",
-  "acceptance": "1302 endpoint shoots on 651 distinct nodes; three historical failures resolved, no additional failures; min disk .08985018897942272, min flight .07047329796418678. All Library archives rematerialized, verified against originals. No complete interpolation or cycle.",
-  "compiler": "g++ Debian 14.2.0-19, existing executable from 159"
+  "acceptance": "1722 endpoint shoots on all 861 distinct triangular nodes; historical failures resolved; min disk .08979927223550246, min flight .07039327860675328. All Library archives rematerialized, verified against originals, decompressed and merged from readback. Identical headers, no unresolved FAIL, full node coverage. No cycle yet.",
+  "compiler": "g++ Debian 14.2.0-19, existing executable from 159",
+  "merged": {
+    "name": "bronze40-restored.log",
+    "bytes": 520860,
+    "sha256": "852575d4977e20f592d7735bf6a1411f975ba051cfe6ad54a44819cfa5357a12",
+    "format": "first 4 header lines, then unique ROW lines sorted by (i,j), final LF"
+  }
 }
