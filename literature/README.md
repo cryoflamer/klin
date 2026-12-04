@@ -15,6 +15,15 @@ R. S. MacKay, *Equivariant universality classes*, Physics Letters A **106**(3), 
 - SHA-256: `a3de51e50e9900c421a6e47bc2a97d2a7799f5b76c6ea0ed9ca6d90995eea605`.
 - Зв'язок: [Research 176](../research/176-inversion-symmetry-quotient.md), [Research 179](../research/179-symmetry-renormalization-literature.md), [Research 180](../research/180-mackay-1984-and-holographic-scope.md), [Issue #6](https://github.com/cryoflamer/klin/issues/6).
 
+### Spinadel (2000)
+
+V. W. de Spinadel, *The Metallic Means Family and Renormalization Group Techniques*, Труды Института математики и механики УрО РАН **6**(1), 173–189 (2000).
+
+- [Приватний PDF Google Drive](https://drive.google.com/file/d/1l_S6XOslglAM4P-Pin5ppFGJb1SnfaeE/view?usp=drivesdk) — наданий автором Klin 2026-12-04; журнальна версія, 17 сторінок, 2406470 bytes. SHA-256, розмір, MIME, розташування та приватність підтверджено через метадані Drive.
+- [Бібліографічний запис Math-Net.Ru](https://www.mathnet.ru/php/archive.phtml?jrnid=timm&option_lang=eng&paperid=502&wshow=paper). DOI не зазначено у наданому PDF.
+- SHA-256: `739dee89a0c1b4a12936de827793fb5318aedc44e86887f60d6deaa7427b1205`.
+- Зв'язок: [Research 180](../research/180-mackay-1984-and-holographic-scope.md), [Research 203](../research/203-research-synthesis-publication-roadmap.md), [Issue #7](https://github.com/cryoflamer/klin/issues/7). §2, с. 176–177: сімейство металевих пропорцій; §5–8, с. 179–184: ренормалізація квазіперіодичних спектрів; §10, с. 186–187: золоті числа обертання, KAM і глобальний хаос. Не встановлює конкретної металевої параметризації резонансних кривих гравітаційного клина; твердження про фізичні інтерпретації в §9–12 не приймати без незалежної перевірки.
+
 ## Нелінійна стійкість і резонанси
 
 ### Simó (1982)
