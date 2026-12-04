@@ -1,0 +1,153 @@
+{
+  "status": "same-phase finite critical crossings compared independently; higher-period lens not attempted",
+  "source_revision": "ad1c2f1ab2b00159de7d5f440c17a142261b85c5",
+  "dependencies": {
+    "symmetry": "research/checkpoints/176/manifest.json",
+    "symmetry_cpp_sha256": "70f4a214bb0cdec16a4be4e36b36a0db8bb00bb362d76c37695c25f2d0a23e2a"
+  },
+  "parameters": {
+    "rotation": "[0;overline(2,8)]",
+    "standard_convergents": [
+      [
+        8,
+        17
+      ],
+      [
+        17,
+        36
+      ],
+      [
+        144,
+        305
+      ],
+      [
+        305,
+        646
+      ],
+      [
+        2584,
+        5473
+      ],
+      [
+        5473,
+        11592
+      ]
+    ],
+    "standard_seed_K": 0.718736,
+    "lens_full_periods": [
+      72,
+      1292
+    ],
+    "lens_windings": [
+      17,
+      305
+    ],
+    "lens_quotient_periods": [
+      36,
+      646
+    ],
+    "arithmetic": "binary128 final, float64 preliminary",
+    "fd_step": 1e-8
+  },
+  "file": {
+    "name": "quotient-data.tar.gz",
+    "bytes": 179548,
+    "sha256": "69a5b6f555fb2149dba51b949b0fe5eac234a4175c0e18f307baea373f394eda",
+    "file_id": "file_00000000f8688210bb3f5f504f750dd0",
+    "library_file_id": "libfile_65b8d2c5720881919d9323624a5d4ecc",
+    "library_path": "/Klin-177-quotient-data.tar.gz",
+    "members": {
+      "standard.py": "4cc5807b21ab4caff30a64b0f56377ecb3ba7e93c352372ca74d681b65e014c3",
+      "run_standard.py": "3bbaef95fb3b569e54e0c6cb2a73795347fa0fcd4086e764c23e1ad73b0bc7b0",
+      "seed.py": "dde52858b48b2f4bc9f301da30dd65d4a1981fcc02e978873e79cf01620072c7",
+      "quad.cpp": "837a24033ab55a3f45039e338106c77c5682f4c7279d780e86344303d163a086",
+      "lens.cpp": "cf5687440fd53d45969ef3b7159d17634f2dc6672e343cff8e2f79cbb114990e",
+      "lens_cross.cpp": "6aa700e87b05d985b74d5edcb1b6534ec60d238c60c3688e52627dbfe56f02a8",
+      "audit.cpp": "8248c25bc9090f56d3e198e1ab057d7f9c1ee97979f31efed7d1877517e14fba",
+      "standard.log": "591a98dfa9dea41299cf233a65d6813c05a15081aed49ea4effc80cf703ef086",
+      "quad.log": "bf2f3b2ba626051d9a17e09eb63d71833805466b191e2d72bd37ddcdfad9ae09",
+      "lens.log": "2b3e8abc04304f0fc1a6bfacffbb49a3ca5d6c4b1fae105a52c8b78def958960",
+      "lens_cross.log": "29a4ccace841931dbe4ec3c011cfae61fcec745917e44ddf2cf1be70bba08454",
+      "audit.log": "e54d8feac915254b27918a565971876e663dfbf7c9ce799dd0f93488974965d1",
+      "seeds.log": "1a1c3ff153d9c683d247824c9ab7c56b0a162b88e87d6a144e62341c847ad2c9",
+      "seed11592.txt": "10b64e2fa12d28131455663d8ab1d449e7bc586fd3391edbb493c0bc2d62ea86",
+      "seed17.txt": "174867feb438decc7ee4ede20b6329fb1e87267c262190ca348c53fce579ccf0",
+      "seed305.txt": "23e732d20396bab49f7ce9fe0d24c6a92fa021f459895afea6b79133ce60e78e",
+      "seed36.txt": "4eccbd2d9ab570a3312afcdcca0145404231eab77ace0dbe6b3822641ff5844d",
+      "seed5473.txt": "d8c8b484ab4bdb8d07a63a211ae70af626624d6383e427c7359044489bf11d81",
+      "seed646.txt": "19af693009d6bd86e50287a3072168a25ddc14926cad5cd31f30c3e391bac4d5",
+      "fdplus.log": "a3022c23971e155aa6779699c45eba1370d6a7cb62ea9beae4d5ccf12c23c5cd",
+      "fdminus.log": "f18bf3c5594d8a9483469359820bae997d40b4d3e62c8f4231e72110b214d8aa"
+    },
+    "seed_format": "float64 full displacement arrays serialized with %.17g, one value per line, length as in filename; binary128 solves recover stationary branches",
+    "verification": "Rematerialized by canonical library_file_id, cmp archive and all 21 extracted members identical, SHA256 matched, all six text arrays parsed with correct shapes and finite float64."
+  },
+  "results": {
+    "standard": [
+      {
+        "periods": [
+          17,
+          305
+        ],
+        "K": "0.7187661483074479818561711428487378",
+        "mu": 16.031582758580004
+      },
+      {
+        "periods": [
+          36,
+          646
+        ],
+        "K": "0.7187339647342714555320023975423423",
+        "mu": 16.0321354399995
+      },
+      {
+        "periods": [
+          305,
+          5473
+        ],
+        "K": "0.7187360637287186714002622655296812",
+        "mu": 16.030545803922735
+      },
+      {
+        "periods": [
+          646,
+          11592
+        ],
+        "K": "0.7187359964300715274283245566059854",
+        "mu": 16.030501304904256
+      }
+    ],
+    "lens": {
+      "k": "1.26517442486694926322371955389522",
+      "roots": [
+        "-.7616472506899862004975780491583757",
+        "-.7616345915990293830909100203237486"
+      ],
+      "r": 0.13982224722193787,
+      "mu": 16.011131586536578,
+      "fd_relative_errors": [
+        6.05933424288979e-13,
+        1.6444878521847236e-10
+      ],
+      "min_disk": 0.4119938762363191,
+      "min_flight": 0.326893917637256,
+      "max_ray_error": 1.1332941036277674e-33,
+      "states": 1364
+    }
+  },
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 python run_standard.py",
+    "OPENBLAS_NUM_THREADS=1 python seed.py",
+    "for f in quad lens lens_cross audit; do g++ -O2 $f.cpp -lquadmath -o $f; done",
+    "./quad 0.7187661483087268 8 17 144 305",
+    "./quad 0.7187339648474615 17 36 305 646",
+    "./quad 0.7187360413166715 144 305 2584 5473",
+    "./quad 0.7187364940945812 305 646 5473 11592",
+    "./lens 1.264325419549889518094256248903154 1.2652 .00005 72 17 1292 305 -.76023380318748036222867836212986 -.7602215149060228767526219459241879",
+    "./lens_cross 1.265175419549889518094256248903154 -.7616489061845675866747089340092658 -.7616362466535654590060255248865198 72 17 1292 305",
+    "./audit 1.26517442486694926322371955389522 72 17 -.7616472506899862004975780491583757 1292 305 -.7616345915990293830909100203237486",
+    "./lens 1.26517442486694926322371955389522 1.26517443486694926322371955389522 .00000001 72 17 1292 305 -.7616472506899862004975780491583757 -.7616345915990293830909100203237486",
+    "./lens 1.26517442486694926322371955389522 1.26517441486694926322371955389522 .00000001 72 17 1292 305 -.7616472506899862004975780491583757 -.7616345915990293830909100203237486"
+  ],
+  "next": "Optional finite test: higher-period lens q23184 with self-antipodal and physical checks, same-phase quotient crossing646->11592. Do not assume convergence or universal limiting factor."
+}
