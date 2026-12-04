@@ -1,0 +1,66 @@
+{
+  "status": "completed finite crossing diagnostics, not certified critical curve",
+  "source_revision": "ead646b4c622a816e5c00df00f39e1c19533bd19",
+  "script": {
+    "path": "research/scripts/172/cross.py",
+    "sha256": "5632fb6b53fe22730dc38385e217c2e13b76a3c9dfec87b56c6bfe4ef9175d31",
+    "git_blob": "5c30b246939a6f4d4c981e0a8435f43c67d0d4ef"
+  },
+  "dependency": {
+    "path": "research/scripts/168/finite.py",
+    "sha256": "acc6177891ef113f06e3c790cc7a2823ade32deefc5b97a47c26786e37632361"
+  },
+  "parameters": {
+    "m": 4,
+    "K_reference": 0.804725446277794,
+    "linear_coefficient": 1.9877852260708222,
+    "pairs": [
+      [
+        72,
+        1292
+      ],
+      [
+        305,
+        5473
+      ],
+      [
+        1292,
+        23184
+      ]
+    ],
+    "amplitudes": [
+      -0.001,
+      -0.0001,
+      -0.00001,
+      -0.000001,
+      0.000001,
+      0.00001,
+      0.0001,
+      0.001
+    ],
+    "orbit_arithmetic": "float64",
+    "monodromy": "longdouble accumulation of float64 trigonometric values",
+    "continuation_max_step": 0.0001
+  },
+  "files": [
+    {
+      "name": "results.json",
+      "bytes": 13692,
+      "sha256": "213fa5d56ec872e2cdb7c4781261a375054d91f12d552fb0502ad6aabde93a99",
+      "file_id": "file_0000000011d881f4a8d9e0d0ba72dd8f",
+      "library_file_id": "libfile_08880a36dea08191bea37b4e105fc8fc",
+      "library_path": "/Klin-172-crossing-results.json"
+    },
+    {
+      "name": "cross.log",
+      "bytes": 11815,
+      "sha256": "97cc74b9032212ab1bfa86b7dede9c4103929ae2ab5dfda5b17654cda5431de1",
+      "file_id": "file_000000006fe081f489beebbe80683cda",
+      "library_file_id": "libfile_0cc4105da308819189a5a00606593609",
+      "library_path": "/Klin-172-crossing.log"
+    }
+  ],
+  "verification": "Both files rematerialized by canonical library_file_id, cmp against originals, JSON parsed, 24 unique (q,a) rows; no long-lived coefficient arrays needed for this completed short deterministic test.",
+  "command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=<repo>/research/scripts/168 python <repo>/research/scripts/172/cross.py > cross.log",
+  "next": "Pause numerical refinement; consider cross-family finite critical-surface continuation or analytic second derivatives only if needed."
+}
