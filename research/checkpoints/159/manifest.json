@@ -236,17 +236,31 @@
       "library_path": "/Klin-159-batch003-rows01-08.json.gz",
       "file_id": "file_0000000064f081f4ac97d876acf2b3b0",
       "library_file_id": "libfile_775be2f122ac8191901da294495ffc45"
+    },
+    {
+      "name": "batch004-rows09-20.json.gz",
+      "bytes": 91653,
+      "sha256": "4946e2177d110ed696776dbec1c14d0a2c8b2f4e172798295a226c3a6e970c93",
+      "format": "gzip compressed JSON object mapping filenames to verbatim stdout",
+      "row_range": [
+        9,
+        20
+      ],
+      "node_count": 318,
+      "library_path": "/Klin-159-batch004-rows09-20.json.gz",
+      "file_id": "file_00000000f4a4821080b771c8a46f6760",
+      "library_file_id": "libfile_36dde84fb70c81918d497712066b9455"
     }
   ],
-  "completed_nodes": 333,
+  "completed_nodes": 651,
   "total_nodes": 861,
   "next": {
-    "i": 9,
+    "i": 21,
     "j": 0
   },
   "build": "g++ -O2 research/scripts/141/lens_seed.cpp -lquadmath -o lens_seed",
   "command": "./lens_seed 3 40 1.05 109 33 2 -.89860644263487324754 33 10 2 -.88824537176938580150 0 0 0 2",
   "restore": "Read local copies if present, otherwise batch000.txt from GitHub and the immutable file_id snapshots via Library materialize. Verify SHA-256, parse and merge unique triangular ROW indices; require all 861 before interpolation, no unresolved FAIL. Use one META header. Continue at next node. For .json.gz batches use gzip.decompress then json.loads; each value is original stdout. Retain FAIL records for audit but require a successful unique ROW for every failure index before interpolation.",
-  "acceptance": "666 endpoint shoots completed on 333 distinct nodes, all failures in initial scans resolved using documented 141 seeds; min disk .08989886743883807, min flight .07049525107354071. Archive rematerialized, SHA-256 and decompressed contents verified against originals. No complete interpolation or cycle.",
+  "acceptance": "1302 endpoint shoots on 651 distinct nodes; three historical failures resolved, no additional failures; min disk .08985018897942272, min flight .07047329796418678. All Library archives rematerialized, verified against originals. No complete interpolation or cycle.",
   "compiler": "g++ Debian 14.2.0-19, existing executable from 159"
 }
