@@ -1,0 +1,13 @@
+% Subsample (every tenth row) of research/scripts/182/results.json, columns s, k, trace_uncompensated, trace_compensated.
+% Blue polyline connects actual sample values, not an additional fitted model.
+\begin{tikzpicture}[x=9.6cm,y=1.45cm,>=Stealth]
+ \draw[gray!35,thin] (0,-2)--(1,-2);
+ \draw[->,thin] (0,-2.58)--(0,-.72) node[above] {$\operatorname{tr}\mathrm DF(0)$};
+ \draw[->,thin] (0,-2.58)--(1.045,-2.58) node[right] {$s$};
+ \foreach \t in {-2,-1}{\draw (0,\t)--++(-.009,0) node[left] {$\t$};}
+ \foreach \s in {0,.5,1}{\draw (\s,-2.58)--++(0,-.045) node[below] {$\s$};}
+ \draw[blue!65!black,line width=.95pt] plot[mark=*,mark size=1pt] coordinates {(0,-1) (.1,-1.4462916111791453) (.2,-1.833491502877019) (.3,-2.135267447019146) (.4,-2.3317447328348724) (.5,-2.4095061668573674) (.6,-2.3615920729236284) (.7,-2.1875002921744695) (.8,-1.893186183054533) (.9,-1.491062621312281) (1,-1)};
+ \draw[orange!70!black,densely dashed,line width=.95pt] (0,-1)--(1,-1);
+ \node[font=\small,anchor=south] at (.5,-.99) {З компенсацією};
+ \node[font=\small] at (.5,-1.73) {Без компенсації};
+\end{tikzpicture}
