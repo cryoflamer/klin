@@ -1,0 +1,64 @@
+{
+  "status": "canonical area and local trapped-set asymptotic, symbolic and high-precision field check",
+  "source_revision": "169f95d322ae8e772e3606c1bdf1328a4390af50",
+  "files": {
+    "research/scripts/191/verify.py": {
+      "bytes": 3402,
+      "sha256": "667dc446656df1b5fff87ae636196da5915f056bab220563427cd4017db4d686",
+      "git_blob": "b95de5e3e8863f0bbb41ea87affa737a24b5b56e"
+    },
+    "research/scripts/191/verify.txt": {
+      "bytes": 964,
+      "sha256": "0c6a624cba7fe399be64b798e746f1b38a3b11797ea2f1dd8732dd295af68480",
+      "git_blob": "80cdcd2749414bf7232bfebe18adccc41acd7bd5"
+    },
+    "research/scripts/191/results.json": {
+      "bytes": 11745,
+      "sha256": "1bca52eb46b0e8a1d78aeca68758513f32b68d46173f1d0b87eab45aca97cb34",
+      "git_blob": "0cb3058c0987d46a8d0c94cfc22336bde8b2882e"
+    }
+  },
+  "format": "UTF-8 source, stdout, JSON decimal strings",
+  "parameters": {
+    "rays": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "lambda": [
+      ".01",
+      ".003",
+      ".001",
+      ".0003"
+    ],
+    "precision": 70,
+    "samples": [
+      [
+        ".25",
+        ".4"
+      ],
+      [
+        ".8",
+        "-.7"
+      ],
+      [
+        "1.2",
+        ".3"
+      ]
+    ]
+  },
+  "dependencies": [
+    "Python3.13.5",
+    "SymPy1.14.0",
+    "mpmath1.3.0"
+  ],
+  "commands": [
+    "cd research/scripts/191; python verify.py"
+  ],
+  "next": "Optional fixed-detuning Birkhoff twist or finite-detuning invariant curve computation."
+}

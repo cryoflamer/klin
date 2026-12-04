@@ -1,0 +1,15 @@
+linear detuning and canonical Hamiltonian: PASS
+a,b,lambda,max scaled field error 1.0 1.0 0.01 0.0356939859317
+a,b,lambda,max scaled field error 1.0 1.0 0.003 0.0107965709415
+a,b,lambda,max scaled field error 1.0 1.0 0.001 0.0036074211475
+a,b,lambda,max scaled field error 1.0 1.0 0.0003 0.00108313028954
+a,b,lambda,max scaled field error 1.0 2.0 0.01 0.0494587533087
+a,b,lambda,max scaled field error 1.0 2.0 0.003 0.0151750038855
+a,b,lambda,max scaled field error 1.0 2.0 0.001 0.00509119867718
+a,b,lambda,max scaled field error 1.0 2.0 0.0003 0.00153083379591
+area coefficient 3.88694617405316542546291100716 action coefficient 0.618626697132691846039314096874 normalized area coefficient 2.54403929902813792850484492347
+energy,period,area 0.1 3.2248826974404 0.31824169219826
+energy,period,area 0.5 3.7081493546027 1.694426169588
+energy,period,area 0.9 5.1561842266963 3.387862085477
+energy,period,area 0.99 7.3912747259797 3.9161486855813
+3.13.5 1.14.0 1.3.0
