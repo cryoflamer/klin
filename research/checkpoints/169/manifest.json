@@ -1,0 +1,54 @@
+{
+  "status": "independent float64 standard m4 seed reconstructed; not optimized",
+  "source_revision": "b147c2c65d967143bcd14fca0eb249f92b34c4d9",
+  "source": "research/scripts/169/sample.py",
+  "script_sha256": "1faa6011b71ef9748a6ab54ac634fac3686099c0ad3dce7797ba99aae7e9968a",
+  "dependencies": {
+    "finite": "research/scripts/168/finite.py",
+    "cycle": "relevant definitions from 138 as local 165; SHA256 59c3cd664eb7894f308351d721df72cc24e13917a1362b2d4cd2b797c56dc98c",
+    "iterate": "relevant definitions from 138 as local 165; SHA256 9df6e1c34b38f220a016ee8f650ed3f83ab63d853cb7f383b11ea39bd9248902"
+  },
+  "parameters": {
+    "m": 4,
+    "K": 0.804725446277794,
+    "q": 305,
+    "q_previous": 72,
+    "n": 48,
+    "R": 0.95,
+    "sign": 1,
+    "arithmetic": "float64 difference equation relative to converged orbit"
+  },
+  "file": {
+    "name": "seed48.npz",
+    "bytes": 232086,
+    "sha256": "21542c847df25bf31d8851612981dc3b62fb529348137506b07f15b6ce5bba2d",
+    "file_id": "file_000000001084821082b736773a6bae1b",
+    "library_file_id": "libfile_17e9448480dc8191a533dff75c1bb87e",
+    "library_path": "/Klin-169-standard-seed48.npz",
+    "arrays": {
+      "c": [
+        4802
+      ],
+      "raw": [
+        2,
+        49,
+        49,
+        6
+      ],
+      "chart": [
+        3
+      ],
+      "orbit_long": [
+        305
+      ],
+      "orbit_short": [
+        72
+      ],
+      "sign": [],
+      "R": []
+    }
+  },
+  "verification": "All 4802 solves completed; difference residual <=1.9949319973733282e-17, min LDL .5339829098816016, negative sampled twist. Actual snapshot rematerialized, cmp SHA256, finite array types and shapes verified. Raw array is axis-balanced jet samples, not original unbalanced actions.",
+  "command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=<138>:<168> python /path/to/169/sample.py 48",
+  "next": "compute two-cycle derivative and refine if needed; compare with 129/130, then test geometric commutator embedding"
+}
