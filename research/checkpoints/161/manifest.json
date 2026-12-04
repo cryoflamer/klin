@@ -1,0 +1,50 @@
+{
+  "status": "reconstructed autonomous step1, not refined cycle",
+  "source_revision": "6c2abebdafc7f8d494d76509b309b65a328da1b0",
+  "source": "research/scripts/161/restore_step.py",
+  "source_blob": "1660995911f7bb1d5e0f6169927be60c71e57c64",
+  "dependencies": [
+    "research/scripts/138/cycle.py",
+    "research/scripts/138/iterate.py"
+  ],
+  "environment": "Python3.13.5 NumPy2.3.5 SciPy1.17.0 Numba0.65.1; local relevant definitions of 138",
+  "input": "research/checkpoints/159/manifest.json coefficients",
+  "files": [
+    {
+      "name": "bronze40_step1.npz",
+      "file_id": "file_000000001cfc8210848117586748acb3",
+      "library_file_id": "libfile_0000ab53c3e481918fcc8ed15e3597fa",
+      "library_path": "/Klin-161-bronze40_step1.npz",
+      "input_sha256": "9a24cbd117930e4492f1a60ea87d2c2cb8d375541cdb70add11964c44321a7fb",
+      "sha256": "195f31cdc3c39e3270ec98bb67bb9db1ab81f9af5415750a26037e95d3a47cf6",
+      "bytes": 27642,
+      "shape": [
+        3362
+      ],
+      "dtype": "float64",
+      "norm": 3.347074537738655,
+      "sign": -1,
+      "R": 1.05,
+      "n": 40,
+      "area": 0.040963781753779765,
+      "residue": 0.1982785683010635,
+      "asym": [
+        1.667523008563876e-8,
+        1.5987211554602254e-14
+      ],
+      "extent": 0.9142002820102174,
+      "max_force": 1.9873547252302615e-12,
+      "anchor": [
+        0,
+        0.24207707733304695,
+        -0.5711420487858957,
+        -0.2420770579092583,
+        0
+      ],
+      "diagonal_force": -2.2879109051743285e-8
+    }
+  ],
+  "verification": "Library snapshot rematerialized and byte-compared, loaded with allow_pickle=False, finite coefficients, correct sign and radius",
+  "command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/scripts/138 python research/scripts/161/restore_step.py bronze40_initial.npz bronze40_step1.npz",
+  "next": "restore step2 from step1; then pad/refine n48"
+}
