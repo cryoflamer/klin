@@ -1,0 +1,37 @@
+% R=1, p=.12, q=.32, A(q)=1.2q, B(p)=1.1p.
+% r=p*Jv-sqrt(1-p^2)*v, v=(-cos q,-sin q).
+% First ray hit on diameter a=r-r_x*v/v_x. Reflect v1=(-v_x,v_y).
+% b=a+(0,ell_d(v1_y)). c=b+T*v1, T=-b.v1+sqrt((b.v1)^2+1-|b|^2).
+% v2=v1-2*(v1.c)*c; t2=v2.Jc. d=Rot(ell_a(t2))*c, v3=Rot(ell_a(t2))*v2.
+% Float64 independent check: p'=Jv3.d=.264, q'=atan2(-v3_y,-v3_x)=-.0296.
+% All endpoints on correct boundary components; no earlier arc intersection; inward outgoing velocities.
+\begin{tikzpicture}[x=3.1cm,y=3.1cm,>=Stealth,
+ wall/.style={black,line width=.85pt},
+ orbit/.style={blue!65!black,line width=.95pt,postaction={decorate},decoration={markings,mark=at position .54 with {\arrow{Stealth}}}},
+ bshift/.style={orange!70!black,line width=1.4pt,->},
+ vel/.style={gray!80!black,densely dashed,->,line width=.45pt}]
+ \coordinate (S) at (.980124130,.198385220);
+ \coordinate (A) at (0,-.126417533);
+ \coordinate (B) at (0,.278118573);
+ \coordinate (C) at (.998604660,-.052808430);
+ \coordinate (D) at (.956286910,-.292430060);
+ \draw[wall] (0,-1)--(0,1) arc[start angle=90,end angle=-90,radius=3.1cm];
+ \draw[gray,densely dashed,line width=.35pt] (0,0)--(.7071,.7071) node[midway,above left] {$R$};
+ \fill (0,0) circle (1pt) node[left=2pt] {$O$};
+ \draw[orbit] (S)--(A);
+ \draw[orbit] (B)--(C);
+ \draw[bshift] (A)--(B) node[midway,left=15pt] {$\ell_{\rm d}$};
+ \draw[bshift] (C) arc[start angle=-3.0271083357,end angle=-17.0034961821,radius=3.1cm] node[midway,right=3pt] {$\ell_{\rm a}$};
+ \draw[vel] (C)--++(-.195424,-.042539);
+ \draw[vel] (D)--++(-.199912,.005919);
+ \foreach \P/\L/\pos in {S/P_0/above right,A/P_1/below left,B/P_1^+/above left,C/P_2/right,D/P_2^+/below right}{\fill (\P) circle (1.2pt) node[\pos] {$\L$};}
+ \begin{scope}[shift={(1.48,.66)}]
+  \node[anchor=west,font=\small\bfseries] at (0,0) {Факторизація карти};
+  \node[draw=black!45,rounded corners=2pt,anchor=west,minimum width=3.8cm,minimum height=.68cm] (s0) at (0,-.29) {$(p,q)$};
+  \node[draw=black!45,rounded corners=2pt,anchor=west,minimum width=3.8cm,minimum height=.68cm] (s1) at (0,-.66) {$(A(q)-p,q)$};
+  \node[draw=black!45,rounded corners=2pt,anchor=west,minimum width=3.8cm,minimum height=.68cm] (s2) at (0,-1.03) {$(p',B(p')-q)$};
+  \draw[->,thin] (s0)--(s1) node[midway,right] {$I_A$};
+  \draw[->,thin] (s1)--(s2) node[midway,right] {$I_B$};
+  \node[anchor=west,font=\small] at (0,-1.34) {$(p',q')=T_{A,B}(p,q)$};
+ \end{scope}
+\end{tikzpicture}
