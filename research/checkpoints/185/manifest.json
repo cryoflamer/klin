@@ -1,0 +1,49 @@
+{
+  "status": "analytic weighted-jet result, IFT branch and exact leading trace defect; independent numerical check",
+  "source_revision": "87304decee23d34d6681a991ba60feb485c04abf",
+  "files": {
+    "research/scripts/185/derive.py": {
+      "bytes": 2794,
+      "sha256": "a5e7df37be991f17377f2cc7b9e2a7d19f8516e6708aebd98ec7029b70f07466",
+      "git_blob": "22c857539a28bf90716e8bdf09d134f8af5a3d67"
+    },
+    "research/scripts/185/derive.txt": {
+      "bytes": 1041,
+      "sha256": "dce486cc8eda4e42196630eec65187b0ad59c1027c5ab3ad61b919aa1d177c9e",
+      "git_blob": "bd71bb9d7af772dd95f2e2cdb587bfc70d2f61c1"
+    },
+    "research/scripts/185/check.py": {
+      "bytes": 1253,
+      "sha256": "1a5d8ecfee52b0a42cb0d98460e41686ddbe90e42a168a933085150f51dd1903",
+      "git_blob": "144de14d0b4d12f4fa8d6f7cf2935502201f3a1e"
+    },
+    "research/scripts/185/check.txt": {
+      "bytes": 2204,
+      "sha256": "5b57e466553f20798ea782f32898b0bb8c8ef4f9aad00135ad91d9bc46c92ef3",
+      "git_blob": "3c449c0699e93534a711ce4aa8bb29df583956ad"
+    }
+  },
+  "format": "UTF-8 source and stdout, exact symbolic algebra, 3 records with 60-significant-digit decimal strings",
+  "commands": [
+    "cd research/scripts/185; python derive.py",
+    "cd research/scripts/185; python check.py"
+  ],
+  "parameters": {
+    "radii": [
+      1,
+      1
+    ],
+    "D0": "sqrt(3)/2",
+    "amplitudes": [
+      ".001",
+      ".0001",
+      ".00001"
+    ],
+    "precision": 100,
+    "unequal_control": [
+      1,
+      2
+    ]
+  },
+  "next": "Optional radius-ratio unfolding; current requested analytic result complete."
+}
