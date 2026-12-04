@@ -1,0 +1,30 @@
+{
+  "status": "completed compensated central resonance bridge",
+  "source_revision": "a505972d76c67a2b890b76c420dff7b25c0ad5ae",
+  "files": {
+    "research/scripts/182/bridge.py": {
+      "bytes": 4877,
+      "sha256": "b2f20863e45dccffcd2ac7a1ffff4f2dd8062f1f63481283947f7905708746a3",
+      "git_blob": "7f43b85b86189dbc74b0080f1fe3c6c126e3a2d0"
+    },
+    "research/scripts/182/results.json": {
+      "bytes": 11136,
+      "sha256": "8d486ed7c075bd66c92e695b15e2e9f7c470eb774e20fcf0acc1058c856c3592",
+      "git_blob": "3d1d918820f15cf9d019ff36bb659941b16b0bae"
+    }
+  },
+  "format": "UTF-8 Python and JSON round-trip float64, rows 101x4",
+  "command": "cd research/scripts/182; OPENBLAS_NUM_THREADS=1 python bridge.py",
+  "parameters": {
+    "alpha_deg": 40,
+    "beta_deg": 73.13282109358559,
+    "radii": [
+      1,
+      1
+    ],
+    "D": 0.8660254037844386,
+    "target_trace": -1,
+    "grid": 101
+  },
+  "next": "optional detuned noncentral period-three orbit continuation, then decide whether critical study justified"
+}

@@ -1,0 +1,21 @@
+# 182. Exact resonant functional bridge between a tilted wedge and a crescent
+
+2026-12-04. PROVEN analytic compensation and local symplectic bridge, conditional on regular endpoint branches; NUMERICAL endpoint physical audit. Continuation of 181. No claim of physical intermediate geometry or nonlinear resonance preservation.
+
+## Centered collision maps
+
+Choose wedge alpha=40 degrees, beta solving tr(M2 M1)=-1 on [65,80] degrees; beta=73.13282109358559 degrees. In 66/67 variables, incoming centers before first and second collisions are (u*,P*),(-u*,P*), u*=.6406083993111935, P*=-.11083949734345122. Set B_i=cot(2 eta_i), C_i as 66, b0_i=4 C_i u*²; Q_i=+u*,-u*, sigma_i=-1,+1. Centered kick G_Wi(x)=-B_i(2 Q_i x+x²), drift H_Wi(z)=sigma_i(sqrt((b0_i+z)/C_i)-2u*). Output kick is G_Wi(-x), since original kick even.
+
+Crescent: equal radii R=1, centers c1=-D/2,c2=D/2 on x axis, D=sqrt(3)/2, region disk1 minus disk2. Incoming directions theta=pi,0, outgoing 0,pi, P=-n dot r=0. With 181 Q=theta-pi/2, centered G_Ci(x)=-(D/2) sin x, H_Ci(z)=(-2,+2)_i arcsin z. Constants and angle half turns are removed by centering each section. These are separate local charts for the two incoming/outgoing central states; no global identification of trajectories. Dimensionless canonical coordinates used at both ends (physical action scales may differ).
+
+Define G_i(x;s,k)=k[(1-s)G_Wi(x)+s G_Ci(x)] and H_i(z;s)=(1-s)H_Wi(z)+s H_Ci(z), 0<=s<=1. For input (x,y), z=y+G_i(x), X=x+H_i(z), Y=z-G_i(-X). Each centered step is three canonical shears, so determinant one exactly. Both steps fix origin, representing the original central two-collision cycle. Analytic on a common sufficiently small neighborhood, since H_W regular at b0_i>0, H_C regular at z=0, and k bounded continuous; compactness in s and continuity of the composed maps ensure common local domain. This does not ensure global domains or higher orbits.
+
+## Exact compensation
+
+Let g_i=G_i'(0;s,1), h_i=H_i'(0;s). The centered linear map M_i=[[1+k g_i h_i,h_i],[2k g_i+k² g_i² h_i,1+k g_i h_i]]. Multiplication gives tr(M2 M1)=2+2 k G H+k² G² A, where G=g1+g2, H=h1+h2, A=h1 h2. For target tr=-1, solve A T²+2 H T+3=0, T=k G. Both g_i<0, h1<0<h2 at both ends and therefore along linear interpolation; G<0,A<0. Unique negative T=(-H+sqrt(H²-3A))/A, gives positive k=T/G. Thus a smooth compensating k(s) preserves the exact linear 1:3 resonance of the two-collision map. At endpoints k=1 in exact arithmetic for exact selected beta. This is not a nonlinear period-three orbit, nor a proof of nonlinear stability. Physical two-collision orbit remains central in local charts. Orientation of the elliptic rotation cannot change without reaching trace +/-2 along this path.
+
+## Actual numerical audit
+
+Python3.13.5 NumPy2.3.5 SciPy1.17.0 float64. Script bridge.py; deterministic 101 s grid, independent central-difference Jacobian step1e-6, endpoint 11x11 grid in [-.005,.005]^2. Uncompensated trace min -2.4104290526350702 (sampled), k min .8199688311916928; compensated max |tr+1|=1.3322676295501878e-15, max determinant error1.1102230246251565e-15, max component Jacobian FD error5.467293284766583e-12. Endpoint audit reconstructs physical outgoing ray from second boundary, chooses first positive admissible ballistic/circle intersection and specular reflection, compares with centered map. All 242 collisions per endpoint follow intended alternation, wedge max coordinate error7.585078398708589e-16 and min time .5591045034819996, crescent max1.124100812432971e-15 and min flight .865992927623177. No interval certification or noncentral orbit continuation in this checkpoint. Intermediate maps not established as geometrical billiards; need separate first-hit domains for global branches and self-returns. No manuscript or definitions changes.
+
+Reproduce: cd research/scripts/182; OPENBLAS_NUM_THREADS=1 python bridge.py. results.json contains actual all 101 rows (s,k,uncompensated trace,compensated trace), endpoint parameters and diagnostics. No random inputs or expensive state. Source and result Git blobs verified against actual local hashes. Next optional finite step: try isolated period-three orbit with small detuning, retain endpoint physical audit; do not equate linear resonance to nonlinear equivalence.
