@@ -15,6 +15,11 @@
       "path": "orbit.json",
       "size": 1194,
       "sha256": "94b978fc9a6bbed883a088e1111fed61f143b2f9c91f4a81142306cda2dc1be9"
+    },
+    {
+      "path": "scan-negative.log",
+      "size": 212,
+      "sha256": "6abe914bae184800f5fc231d640c397704deb3c76f138d446da018158ead4440"
     }
   ],
   "dependencies": [
@@ -24,5 +29,5 @@
     }
   ],
   "restore_command": "python research/tracks/functional-codes/scripts/CODE-020/restore.py research/tracks/functional-codes/checkpoints/CODE-020/orbit.json",
-  "next": "Scan nu=1/2 on both unstable signs; preserve actual brackets before refinement."
+  "next": "Negative sign completed, zero candidates. Scan positive sign using same parameters and preserve brackets before refinement."
 }
