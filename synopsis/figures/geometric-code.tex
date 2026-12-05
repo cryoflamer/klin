@@ -1,8 +1,8 @@
-% Exact geometric comparison: golden wedge alpha=atan(sqrt(phi)), D/R=1.
+% Exact geometric comparison: golden wedge alpha=acos((1-sqrt(5))/2)/2, D/R=1.
 % The panel scales differ; only boundaries and circle centres are shown.
 \begin{tikzpicture}[>=Stealth,x=1cm,y=1cm]
 \begin{scope}[shift={(-3.4,0)}]
- \pgfmathsetmacro{\alphaG}{atan(sqrt((1+sqrt(5))/2))}
+ \pgfmathsetmacro{\alphaG}{acos((1-sqrt(5))/2)/2}
  \draw[black,line width=.85pt] ({-1.85/tan(\alphaG)},1.85)--(0,0)--({1.85/tan(\alphaG)},1.85);
  \draw[gray,densely dashed,line width=.35pt] (0,0)--(0,1.95);
  \node[above,font=\small\bfseries] at (0,2.32) {Золотий клин};
