@@ -1,0 +1,23 @@
+name: Research integrity
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - 'research/tools/**'
+      - '.github/workflows/research-integrity.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Unit tests
+        run: python3 -m unittest discover -s research/tools -v
+      - name: Archive validation
+        run: python3 research/tools/researchctl.py validate
