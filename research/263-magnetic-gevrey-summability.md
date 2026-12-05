@@ -1,0 +1,38 @@
+# 263. Gevrey-1/4 summability of the complex magnetic separatrix and Borel diagnostics
+
+2026-12-05. PROVEN application of López-Hernanz's Briot–Bouquet summability theorem to the critical golden magnetic return; 4-summability with at most eight exceptional directions, and reduction of gluing to two ray classes. NUMERICAL graph through degree 128 and Borel–Padé diagnostics; no stable singularity resolved. OPEN convergence/divergence, nonzero Stokes data, full CHM convergence. Continuation 257,259. Parallel research occupied numbers 260–262; latest free number selected on actual HEAD. No manuscript, issue or old checkpoint changes. No priority claim.
+
+## 1. Rigorous summability
+
+Exact F of 257, T=F^4. Blow up y=x(i+z). The lifted map has x'=x+x^5[-i/2+O(z,x)], z'=z+x^4[3i z+O(z²,x)]. The substitution difference T^*-id raises x-adic order by at least 4, including on functions of z. Thus log T is divisible by x^4, and after division its linear terms are (-i/2)x partial_x+(beta x+3i z) partial_z. Higher differences cannot change those terms. This is Briot–Bouquet type, k=4 and mu/lambda=-6 not positive rational. The unique BB formal curve is precisely g(x)/x-i by 257. Subtract sufficiently many polynomial terms so its first order m>=2, and normalize x=delta X, delta^4=-2i, giving longitudinal coefficient -1 and transverse alpha=-6, m>1+Re alpha.
+
+Apply L. López-Hernanz, Summable formal invariant curves of diffeomorphisms, Ergodic Theory and Dynamical Systems 32(1) (2012), 211–221, DOI 10.1017/S0143385710000805. Metadata verified at https://doi.org/10.1017/S0143385710000805 ; author manuscript dated 2010-04-28 read in full relevant sections at https://www.researchgate.net/publication/231778621_Summable_formal_invariant_curves_of_diffeomorphisms , Definition 2.1, normalized coordinates of section 4, Theorem 5.1, Corollary 5.2, Lemma 5.4. Publisher full text paywalled; no claim of examining final typeset proof or storing PDF. The theorem for BB type (not the introductory isolated-fixed-point theorem) applies even with the exceptional fixed divisor x=0. The formal graph is 1/k-Gevrey and k-summable outside possible exceptional directions X^4 in ±i R_+. Back in x, x^4 is real nonzero on these rays: arg x=j*pi/4, j=0..7. Multiplication by x and addition of ix preserve these properties. Hence |g_n|<=C A^n Gamma(1+n/4), constants C,A>0, and canonical 4-sums give the strong sectorial parabolic curves of T or its inverse. At most eight exceptional rays; convergence is not excluded; exact lower Gevrey order and actual Stokes jumps not proved. Conjugate branch follows by reality.
+
+## 2. Two gluing classes
+
+F preserves the unique formal graph and longitudinal multiplier is -i. Since F commutes with T, it maps strong sectorial curves to the corresponding curves on rotated sectors by uniqueness with the prescribed asymptotics (equivalently analytic substitution preserves summability). Thus gluing of adjacent canonical graphs across a ray implies gluing across its rotation by -pi/2 and conversely. Eight possible exceptional rays form two orbits, even and odd j. It suffices to check identities across one ray of each class, e.g. arg x=pi/2 and pi/4. If both hold as germs, all eight hold and the sums cover a punctured disk, bounded by common asymptotics; removable singularity yields convergence. Conversely convergence implies all jumps vanish. A single sample or finite-horizon equality is not such an identity. No formula or value of actual Stokes constants; this is an exact vanishing criterion.
+
+## 3. One-dimensional recursion and verification
+
+For graph y=g(x)=ix+..., one-step residual F_2(x,g)-g(F_1(x,g)) responds to a new g_n at degree n by i-(-i)^n. It vanishes only for n=3 mod 4. In those degrees use the T residual at degree n+4 with coefficient i(n+5)/2 of 257. Symmetry gives real even and imaginary odd coefficients, g_2=0. Use physical x=t/8, y=G(t)/8 so G_n=g_n/8^(n-1); response for scaled resonant equation is i(n+5)/(2*8^4). Exact radical evaluated in truncated one-variable series using c=s/2-3/4+1/(32s), k=(s+1/4)sqrt(2s-(s+1/4)^2/2)/s. All first 11 coefficients match exact 257.
+
+Numerical arithmetic: represent components by integer times 2^-P, signed packed integer convolution, fixed-point truncation each operation, reciprocal and sqrt via recurrence. Tested integer convolution vs naive convolution with seeded inputs of length 2,5,20,64. In T residual set degree 0..4 to known exact identity values. Machine float and extended precision produced spurious dramatic growth (numerical artifact), so repeated at P=256,N=64, and P=384 and 512,N=128. Actual scripts /tmp/klin260fixed.py, /tmp/klin260verify.py; 384-bit run 36s, 512-bit 57s. For P=512 maximum scaled F residual through degree 128 is 1.45e-116 and T residual through 132 is 1.18e-114; for P=384 F residual 2.10e-77. Max relative discrepancy on nonzero coefficients between 384 and 512 is 7.8994430669e-14 at n=128. Empirical precision cross-check, not certified error enclosure or exact rational data. The independent F and T residual checks cover all degrees, not only chosen recurrence equations. No expensive new physical orbit experiment.
+
+## 4. Borel diagnostics
+
+B4 g(zeta)=sum g_n zeta^n/Gamma(1+n/4). For x=i t let h_n=i^n g_n real. Decompose into four ordinary series b_r(w)=sum_(j>=0) h_(4j+r) w^j/Gamma(1+j+r/4), r=0..3. Then B4[g(i t)](zeta)=sum_r zeta^r b_r(zeta^4). Leading exponential scale of 259 motivates inspection w=±pi, not proof of locations/existence. Summability guarantees continuation in nonexceptional directions, not nonzero jumps; convergent g gives entire B4.
+
+n | raw |g_n|^(1/n) | normalized (|g_n|/Gamma(1+n/4))^(1/n)
+16 | 2.09871419892 | 1.72064033026
+32 | 2.35067895473 | 1.68760499759
+64 | 2.49078748202 | 1.54241767490
+80 | 2.49541498255 | 1.46999622871
+96 | 2.53680721876 | 1.43366202182
+112 | 2.58074716352 | 1.40764843345
+128 | 2.60034626914 | 1.37502657519
+
+At n=128 log10 |g_n|=53.123991507003. Normalized roots still decrease at these sampled orders; no stable factorial asymptotic scale isolated. Does not prove convergence, nor exclude eventual factorial growth. Diagonal Pade of all b_r at d=8,10,12,14,15 using mpmath 100 decimal digits, roots via numpy double precision companion matrix. In r=0 nearest pole to +pi moves .212171,.268907,.325937,.391052,1.763763; small negative real poles at d=8,10 almost cancel with numerator roots. In r=1 corresponding sequence .219360,.271850,.324132,.379881,.532746; r=2,3 complex poles also drift. No robust resolved pole near ±pi; complex Pade poles not certified singularities. Actual /tmp/klin260analysis.py executed. No measured Stokes amplitude.
+
+## 5. Reproduction and checkpoint
+
+Full P=512 coefficient array through n=128 preserved losslessly in checkpoint (finite numerical integers, not exact rational graph coefficients). 129 signed 65-byte big-endian integers, real part at even index and imaginary part at odd index; multiply by 2^-512*8^(n-1) and by i on odd indices for physical g_n. zlib then base64. Local raw SHA256 verified; exact encoded local Git blob SHA matched remote create_blob, readback verified below. Lower-precision run can be reproduced from scratch and is summarized above. Portable copies of executed scripts (path changes and reporting only, not separately rerun after copy). Run python research/scripts/263-magnetic-graph-fixed.py 128 512 (or 384), and python research/scripts/263-magnetic-borel.py (decode/checksum and diagnostics). Next: exploit 4-summability and two gluing classes for controlled Borel continuation or validated remainder bounds, not endless Padé fitting. Graph summability is not a theorem for full CHM conjugacy.

@@ -1,0 +1,28 @@
+{
+  "status": "accepted numerical coefficient array; no certified error enclosure",
+  "source_parent": "8fa480dbe342e8e5913161b6b12799b5e44b2c05",
+  "code_blob": "109f65d5b4414c4bd8206b1f1c201ad59aa3930e",
+  "parameters": {
+    "degree": 128,
+    "fractional_bits": 512,
+    "scale": "1/8",
+    "R": 1,
+    "wall_distance": 1,
+    "rho": "sqrt(3)/2",
+    "branch": "y=ix+..."
+  },
+  "files": [
+    {
+      "name": "graph-128-512.b64",
+      "bytes": 6877,
+      "sha256": "653486c63a7b04c4cbf70fb4057ba27093a2f291c882488e2191e83188dcc9d5",
+      "git_blob": "11d3a9e971cb37ae1fecdeaf7b1c21f95e2d1e59",
+      "decoded_bytes": 8385,
+      "decoded_sha256": "6c391de11e3d22320d17069577d40416384f50b2d1daf8d8b4b0e7760a00f2ab"
+    }
+  ],
+  "format": "base64(zlib(129 signed big-endian 65-byte integers)); n=0..128; real component even, imaginary odd; G_n=int/2^512, physical g_n=8^(n-1) G_n.",
+  "restore": "python research/scripts/263-magnetic-borel.py",
+  "reproduce": "python research/scripts/263-magnetic-graph-fixed.py 128 512",
+  "next": "controlled Borel continuation / two gluing classes; no resolved Stokes data"
+}
