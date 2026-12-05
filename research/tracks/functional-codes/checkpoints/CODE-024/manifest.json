@@ -1,0 +1,53 @@
+{
+  "id": "CODE-024",
+  "status": "accepted finite numerical inverse; infinite and physical realization open",
+  "format": "base64(gzip(UTF-8 JSON)); exact mpmath tuples as integer arrays",
+  "source_revision": "2837f71c31e4172492ff42d276fef7f09136bca0",
+  "parameters": {
+    "K": "1.1813714997082354",
+    "n": [
+      17,
+      72
+    ],
+    "extra": [
+      0,
+      2
+    ],
+    "dps": 65,
+    "target_ratios": [
+      "1",
+      "1.01"
+    ],
+    "family": "q+a*q^2/2+e*a^2*q^3"
+  },
+  "dependencies": [
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-024/c24.py",
+      "blob": "f7d3cdfe0b7376db90c2f0271902b191d2669fe6"
+    },
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-023/c23.py",
+      "blob": "c762a59731d25d4a9ebb9f9e1e9b1bf12de321a5"
+    },
+    {
+      "path": "research/tracks/functional-codes/checkpoints/CODE-023/state.json.gz.b64",
+      "blob": "723fb45e6bea01bf41646b40fa521d9ab0174e64"
+    },
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-024/restore.py",
+      "blob": "046523553deebe70434dd927b4d50c5dda04fdb3"
+    }
+  ],
+  "files": [
+    {
+      "path": "final.json.gz.b64",
+      "size": 3993,
+      "sha256": "87df142e31dd7209e41856af3d84e2a4004a84a551282cbe22d1e5178a2ddedd",
+      "decoded_size": 8288,
+      "decoded_sha256": "36eb99377299c2ef6086abca77165cae0dcdb6216ab15c545350816c0859ea07",
+      "blob": "4324cc022400aa7e1ceea4de3cd18f202453e4da"
+    }
+  ],
+  "restore_command": "python research/tracks/functional-codes/scripts/CODE-024/restore.py research/tracks/functional-codes/checkpoints/CODE-024",
+  "next": "Do not increase periods; a possible next bounded task is preserving a first nonlinear frequency coefficient in addition to two actions, by a third shape direction and rank test."
+}
