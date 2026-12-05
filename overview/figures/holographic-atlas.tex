@@ -10,13 +10,13 @@
  helper/.style={gray,densely dashed,line width=.35pt},
  field/.style={gray,->,line width=.6pt},
  every node/.style={font=\small}]
- \path[use as bounding box] (-1.65,-4.65) rectangle (14.1,1.6);
+ % Automatic bounding box includes every label. Extra bottom margin is added below.
  % 1: wedge
  \begin{scope}
   \draw[wall] ({-2.0/tan(64.0863)},1.2)--(0,-.8)--({2.0/tan(64.0863)},1.2);
   \draw[field] (0,1.25)--(0,.63) node[right] {$\mathbf g$};
-  \node at (0,-1.22) {1. Клин};
-  \node at (0,-1.65) {$z+z^2/2$};
+  \node at (0,-1.48) {1. Клин};
+  \node at (0,-2.02) {\footnotesize CHM: $z+z^2/2$};
  \end{scope}
  % 2 and 4: circular lens, with or without field
  \foreach \x/\idx in {4.15/2,12.45/4}{
@@ -25,12 +25,12 @@
    \draw[wall] (0,\yy) arc[start angle=60,end angle=-60,radius=1.14cm];
    \draw[wall] (0,-\yy) arc[start angle=240,end angle=120,radius=1.14cm];
    \ifnum\idx=2
-    \node at (0,-1.22) {2. Лінза};
-    \node at (0,-1.65) {$\sin z$};
+    \node at (0,-1.48) {2. Лінза};
+    \node at (0,-2.02) {\footnotesize CHM: $\sin z$};
    \else
     \node at (0,0) {$\mathbf B\ \odot$};
-    \node at (0,-1.22) {4. Магнітна};
-    \node at (0,-1.65) {формальне CHM};
+    \node at (0,-1.48) {4. Магнітна лінза};
+    \node at (0,-2.02) {\footnotesize Формальне CHM};
    \fi
   \end{scope}
  }
@@ -39,12 +39,12 @@
   \pgfmathsetmacro{\yv}{sqrt(1.3^2-1)}
   \draw[wall] plot[domain=-\yv:\yv,samples=61,variable=\t] ({-1.3+sqrt(1+\t*\t)},\t);
   \draw[wall] plot[domain=-\yv:\yv,samples=61,variable=\t] ({1.3-sqrt(1+\t*\t)},\t);
-  \node at (0,-1.22) {3. Псевдоевкл.};
-  \node at (0,-1.65) {$\sinh z$};
+  \node at (0,-1.48) {3. Псевдоевклідова};
+  \node at (0,-2.02) {\footnotesize CHM: $\sinh z$};
  \end{scope}
  % 5, 6: exact circular intersection arcs (same convention as circular-alternation.tex).
  \foreach \kind/\xx/\ca/\cb in {0/0/.55/-.55,1/4.15/-.45/.45}{
-  \begin{scope}[shift={(\xx,-3.15)}]
+  \begin{scope}[shift={(\xx,-4.10)}]
    \pgfmathsetmacro{\ix}{(1.2^2-1+(\cb)^2-(\ca)^2)/(2*(\cb-\ca))}
    \pgfmathsetmacro{\iy}{sqrt(1.2^2-(\ix-\ca)^2)}
    \pgfmathsetmacro{\aa}{atan2(\iy,\ix-\ca)}
@@ -52,28 +52,30 @@
    \draw[wall] (\ix,\iy) arc[start angle=\aa,end angle=360-\aa,radius=1.14cm];
    \ifnum\kind=0
     \draw[wall] (\ix,\iy) arc[start angle=\ab,end angle=-\ab,radius=.95cm];
-    \node at (0,-1.38) {5. Асим. лінза};
+    \node at (0,-1.48) {5. Асиметрична};
    \else
     \draw[wall] (\ix,\iy) arc[start angle=\ab,end angle=360-\ab,radius=.95cm];
-    \node at (0,-1.38) {6. Серп};
+    \node at (0,-1.48) {6. Серп};
    \fi
-   \node at (0,-1.78) {AHM};
+   \node at (0,-2.02) {\footnotesize Точне AHM};
   \end{scope}
  }
  % 7: parabolic lens, translated by D/2.
- \begin{scope}[shift={(8.3,-3.15)}]
+ \begin{scope}[shift={(8.3,-4.10)}]
   \pgfmathsetmacro{\yp}{sqrt(2*.3*1.8)}
   \draw[wall] plot[domain=-\yp:\yp,samples=61,variable=\t] ({\t*\t/1.2-.9},\t);
   \draw[wall] plot[domain=-\yp:\yp,samples=61,variable=\t] ({.9-\t*\t/1.2},\t);
-  \node at (0,-1.38) {7. Параболічна};
-  \node at (0,-1.78) {GHM};
+  \node at (0,-1.48) {7. Параболічна};
+  \node at (0,-2.02) {\footnotesize Точне GHM};
  \end{scope}
  % 8: shifted semicircle, geometry only; arrows indicate boundary shift laws, not flight.
- \begin{scope}[shift={(12.45,-3.15)}]
+ \begin{scope}[shift={(12.45,-4.10)}]
   \draw[wall] (-.45,-1.05)--(-.45,1.05) arc[start angle=90,end angle=-90,radius=.9975cm];
   \draw[orange!70!black,->,line width=.8pt] (-.45,-.35)--(-.45,.35);
   \draw[orange!70!black,->,line width=.8pt] ({-.45+1.05*cos(-25)},{1.05*sin(-25)}) arc[start angle=-25,end angle=25,radius=.9975cm];
-  \node at (0,-1.38) {8. Півкруг};
-  \node at (0,-1.78) {GHM/CHM};
+  \node at (0,-1.48) {8. Півкруг};
+  \node at (0,-2.02) {\footnotesize Точне GHM/CHM};
  \end{scope}
+ % Reserve clearance below all labels without suppressing the actual bounds.
+ \path (0,-6.55);
 \end{tikzpicture}
