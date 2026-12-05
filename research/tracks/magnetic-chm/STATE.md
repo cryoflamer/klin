@@ -1,0 +1,31 @@
+# MAG — стан дослідження
+
+Track: MAG
+Workflow: active
+Issue: #10
+Next ID: MAG-001
+Source revision: 74ff88346dd4134899d989676f0471c873344949
+
+## Goal
+Точне аналітичне CHM критичної золотої магнітної лінзи R=D=1, rho=sqrt(3)/2. Спочатку скінченна задача #10 — борелівське рівняння комплексної гілки, а не безкінечне нарощування джетів. Глобальне спряження й інші геометрії не випливають із локального результату.
+
+## Proven
+Зафіксовані доведення: [250-magnetic-formal-conjugacy.md](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/250-magnetic-formal-conjugacy.md) — формальна теорема; [253-magnetic-stable-internal-inverse.md](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/253-magnetic-stable-internal-inverse.md) — стійке внутрішнє обернення з поправкою нормування у 257; [254-magnetic-characteristic-period.md](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/254-magnetic-characteristic-period.md) — характеристичний період, аналітична лінійна задача; [255-magnetic-action-variation.md](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/255-magnetic-action-variation.md) — точна дискретна варіація; [256-magnetic-discrete-cohomology.md](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/256-magnetic-discrete-cohomology.md) — модельний контрприклад аналітичній дискретній розв'язності, не доказ розбіжності фізичного CHM. [263-magnetic-gevrey-summability.md](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/263-magnetic-gevrey-summability.md) — застосування теореми López-Hernanz: Gevrey 1/4 і 4-сумовність формальної комплексної кривої поза можливими особливими напрямками, два класи склеювання. Ці наукові статуси перенесені з нотаток, а не повторно доведені в #15.
+
+## Formal
+[250-magnetic-formal-conjugacy.md](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/250-magnetic-formal-conjugacy.md): існування формального спряження в усіх порядках; не аналітична збіжність. [257-magnetic-complex-separatrices.md](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/257-magnetic-complex-separatrices.md): формальні гілки та індекс, правильний масштабований H6=X²Y²(X²+Y²)/16 (а не /8); відповідні внутрішні P з 252 подвоюються, осьові поправки не змінюються.
+
+## Numerical
+[249-magnetic-degree15.md](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/249-magnetic-degree15.md): канонічний джет до 15. [259-magnetic-sectorial-curves.md](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/259-magnetic-sectorial-curves.md): кінцеві крайові наближення, Stokes splitting не розрізнено від похибки. [263-magnetic-gevrey-summability.md](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/263-magnetic-gevrey-summability.md): гілка до 128, 384/512 біт, максимальна відносна розбіжність 7.90e-14; не інтервальне підтвердження. Нестійкі полюси Паде не є знайденими борелівськими особливостями.
+
+## Open
+Збіжність комплексної гілки й повного CHM — окремі проблеми; справжні стрибки Стокса не виміряно. Немає доведеної точності аналітичного спряження.
+
+## Checkpoint
+Прийнятий чисельний масив 263, ревізія 74ff88346dd4134899d989676f0471c873344949. [manifest.json](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/checkpoints/263/manifest.json), [graph-128-512.b64](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/checkpoints/263/graph-128-512.b64); [263-magnetic-borel.py](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/scripts/263-magnetic-borel.py) і [263-magnetic-graph-fixed.py](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/scripts/263-magnetic-graph-fixed.py). Маніфест задає 129 signed 65-byte big-endian integers, zlib/base64, 512 fractional bits, x=t/8; не точні раціональні коефіцієнти. Відновлення з кореня: python research/scripts/263-magnetic-borel.py. #15 перевіряє наявність і Git blob, але не повторює декодування/завантаження; це окремий тест #19 до наступного дорогого етапу. Не дублювати масив.
+
+## Next
+[#10](https://github.com/cryoflamer/klin/issues/10) — вивести рівняння для 4-борелівського образу точного графового рівняння або чотирьох компонент mod 4, перевірити на збереженій точці 263, виділити лінійний оператор та нелінійні згортки; зафіксувати контрольоване продовження або конкретну перешкоду. Не вимагати розв'язання всього CHM для закриття етапу. Новий запис MAG-001. Не починати тут науковий етап в межах #15.
+
+## Dependencies
+CODE: функціональна форма CHM, Research 03, 260; GEO: фізична геометрія; SEP: комплексна динаміка. Відкладений #9 не поновлювати автоматично. Старий осьовий odd-code obstruction 222 стосується конкретного коду, не всієї теореми 250.
