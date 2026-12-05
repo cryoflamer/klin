@@ -1,0 +1,4 @@
+SymPy 1.14.0 symbolic identities PASS
+trace at k=17/25: 1298106272/419921875
+mpmath 1.3.0
+physical period-three boxes 6900 k=[0.51,0.74] minimum 0.0245097844059408
