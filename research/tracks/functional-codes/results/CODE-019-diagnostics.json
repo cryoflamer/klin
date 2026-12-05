@@ -1,0 +1,48 @@
+{
+  "status": "numerical candidate; finite tails",
+  "k": "1.1813714997082354",
+  "n": 72,
+  "h": 17,
+  "precision_dps": 65,
+  "source_logs": {
+    "CODE016": "e1f7cdaaabaa90ee1d030c82ed1ff86a21ef47c7",
+    "CODE019": "db569abc7c565e0a8b6ca93fbe83026061cd904e"
+  },
+  "A": {
+    "17": "2.312309477907159336568992e-7",
+    "72": "3.8351554240437055578368241586016468e-9",
+    "305": "4.198503121963035841416393e-11"
+  },
+  "d1": 7.764821834449799,
+  "d2": 9.557498625439719,
+  "forecast": {
+    "n": 1292,
+    "h": 305,
+    "parity_cycle": 6.963562695610536e-13,
+    "constant_geometric_mean": 5.657424163317535e-13,
+    "not_computed": true
+  },
+  "raw_log_sha256": "6f0b062ff21da3c8c14d84d917582d0b840622968b6417fe532bf4781a5e7a18",
+  "recovered_files": [
+    {
+      "path": "scripts/CODE-019/c19.py",
+      "bytes": 2479,
+      "sha256": "db85a49346355a3105e6182f7e5dec989bf6e90917701387352aef8d0ef2d0f1",
+      "blob": "19db2d5fa3323383aa329bae2cbb725e365dfa61"
+    },
+    {
+      "path": "scripts/CODE-019/c19calc.py",
+      "bytes": 2790,
+      "sha256": "edd4c2408fd0fa0032cbc0d745af7c34359ad3afbd30f8000d9474da237537c2",
+      "blob": "d0f20376d46c6fc94e177038487004302ae48c2d"
+    },
+    {
+      "path": "results/CODE-019-parity.log",
+      "bytes": 7003,
+      "sha256": "6f0b062ff21da3c8c14d84d917582d0b840622968b6417fe532bf4781a5e7a18",
+      "blob": "db569abc7c565e0a8b6ca93fbe83026061cd904e"
+    }
+  ],
+  "reproduction": "python research/tracks/functional-codes/scripts/CODE-019/c19calc.py",
+  "limitations": "Original 65-dps trajectory arrays not serialized; raw log contains 35-digit seeds, not full checkpoint. Exact original source revision unknown; code identified by blob. No rerun or full-state restore."
+}
