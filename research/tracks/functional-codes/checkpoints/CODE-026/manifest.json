@@ -1,0 +1,54 @@
+{
+  "id": "CODE-026",
+  "status": "accepted finite numerical inverse; exact beta constraint; infinite and physical realization open",
+  "source_revision": "577f1ecdd76ba8b652d725c8a9b18fb6d3331889",
+  "format": "base64(gzip(UTF-8 JSON)); exact mpmath tuples as integer arrays",
+  "parameters": {
+    "K": "1.1813714997082354",
+    "n": [
+      17,
+      72
+    ],
+    "extra": [
+      0,
+      2
+    ],
+    "dps": 65,
+    "target_ratios": [
+      "1",
+      "1.01"
+    ],
+    "target_beta": "unchanged",
+    "family": "q+a*q^2/2+e*a^2*q^3+d*a^4*q^5"
+  },
+  "dependencies": [
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-026/c26.py",
+      "blob": "f771bbd2c1de07043fc92ce01d38d6cee8423af1"
+    },
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-023/c23.py",
+      "blob": "c762a59731d25d4a9ebb9f9e1e9b1bf12de321a5"
+    },
+    {
+      "path": "research/tracks/functional-codes/checkpoints/CODE-023/state.json.gz.b64",
+      "blob": "723fb45e6bea01bf41646b40fa521d9ab0174e64"
+    },
+    {
+      "path": "research/tracks/functional-codes/checkpoints/CODE-025/rank.json",
+      "blob": "ec8a55155435f129279871fb51f0bf1be319ba01"
+    }
+  ],
+  "files": [
+    {
+      "path": "final.json.gz.b64",
+      "size": 4181,
+      "sha256": "82efe9d098e8f1b7e1ecbc8ea1d4ee1ded1359ec170b84c88f0a1401907dd3e3",
+      "decoded_size": 8626,
+      "decoded_sha256": "0894346ed5cc0631f9fb9c9e6a4c9b2ae033eb105bbaef9f57cbce672d9f28b3",
+      "blob": "5fb977bb56c8949419406b28fea97c1dc82557e6"
+    }
+  ],
+  "restore_command": "python research/tracks/functional-codes/scripts/CODE-026/restore.py research/tracks/functional-codes/checkpoints/CODE-026",
+  "next": "After authorization, test the next independent regularity constraint (second Birkhoff coefficient) or certify finite-to-infinite continuation; do not increase periods."
+}
