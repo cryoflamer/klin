@@ -1,0 +1,43 @@
+{
+  "id": "CODE-025",
+  "status": "accepted finite numerical rank; infinite rank open",
+  "source_revision": "97ab82bad9929c0cdc42971285accc1ce23ef04f",
+  "format": "UTF-8 JSON exact mpf tuples",
+  "parameters": {
+    "K": "1.1813714997082354",
+    "n": [
+      17,
+      72
+    ],
+    "extra": [
+      0,
+      2
+    ],
+    "dps": 65,
+    "g": "q^5"
+  },
+  "dependencies": [
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-025/c25.py",
+      "blob": "11c6f07bba1dc057ade18e75135bd6b88d08d890"
+    },
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-023/c23.py",
+      "blob": "c762a59731d25d4a9ebb9f9e1e9b1bf12de321a5"
+    },
+    {
+      "path": "research/tracks/functional-codes/checkpoints/CODE-023/state.json.gz.b64",
+      "blob": "723fb45e6bea01bf41646b40fa521d9ab0174e64"
+    }
+  ],
+  "files": [
+    {
+      "path": "rank.json",
+      "size": 3395,
+      "sha256": "94f55d3db07afa2572a949ec0b85bffcca9ef324f86d80d9d7487c2facaa79d7",
+      "blob": "ec8a55155435f129279871fb51f0bf1be319ba01"
+    }
+  ],
+  "restore_command": "Python json.load; mp.mp.dps=65; mp.mp.make_mpf(tuple(value)) for exact tuples in rows and seeds. Verify SHA-256 before loading.",
+  "next": "Solve two nonlinear action residuals with a² fixed analytically by beta."
+}
