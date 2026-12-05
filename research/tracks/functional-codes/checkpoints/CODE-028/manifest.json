@@ -1,0 +1,47 @@
+{
+  "id": "CODE-028",
+  "status": "finite rank accepted, nonlinear inverse pending",
+  "source_revision": "a55cf9a6d6075f826014f08c40a651a9a875df91",
+  "format": "UTF-8 JSON exact mpmath tuples",
+  "parameters": {
+    "K": "1.1813714997082354",
+    "n": [
+      17,
+      72
+    ],
+    "extra": [
+      0,
+      2
+    ],
+    "dps": 65,
+    "g": "q^4,q^5"
+  },
+  "dependencies": [
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-028/c28.py",
+      "blob": "3160849ded4343a2d68e3cb52d5eff2789bdecdf"
+    },
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-023/c23.py",
+      "blob": "c762a59731d25d4a9ebb9f9e1e9b1bf12de321a5"
+    },
+    {
+      "path": "research/tracks/functional-codes/checkpoints/CODE-023/state.json.gz.b64",
+      "blob": "723fb45e6bea01bf41646b40fa521d9ab0174e64"
+    },
+    {
+      "path": "research/tracks/functional-codes/checkpoints/CODE-025/rank.json",
+      "blob": "ec8a55155435f129279871fb51f0bf1be319ba01"
+    }
+  ],
+  "files": [
+    {
+      "path": "rank.json",
+      "size": 3407,
+      "sha256": "b28b44951a24ac326e1ff62500ae314168a3525830347e2b83066e2b265a5957",
+      "blob": "54f467513262e148a148bf70addb453dc94560a1"
+    }
+  ],
+  "restore_command": "Verify SHA-256; json.load rank.json; mp.mp.dps=65; mp.mp.make_mpf(tuple(value)) for exact tuples; use CODE-025 seeds for q^5 derivatives.",
+  "next": "Direct nonlinear inverse at fixed cubic jet."
+}
