@@ -1,0 +1,25 @@
+% CODE-029: rounded polynomial coefficients and measured finite-contour ratios.
+% Source: research/tracks/functional-codes/results/CODE-029-inverse.log.
+% Left: delta f * 1e4, q in [-0.868923926,0.669692463].
+% Right: 100*(A/A0-1), rounded to the displayed precision.
+\begin{tikzpicture}[>=Stealth,font=\small]
+\begin{scope}[x=3.45cm,y=1.04cm]
+ \node[anchor=west,font=\small\bfseries] at (-.89,3.65) {Зміна функціонального коду};
+ \foreach \y in {0,1,2}{\draw[gray!30,thin] (-.87,\y)--(.67,\y);\node[left] at (-.87,\y) {\y};}
+ \draw[->,thin] (-.9,-.23)--(.75,-.23) node[right] {$q$};
+ \draw[->,thin] (-.9,-.23)--(-.9,2.96) node[above right] {$10^4(f-f_0)$};
+ \foreach \x in {-.8,-.4,0,.4}{\draw[thin] (\x,-.23)--(\x,-.30) node[below] {$\x$};}
+ \draw[blue!65!black,line width=.95pt,domain=-.868923926:.669692463,samples=121] plot (\x,{1.69317786220136*(\x)^4-3.50538206808963*(\x)^5});
+\end{scope}
+\begin{scope}[shift={(3.45cm,0)},x=3.4cm,y=1cm]
+ \node[anchor=west,font=\small\bfseries] at (0,3.796) {Відносна зміна дій};
+ \foreach \x/\lab in {0/0,.5/0.5,1/1}{\draw[gray!30,thin] (\x,.15)--(\x,2.52);\draw[thin] (\x,.15)--(\x,.08) node[below] {$\lab$};}
+ \draw[->,thin] (0,.15)--(1.18,.15) node[right] {\%};
+ \node[left] at (0,2.05) {$A_{17}$};
+ \node[left] at (0,1.05) {$A_{72}$};
+ \fill[blue!65!black] (0,2.05) circle (1.7pt);
+ \node[anchor=west] at (.035,2.05) {0\%};
+ \filldraw[fill=orange!45,draw=orange!70!black,line width=.55pt] (0,.83) rectangle (1,1.27);
+ \node[anchor=south east] at (1,1.33) {$+1\%$};
+\end{scope}
+\end{tikzpicture}
