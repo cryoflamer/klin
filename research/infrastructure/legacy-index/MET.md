@@ -1,0 +1,315 @@
+# MET — Металева ренормалізація
+
+[Загальний покажчик](README.md). Зріз 9a5cc8e91974a3fe01b211b85c8fa4e073522a0a. Первинна категорія — навігація, не науковий статус.
+
+## Нотатки (79)
+
+- [11-metallic-means.md](../../11-metallic-means.md) — також CODE, GEO
+- [78-period-doubling-area-hierarchy.md](../../78-period-doubling-area-hierarchy.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [79-fixed-parameter-fibonacci-hierarchy.md](../../79-fixed-parameter-fibonacci-hierarchy.md) — 6 пов'язаних файлів (див. нижче або index.json)
+- [80-golden-critical-circle-action-area.md](../../80-golden-critical-circle-action-area.md) — 9 пов'язаних файлів (див. нижче або index.json)
+- [89-golden-critical-flux-scaling.md](../../89-golden-critical-flux-scaling.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [90-wedge-golden-critical-scaling.md](../../90-wedge-golden-critical-scaling.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [91-physical-branch-audit-silver-circle.md](../../91-physical-branch-audit-silver-circle.md) — 5 пов'язаних файлів (див. нижче або index.json)
+- [92-silver-critical-lens.md](../../92-silver-critical-lens.md) — 5 пов'язаних файлів (див. нижче або index.json)
+- [93-bronze-critical-lens.md](../../93-bronze-critical-lens.md) — 6 пов'язаних файлів (див. нижче або index.json)
+- [94-standard-map-metallic-scaling.md](../../94-standard-map-metallic-scaling.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [108-higher-metallic-critical-scaling.md](../../108-higher-metallic-critical-scaling.md) — 4 пов'язаних файлів (див. нижче або index.json)
+- [109-separatrix-kink-reduction.md](../../109-separatrix-kink-reduction.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [110-logarithmic-map-critical-scaling.md](../../110-logarithmic-map-critical-scaling.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [111-finite-spacing-kink-correction.md](../../111-finite-spacing-kink-correction.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [112-continuous-kink-phase-map.md](../../112-continuous-kink-phase-map.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [113-independent-kink-phases.md](../../113-independent-kink-phases.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [114-mixed-pinning-criticality.md](../../114-mixed-pinning-criticality.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [115-odd-pinning-nonlocal-hessian.md](../../115-odd-pinning-nonlocal-hessian.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [116-exact-segment-return-map.md](../../116-exact-segment-return-map.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [117-core-saddle-action-expansion.md](../../117-core-saddle-action-expansion.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [118-metallic-composition-area-scaling.md](../../118-metallic-composition-area-scaling.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [119-full-cycle-geometric-action-scaling.md](../../119-full-cycle-geometric-action-scaling.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [120-normalized-period-action-profiles.md](../../120-normalized-period-action-profiles.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [121-two-endpoint-canonical-gauge.md](../../121-two-endpoint-canonical-gauge.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [122-shared-canonical-return-pair.md](../../122-shared-canonical-return-pair.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [123-autonomous-pair-normalization.md](../../123-autonomous-pair-normalization.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [124-standalone-chebyshev-iteration.md](../../124-standalone-chebyshev-iteration.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [125-reversible-composition-commutator.md](../../125-reversible-composition-commutator.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [126-commutation-correction.md](../../126-commutation-correction.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [127-deferred-phase-quantum-renormalization.md](../../127-deferred-phase-quantum-renormalization.md) — також QNT
+- [128-physical-parameter-tangent.md](../../128-physical-parameter-tangent.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [129-cycle-newton-linearization.md](../../129-cycle-newton-linearization.md) — 4 пов'язаних файлів (див. нижче або index.json)
+- [130-commutation-penalized-cycle.md](../../130-commutation-penalized-cycle.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [131-resolution-and-cross-model.md](../../131-resolution-and-cross-model.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [132-fourth-metallic-physical-lens.md](../../132-fourth-metallic-physical-lens.md) — 8 пов'язаних файлів (див. нижче або index.json)
+- [133-high-period-physical-lens.md](../../133-high-period-physical-lens.md) — 7 пов'язаних файлів (див. нижче або index.json)
+- [134-independent-lens-cycle.md](../../134-independent-lens-cycle.md) — 4 пов'язаних файлів (див. нижче або index.json)
+- [135-fourth-metallic-gravitational-wedge.md](../../135-fourth-metallic-gravitational-wedge.md) — 8 пов'язаних файлів (див. нижче або index.json)
+- [136-independent-wedge-cycle.md](../../136-independent-wedge-cycle.md) — 4 пов'язаних файлів (див. нижче або index.json)
+- [137-three-model-resolution-audit.md](../../137-three-model-resolution-audit.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [138-silver-bronze-autonomous-composition.md](../../138-silver-bronze-autonomous-composition.md) — 4 пов'язаних файлів (див. нижче або index.json)
+- [139-silver-bronze-cycle-audit.md](../../139-silver-bronze-cycle-audit.md) — 5 пов'язаних файлів (див. нижче або index.json)
+- [140-metallic-phase-refinement.md](../../140-metallic-phase-refinement.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [141. Автономна композиція фізичної лінзи.md](../../141.%20%D0%90%D0%B2%D1%82%D0%BE%D0%BD%D0%BE%D0%BC%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D1%96%D1%8F%20%D1%84%D1%96%D0%B7%D0%B8%D1%87%D0%BD%D0%BE%D1%97%20%D0%BB%D1%96%D0%BD%D0%B7%D0%B8.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [142-bronze-lens-mode-control.md](../../142-bronze-lens-mode-control.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [143-bronze-multiple-phase-continuation.md](../../143-bronze-multiple-phase-continuation.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [144-exact-residual-transport.md](../../144-exact-residual-transport.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [145-transport-convergence.md](../../145-transport-convergence.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [146-adaptive-transport-refinement.md](../../146-adaptive-transport-refinement.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [147-direct-commutator-curvature.md](../../147-direct-commutator-curvature.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [148-guard-constrained-quadratic-refinement.md](../../148-guard-constrained-quadratic-refinement.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [149-guard-quadratic-continuation.md](../../149-guard-quadratic-continuation.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [150-resumable-quadratic-refinement.md](../../150-resumable-quadratic-refinement.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [151-bronze-degree56-refinement.md](../../151-bronze-degree56-refinement.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [152-bronze-degree56-continuation.md](../../152-bronze-degree56-continuation.md)
+- [153-finite-difference-noise.md](../../153-finite-difference-noise.md) — 5 пов'язаних файлів (див. нижче або index.json)
+- [154-analytic-phase-curvature.md](../../154-analytic-phase-curvature.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [155-stationary-action-second-jet.md](../../155-stationary-action-second-jet.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [156-chebyshev-step-second-jet.md](../../156-chebyshev-step-second-jet.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [157-full-residual-second-jet.md](../../157-full-residual-second-jet.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [158-analytic-constrained-correction.md](../../158-analytic-constrained-correction.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [159-physical-bronze-reconstruction.md](../../159-physical-bronze-reconstruction.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [160-complete-bronze-seed-reconstruction.md](../../160-complete-bronze-seed-reconstruction.md)
+- [161-bronze-autonomous-refinement-restored.md](../../161-bronze-autonomous-refinement-restored.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [162-second-degree48-refinement-restored.md](../../162-second-degree48-refinement-restored.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [164-first-physical-analytic-correction.md](../../164-first-physical-analytic-correction.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [165-matched-linear-quadratic-physical.md](../../165-matched-linear-quadratic-physical.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [166-physical-relinearization.md](../../166-physical-relinearization.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [167-commutator-cocycle-spectrum.md](../../167-commutator-cocycle-spectrum.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [168-geometric-multiplier-countercheck.md](../../168-geometric-multiplier-countercheck.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [169-standard-m4-seed-reconstruction.md](../../169-standard-m4-seed-reconstruction.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [170-reversor-transverse-multiplier.md](../../170-reversor-transverse-multiplier.md) — 5 пов'язаних файлів (див. нижче або index.json)
+- [171-physical-relevant-field.md](../../171-physical-relevant-field.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [172-finite-critical-compensation.md](../../172-finite-critical-compensation.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [173-analytic-critical-curvature.md](../../173-analytic-critical-curvature.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [176-inversion-symmetry-quotient.md](../../176-inversion-symmetry-quotient.md) — також CODE — 1 пов'язаних файлів (див. нижче або index.json)
+- [177-quotient-class-cross-model.md](../../177-quotient-class-cross-model.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [178-high-period-quotient-lens.md](../../178-high-period-quotient-lens.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [179-symmetry-renormalization-literature.md](../../179-symmetry-renormalization-literature.md)
+
+## Скрипти, контрольні точки й результати
+
+- [batch000.txt](../../checkpoints/159/batch000.txt) — [159-physical-bronze-reconstruction.md](../../159-physical-bronze-reconstruction.md); numeric-prefix
+- [manifest.json](../../checkpoints/159/manifest.json) — [159-physical-bronze-reconstruction.md](../../159-physical-bronze-reconstruction.md); numeric-prefix
+- [manifest.json](../../checkpoints/161/manifest.json) — [161-bronze-autonomous-refinement-restored.md](../../161-bronze-autonomous-refinement-restored.md); numeric-prefix
+- [refine1.log](../../checkpoints/161/refine1.log) — [161-bronze-autonomous-refinement-restored.md](../../161-bronze-autonomous-refinement-restored.md); numeric-prefix
+- [manifest.json](../../checkpoints/162/manifest.json) — [162-second-degree48-refinement-restored.md](../../162-second-degree48-refinement-restored.md); numeric-prefix
+- [refine2.log](../../checkpoints/162/refine2.log) — [162-second-degree48-refinement-restored.md](../../162-second-degree48-refinement-restored.md); numeric-prefix
+- [manifest.json](../../checkpoints/163/manifest.json) — зв'язок не визначений; ambiguous-or-missing-note
+- [manifest.json](../../checkpoints/164/manifest.json) — [164-first-physical-analytic-correction.md](../../164-first-physical-analytic-correction.md); numeric-prefix
+- [manifest.json](../../checkpoints/165/manifest.json) — [165-matched-linear-quadratic-physical.md](../../165-matched-linear-quadratic-physical.md); numeric-prefix
+- [manifest.json](../../checkpoints/166/manifest.json) — [166-physical-relinearization.md](../../166-physical-relinearization.md); numeric-prefix
+- [manifest.json](../../checkpoints/169/manifest.json) — [169-standard-m4-seed-reconstruction.md](../../169-standard-m4-seed-reconstruction.md); numeric-prefix
+- [manifest.json](../../checkpoints/170/manifest.json) — [170-reversor-transverse-multiplier.md](../../170-reversor-transverse-multiplier.md); numeric-prefix
+- [manifest.json](../../checkpoints/171/manifest.json) — [171-physical-relevant-field.md](../../171-physical-relevant-field.md); numeric-prefix
+- [manifest.json](../../checkpoints/172/manifest.json) — [172-finite-critical-compensation.md](../../172-finite-critical-compensation.md); numeric-prefix
+- [manifest.json](../../checkpoints/176/manifest.json) — [176-inversion-symmetry-quotient.md](../../176-inversion-symmetry-quotient.md); numeric-prefix
+- [manifest.json](../../checkpoints/177/manifest.json) — [177-quotient-class-cross-model.md](../../177-quotient-class-cross-model.md); numeric-prefix
+- [manifest.json](../../checkpoints/178/manifest.json) — [178-high-period-quotient-lens.md](../../178-high-period-quotient-lens.md); numeric-prefix
+- [extend.py](../../scripts/108/extend.py) — [108-higher-metallic-critical-scaling.md](../../108-higher-metallic-critical-scaling.md); numeric-prefix
+- [refine.cpp](../../scripts/108/refine.cpp) — [108-higher-metallic-critical-scaling.md](../../108-higher-metallic-critical-scaling.md); numeric-prefix
+- [scan.py](../../scripts/108/scan.py) — [108-higher-metallic-critical-scaling.md](../../108-higher-metallic-critical-scaling.md); numeric-prefix
+- [seeds.py](../../scripts/108/seeds.py) — [108-higher-metallic-critical-scaling.md](../../108-higher-metallic-critical-scaling.md); numeric-prefix
+- [asympt.py](../../scripts/109/asympt.py) — [109-separatrix-kink-reduction.md](../../109-separatrix-kink-reduction.md); numeric-prefix
+- [diagnostics.py](../../scripts/109/diagnostics.py) — [109-separatrix-kink-reduction.md](../../109-separatrix-kink-reduction.md); numeric-prefix
+- [kinks.py](../../scripts/109/kinks.py) — [109-separatrix-kink-reduction.md](../../109-separatrix-kink-reduction.md); numeric-prefix
+- [precise.cpp](../../scripts/110/precise.cpp) — [110-logarithmic-map-critical-scaling.md](../../110-logarithmic-map-critical-scaling.md); numeric-prefix
+- [check.py](../../scripts/111/check.py) — [111-finite-spacing-kink-correction.md](../../111-finite-spacing-kink-correction.md); numeric-prefix
+- [controls.py](../../scripts/111/controls.py) — [111-finite-spacing-kink-correction.md](../../111-finite-spacing-kink-correction.md); numeric-prefix
+- [maptest.py](../../scripts/112/maptest.py) — [112-continuous-kink-phase-map.md](../../112-continuous-kink-phase-map.md); numeric-prefix
+- [phase.py](../../scripts/112/phase.py) — [112-continuous-kink-phase-map.md](../../112-continuous-kink-phase-map.md); numeric-prefix
+- [predict.py](../../scripts/112/predict.py) — [112-continuous-kink-phase-map.md](../../112-continuous-kink-phase-map.md); numeric-prefix
+- [geometric.py](../../scripts/113/geometric.py) — [113-independent-kink-phases.md](../../113-independent-kink-phases.md); numeric-prefix
+- [holdout.py](../../scripts/113/holdout.py) — [113-independent-kink-phases.md](../../113-independent-kink-phases.md); numeric-prefix
+- [two.py](../../scripts/113/two.py) — [113-independent-kink-phases.md](../../113-independent-kink-phases.md); numeric-prefix
+- [physical.py](../../scripts/114/physical.py) — [114-mixed-pinning-criticality.md](../../114-mixed-pinning-criticality.md); numeric-prefix
+- [test.py](../../scripts/114/test.py) — [114-mixed-pinning-criticality.md](../../114-mixed-pinning-criticality.md); numeric-prefix
+- [hessian.py](../../scripts/115/hessian.py) — [115-odd-pinning-nonlocal-hessian.md](../../115-odd-pinning-nonlocal-hessian.md); numeric-prefix
+- [localcheck.py](../../scripts/115/localcheck.py) — [115-odd-pinning-nonlocal-hessian.md](../../115-odd-pinning-nonlocal-hessian.md); numeric-prefix
+- [odd.py](../../scripts/115/odd.py) — [115-odd-pinning-nonlocal-hessian.md](../../115-odd-pinning-nonlocal-hessian.md); numeric-prefix
+- [tail.py](../../scripts/116/tail.py) — [116-exact-segment-return-map.md](../../116-exact-segment-return-map.md); numeric-prefix
+- [words.py](../../scripts/116/words.py) — [116-exact-segment-return-map.md](../../116-exact-segment-return-map.md); numeric-prefix
+- [core.py](../../scripts/117/core.py) — [117-core-saddle-action-expansion.md](../../117-core-saddle-action-expansion.md); numeric-prefix
+- [higher.py](../../scripts/117/higher.py) — [117-core-saddle-action-expansion.md](../../117-core-saddle-action-expansion.md); numeric-prefix
+- [orders.py](../../scripts/117/orders.py) — [117-core-saddle-action-expansion.md](../../117-core-saddle-action-expansion.md); numeric-prefix
+- [scales.py](../../scripts/118/scales.py) — [118-metallic-composition-area-scaling.md](../../118-metallic-composition-area-scaling.md); numeric-prefix
+- [scale.cpp](../../scripts/119/scale.cpp) — [119-full-cycle-geometric-action-scaling.md](../../119-full-cycle-geometric-action-scaling.md); numeric-prefix
+- [seed.py](../../scripts/119/seed.py) — [119-full-cycle-geometric-action-scaling.md](../../119-full-cycle-geometric-action-scaling.md); numeric-prefix
+- [profile.cpp](../../scripts/120/profile.cpp) — [120-normalized-period-action-profiles.md](../../120-normalized-period-action-profiles.md); numeric-prefix
+- [report.py](../../scripts/121/report.py) — [121-two-endpoint-canonical-gauge.md](../../121-two-endpoint-canonical-gauge.md); numeric-prefix
+- [surface.cpp](../../scripts/121/surface.cpp) — [121-two-endpoint-canonical-gauge.md](../../121-two-endpoint-canonical-gauge.md); numeric-prefix
+- [surface0.cpp](../../scripts/121/surface0.cpp) — [121-two-endpoint-canonical-gauge.md](../../121-two-endpoint-canonical-gauge.md); numeric-prefix
+- [compose.cpp](../../scripts/122/compose.cpp) — [122-shared-canonical-return-pair.md](../../122-shared-canonical-return-pair.md); numeric-prefix
+- [pair.cpp](../../scripts/122/pair.cpp) — [122-shared-canonical-return-pair.md](../../122-shared-canonical-return-pair.md); numeric-prefix
+- [report.py](../../scripts/122/report.py) — [122-shared-canonical-return-pair.md](../../122-shared-canonical-return-pair.md); numeric-prefix
+- [autonomous.cpp](../../scripts/123/autonomous.cpp) — [123-autonomous-pair-normalization.md](../../123-autonomous-pair-normalization.md); numeric-prefix
+- [domain.cpp](../../scripts/123/domain.cpp) — [123-autonomous-pair-normalization.md](../../123-autonomous-pair-normalization.md); numeric-prefix
+- [iterate.py](../../scripts/124/iterate.py) — [124-standalone-chebyshev-iteration.md](../../124-standalone-chebyshev-iteration.md); numeric-prefix
+- [sample.cpp](../../scripts/124/sample.cpp) — [124-standalone-chebyshev-iteration.md](../../124-standalone-chebyshev-iteration.md); numeric-prefix
+- [check.py](../../scripts/125/check.py) — [125-reversible-composition-commutator.md](../../125-reversible-composition-commutator.md); numeric-prefix
+- [narrow.py](../../scripts/125/narrow.py) — [125-reversible-composition-commutator.md](../../125-reversible-composition-commutator.md); numeric-prefix
+- [diagonal.py](../../scripts/126/diagonal.py) — [126-commutation-correction.md](../../126-commutation-correction.md); numeric-prefix
+- [project.py](../../scripts/126/project.py) — [126-commutation-correction.md](../../126-commutation-correction.md); numeric-prefix
+- [compare.py](../../scripts/128/compare.py) — [128-physical-parameter-tangent.md](../../128-physical-parameter-tangent.md); numeric-prefix
+- [samplek.cpp](../../scripts/128/samplek.cpp) — [128-physical-parameter-tangent.md](../../128-physical-parameter-tangent.md); numeric-prefix
+- [tangent.cpp](../../scripts/128/tangent.cpp) — [128-physical-parameter-tangent.md](../../128-physical-parameter-tangent.md); numeric-prefix
+- [cycle.py](../../scripts/129/cycle.py) — [129-cycle-newton-linearization.md](../../129-cycle-newton-linearization.md); numeric-prefix
+- [physical.py](../../scripts/129/physical.py) — [129-cycle-newton-linearization.md](../../129-cycle-newton-linearization.md); numeric-prefix
+- [refine.py](../../scripts/129/refine.py) — [129-cycle-newton-linearization.md](../../129-cycle-newton-linearization.md); numeric-prefix
+- [warm.py](../../scripts/129/warm.py) — [129-cycle-newton-linearization.md](../../129-cycle-newton-linearization.md); numeric-prefix
+- [constrained.py](../../scripts/130/constrained.py) — [130-commutation-penalized-cycle.md](../../130-commutation-penalized-cycle.md); numeric-prefix
+- [compare_models.py](../../scripts/131/compare_models.py) — [131-resolution-and-cross-model.md](../../131-resolution-and-cross-model.md); numeric-prefix
+- [logpair.cpp](../../scripts/131/logpair.cpp) — [131-resolution-and-cross-model.md](../../131-resolution-and-cross-model.md); numeric-prefix
+- [resolution.py](../../scripts/131/resolution.py) — [131-resolution-and-cross-model.md](../../131-resolution-and-cross-model.md); numeric-prefix
+- [audit.py](../../scripts/132/audit.py) — [132-fourth-metallic-physical-lens.md](../../132-fourth-metallic-physical-lens.md); numeric-prefix
+- [compare.py](../../scripts/132/compare.py) — [132-fourth-metallic-physical-lens.md](../../132-fourth-metallic-physical-lens.md); numeric-prefix
+- [cross.py](../../scripts/132/cross.py) — [132-fourth-metallic-physical-lens.md](../../132-fourth-metallic-physical-lens.md); numeric-prefix
+- [curve.py](../../scripts/132/curve.py) — [132-fourth-metallic-physical-lens.md](../../132-fourth-metallic-physical-lens.md); numeric-prefix
+- [precise.cpp](../../scripts/132/precise.cpp) — [132-fourth-metallic-physical-lens.md](../../132-fourth-metallic-physical-lens.md); numeric-prefix
+- [roots.py](../../scripts/132/roots.py) — [132-fourth-metallic-physical-lens.md](../../132-fourth-metallic-physical-lens.md); numeric-prefix
+- [scan.py](../../scripts/132/scan.py) — [132-fourth-metallic-physical-lens.md](../../132-fourth-metallic-physical-lens.md); numeric-prefix
+- [surface.cpp](../../scripts/132/surface.cpp) — [132-fourth-metallic-physical-lens.md](../../132-fourth-metallic-physical-lens.md); numeric-prefix
+- [audit.py](../../scripts/133/audit.py) — [133-high-period-physical-lens.md](../../133-high-period-physical-lens.md); numeric-prefix
+- [center.cpp](../../scripts/133/center.cpp) — [133-high-period-physical-lens.md](../../133-high-period-physical-lens.md); numeric-prefix
+- [compare.py](../../scripts/133/compare.py) — [133-high-period-physical-lens.md](../../133-high-period-physical-lens.md); numeric-prefix
+- [crossing.cpp](../../scripts/133/crossing.cpp) — [133-high-period-physical-lens.md](../../133-high-period-physical-lens.md); numeric-prefix
+- [precise.cpp](../../scripts/133/precise.cpp) — [133-high-period-physical-lens.md](../../133-high-period-physical-lens.md); numeric-prefix
+- [probe.py](../../scripts/133/probe.py) — [133-high-period-physical-lens.md](../../133-high-period-physical-lens.md); numeric-prefix
+- [surface.cpp](../../scripts/133/surface.cpp) — [133-high-period-physical-lens.md](../../133-high-period-physical-lens.md); numeric-prefix
+- [advance.py](../../scripts/134/advance.py) — [134-independent-lens-cycle.md](../../134-independent-lens-cycle.md); numeric-prefix
+- [compare.py](../../scripts/134/compare.py) — [134-independent-lens-cycle.md](../../134-independent-lens-cycle.md); numeric-prefix
+- [lens.py](../../scripts/134/lens.py) — [134-independent-lens-cycle.md](../../134-independent-lens-cycle.md); numeric-prefix
+- [sample.cpp](../../scripts/134/sample.cpp) — [134-independent-lens-cycle.md](../../134-independent-lens-cycle.md); numeric-prefix
+- [audit.py](../../scripts/135/audit.py) — [135-fourth-metallic-gravitational-wedge.md](../../135-fourth-metallic-gravitational-wedge.md); numeric-prefix
+- [audit_high.py](../../scripts/135/audit_high.py) — [135-fourth-metallic-gravitational-wedge.md](../../135-fourth-metallic-gravitational-wedge.md); numeric-prefix
+- [crossing.py](../../scripts/135/crossing.py) — [135-fourth-metallic-gravitational-wedge.md](../../135-fourth-metallic-gravitational-wedge.md); numeric-prefix
+- [curve.py](../../scripts/135/curve.py) — [135-fourth-metallic-gravitational-wedge.md](../../135-fourth-metallic-gravitational-wedge.md); numeric-prefix
+- [high.cpp](../../scripts/135/high.cpp) — [135-fourth-metallic-gravitational-wedge.md](../../135-fourth-metallic-gravitational-wedge.md); numeric-prefix
+- [precise.cpp](../../scripts/135/precise.cpp) — [135-fourth-metallic-gravitational-wedge.md](../../135-fourth-metallic-gravitational-wedge.md); numeric-prefix
+- [roots.py](../../scripts/135/roots.py) — [135-fourth-metallic-gravitational-wedge.md](../../135-fourth-metallic-gravitational-wedge.md); numeric-prefix
+- [search.py](../../scripts/135/search.py) — [135-fourth-metallic-gravitational-wedge.md](../../135-fourth-metallic-gravitational-wedge.md); numeric-prefix
+- [advance.py](../../scripts/136/advance.py) — [136-independent-wedge-cycle.md](../../136-independent-wedge-cycle.md); numeric-prefix
+- [compare.py](../../scripts/136/compare.py) — [136-independent-wedge-cycle.md](../../136-independent-wedge-cycle.md); numeric-prefix
+- [loader.py](../../scripts/136/loader.py) — [136-independent-wedge-cycle.md](../../136-independent-wedge-cycle.md); numeric-prefix
+- [sample.cpp](../../scripts/136/sample.cpp) — [136-independent-wedge-cycle.md](../../136-independent-wedge-cycle.md); numeric-prefix
+- [audit.py](../../scripts/137/audit.py) — [137-three-model-resolution-audit.md](../../137-three-model-resolution-audit.md); numeric-prefix
+- [compare.py](../../scripts/137/compare.py) — [137-three-model-resolution-audit.md](../../137-three-model-resolution-audit.md); numeric-prefix
+- [cycle.py](../../scripts/138/cycle.py) — [138-silver-bronze-autonomous-composition.md](../../138-silver-bronze-autonomous-composition.md); numeric-prefix
+- [iterate.py](../../scripts/138/iterate.py) — [138-silver-bronze-autonomous-composition.md](../../138-silver-bronze-autonomous-composition.md); numeric-prefix
+- [reflected.py](../../scripts/138/reflected.py) — [138-silver-bronze-autonomous-composition.md](../../138-silver-bronze-autonomous-composition.md); numeric-prefix
+- [sample.cpp](../../scripts/138/sample.cpp) — [138-silver-bronze-autonomous-composition.md](../../138-silver-bronze-autonomous-composition.md); numeric-prefix
+- [audit.py](../../scripts/139/audit.py) — [139-silver-bronze-cycle-audit.md](../../139-silver-bronze-cycle-audit.md); numeric-prefix
+- [branch.py](../../scripts/139/branch.py) — [139-silver-bronze-cycle-audit.md](../../139-silver-bronze-cycle-audit.md); numeric-prefix
+- [match.py](../../scripts/139/match.py) — [139-silver-bronze-cycle-audit.md](../../139-silver-bronze-cycle-audit.md); numeric-prefix
+- [phase.py](../../scripts/139/phase.py) — [139-silver-bronze-cycle-audit.md](../../139-silver-bronze-cycle-audit.md); numeric-prefix
+- [refine.py](../../scripts/139/refine.py) — [139-silver-bronze-cycle-audit.md](../../139-silver-bronze-cycle-audit.md); numeric-prefix
+- [lens.cpp](../../scripts/140/lens.cpp) — [140-metallic-phase-refinement.md](../../140-metallic-phase-refinement.md); numeric-prefix
+- [lens_iter.py](../../scripts/140/lens_iter.py) — [140-metallic-phase-refinement.md](../../140-metallic-phase-refinement.md); numeric-prefix
+- [spectral.py](../../scripts/140/spectral.py) — [140-metallic-phase-refinement.md](../../140-metallic-phase-refinement.md); numeric-prefix
+- [lens.cpp](../../scripts/141/lens.cpp) — [141. Автономна композиція фізичної лінзи.md](../../141.%20%D0%90%D0%B2%D1%82%D0%BE%D0%BD%D0%BE%D0%BC%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D1%96%D1%8F%20%D1%84%D1%96%D0%B7%D0%B8%D1%87%D0%BD%D0%BE%D1%97%20%D0%BB%D1%96%D0%BD%D0%B7%D0%B8.md); numeric-prefix
+- [lens_seed.cpp](../../scripts/141/lens_seed.cpp) — [141. Автономна композиція фізичної лінзи.md](../../141.%20%D0%90%D0%B2%D1%82%D0%BE%D0%BD%D0%BE%D0%BC%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D1%96%D1%8F%20%D1%84%D1%96%D0%B7%D0%B8%D1%87%D0%BD%D0%BE%D1%97%20%D0%BB%D1%96%D0%BD%D0%B7%D0%B8.md); numeric-prefix
+- [modes.py](../../scripts/142/modes.py) — [142-bronze-lens-mode-control.md](../../142-bronze-lens-mode-control.md); numeric-prefix
+- [multiple.py](../../scripts/142/multiple.py) — [142-bronze-lens-mode-control.md](../../142-bronze-lens-mode-control.md); numeric-prefix
+- [hybrid.py](../../scripts/143/hybrid.py) — [143-bronze-multiple-phase-continuation.md](../../143-bronze-multiple-phase-continuation.md); numeric-prefix
+- [restart.py](../../scripts/143/restart.py) — [143-bronze-multiple-phase-continuation.md](../../143-bronze-multiple-phase-continuation.md); numeric-prefix
+- [ridge.py](../../scripts/143/ridge.py) — [143-bronze-multiple-phase-continuation.md](../../143-bronze-multiple-phase-continuation.md); numeric-prefix
+- [resume.py](../../scripts/144/resume.py) — [144-exact-residual-transport.md](../../144-exact-residual-transport.md); numeric-prefix
+- [transport.py](../../scripts/144/transport.py) — [144-exact-residual-transport.md](../../144-exact-residual-transport.md); numeric-prefix
+- [direct.py](../../scripts/145/direct.py) — [145-transport-convergence.md](../../145-transport-convergence.md); numeric-prefix
+- [full.py](../../scripts/145/full.py) — [145-transport-convergence.md](../../145-transport-convergence.md); numeric-prefix
+- [trial.py](../../scripts/146/trial.py) — [146-adaptive-transport-refinement.md](../../146-adaptive-transport-refinement.md); numeric-prefix
+- [accelerate.py](../../scripts/147/accelerate.py) — [147-direct-commutator-curvature.md](../../147-direct-commutator-curvature.md); numeric-prefix
+- [curvature.py](../../scripts/147/curvature.py) — [147-direct-commutator-curvature.md](../../147-direct-commutator-curvature.md); numeric-prefix
+- [trial.py](../../scripts/147/trial.py) — [147-direct-commutator-curvature.md](../../147-direct-commutator-curvature.md); numeric-prefix
+- [guard.py](../../scripts/148/guard.py) — [148-guard-constrained-quadratic-refinement.md](../../148-guard-constrained-quadratic-refinement.md); numeric-prefix
+- [resolution.py](../../scripts/148/resolution.py) — [148-guard-constrained-quadratic-refinement.md](../../148-guard-constrained-quadratic-refinement.md); numeric-prefix
+- [trial.py](../../scripts/148/trial.py) — [148-guard-constrained-quadratic-refinement.md](../../148-guard-constrained-quadratic-refinement.md); numeric-prefix
+- [reuse.py](../../scripts/149/reuse.py) — [149-guard-quadratic-continuation.md](../../149-guard-quadratic-continuation.md); numeric-prefix
+- [cache.py](../../scripts/150/cache.py) — [150-resumable-quadratic-refinement.md](../../150-resumable-quadratic-refinement.md); numeric-prefix
+- [compare.py](../../scripts/150/compare.py) — [150-resumable-quadratic-refinement.md](../../150-resumable-quadratic-refinement.md); numeric-prefix
+- [trial_weighted.py](../../scripts/151/trial_weighted.py) — [151-bronze-degree56-refinement.md](../../151-bronze-degree56-refinement.md); numeric-prefix
+- [weighted.py](../../scripts/151/weighted.py) — [151-bronze-degree56-refinement.md](../../151-bronze-degree56-refinement.md); numeric-prefix
+- [directscan.py](../../scripts/153/directscan.py) — [153-finite-difference-noise.md](../../153-finite-difference-noise.md); numeric-prefix
+- [recorrect.py](../../scripts/153/recorrect.py) — [153-finite-difference-noise.md](../../153-finite-difference-noise.md); numeric-prefix
+- [sample.py](../../scripts/153/sample.py) — [153-finite-difference-noise.md](../../153-finite-difference-noise.md); numeric-prefix
+- [scan.py](../../scripts/153/scan.py) — [153-finite-difference-noise.md](../../153-finite-difference-noise.md); numeric-prefix
+- [trialfast.py](../../scripts/153/trialfast.py) — [153-finite-difference-noise.md](../../153-finite-difference-noise.md); numeric-prefix
+- [phase_jet.py](../../scripts/154/phase_jet.py) — [154-analytic-phase-curvature.md](../../154-analytic-phase-curvature.md); numeric-prefix
+- [test_phase_jet.py](../../scripts/154/test_phase_jet.py) — [154-analytic-phase-curvature.md](../../154-analytic-phase-curvature.md); numeric-prefix
+- [test_chain_jet.js](../../scripts/155/test_chain_jet.js) — [155-stationary-action-second-jet.md](../../155-stationary-action-second-jet.md); numeric-prefix
+- [step_jet.py](../../scripts/156/step_jet.py) — [156-chebyshev-step-second-jet.md](../../156-chebyshev-step-second-jet.md); numeric-prefix
+- [test_step_jet.py](../../scripts/156/test_step_jet.py) — [156-chebyshev-step-second-jet.md](../../156-chebyshev-step-second-jet.md); numeric-prefix
+- [residual_jet.py](../../scripts/157/residual_jet.py) — [157-full-residual-second-jet.md](../../157-full-residual-second-jet.md); numeric-prefix
+- [test_residual_jet.py](../../scripts/157/test_residual_jet.py) — [157-full-residual-second-jet.md](../../157-full-residual-second-jet.md); numeric-prefix
+- [optimize.py](../../scripts/158/optimize.py) — [158-analytic-constrained-correction.md](../../158-analytic-constrained-correction.md); numeric-prefix
+- [test_optimize.py](../../scripts/158/test_optimize.py) — [158-analytic-constrained-correction.md](../../158-analytic-constrained-correction.md); numeric-prefix
+- [interpolate.py](../../scripts/159/interpolate.py) — [159-physical-bronze-reconstruction.md](../../159-physical-bronze-reconstruction.md); numeric-prefix
+- [restore_step.py](../../scripts/161/restore_step.py) — [161-bronze-autonomous-refinement-restored.md](../../161-bronze-autonomous-refinement-restored.md); numeric-prefix
+- [physical_trial.py](../../scripts/163/physical_trial.py) — зв'язок не визначений; ambiguous-or-missing-note
+- [trial164.py](../../scripts/164/trial164.py) — [164-first-physical-analytic-correction.md](../../164-first-physical-analytic-correction.md); numeric-prefix
+- [compare.py](../../scripts/165/compare.py) — [165-matched-linear-quadratic-physical.md](../../165-matched-linear-quadratic-physical.md); numeric-prefix
+- [relinearize.py](../../scripts/166/relinearize.py) — [166-physical-relinearization.md](../../166-physical-relinearization.md); numeric-prefix
+- [test_cocycle.py](../../scripts/167/test_cocycle.py) — [167-commutator-cocycle-spectrum.md](../../167-commutator-cocycle-spectrum.md); numeric-prefix
+- [finite.log](../../scripts/168/finite.log) — [168-geometric-multiplier-countercheck.md](../../168-geometric-multiplier-countercheck.md); numeric-prefix
+- [finite.py](../../scripts/168/finite.py) — [168-geometric-multiplier-countercheck.md](../../168-geometric-multiplier-countercheck.md); numeric-prefix
+- [refine.py](../../scripts/169/refine.py) — [169-standard-m4-seed-reconstruction.md](../../169-standard-m4-seed-reconstruction.md); numeric-prefix
+- [sample.py](../../scripts/169/sample.py) — [169-standard-m4-seed-reconstruction.md](../../169-standard-m4-seed-reconstruction.md); numeric-prefix
+- [spectral.log](../../scripts/170/spectral.log) — [170-reversor-transverse-multiplier.md](../../170-reversor-transverse-multiplier.md); numeric-prefix
+- [spectral.py](../../scripts/170/spectral.py) — [170-reversor-transverse-multiplier.md](../../170-reversor-transverse-multiplier.md); numeric-prefix
+- [symmetry.log](../../scripts/170/symmetry.log) — [170-reversor-transverse-multiplier.md](../../170-reversor-transverse-multiplier.md); numeric-prefix
+- [symmetry.py](../../scripts/170/symmetry.py) — [170-reversor-transverse-multiplier.md](../../170-reversor-transverse-multiplier.md); numeric-prefix
+- [check.py](../../scripts/171/check.py) — [171-physical-relevant-field.md](../../171-physical-relevant-field.md); numeric-prefix
+- [response.py](../../scripts/171/response.py) — [171-physical-relevant-field.md](../../171-physical-relevant-field.md); numeric-prefix
+- [cross.py](../../scripts/172/cross.py) — [172-finite-critical-compensation.md](../../172-finite-critical-compensation.md); numeric-prefix
+- [curvature.log](../../scripts/173/curvature.log) — [173-analytic-critical-curvature.md](../../173-analytic-critical-curvature.md); numeric-prefix
+- [curvature.py](../../scripts/173/curvature.py) — [173-analytic-critical-curvature.md](../../173-analytic-critical-curvature.md); numeric-prefix
+- [areas.py](../../scripts/78/areas.py) — [78-period-doubling-area-hierarchy.md](../../78-period-doubling-area-hierarchy.md); numeric-prefix
+- [cascade.py](../../scripts/78/cascade.py) — [78-period-doubling-area-hierarchy.md](../../78-period-doubling-area-hierarchy.md); numeric-prefix
+- [scan.py](../../scripts/78/scan.py) — [78-period-doubling-area-hierarchy.md](../../78-period-doubling-area-hierarchy.md); numeric-prefix
+- [deep.py](../../scripts/79/deep.py) — [79-fixed-parameter-fibonacci-hierarchy.md](../../79-fixed-parameter-fibonacci-hierarchy.md); numeric-prefix
+- [fixed.py](../../scripts/79/fixed.py) — [79-fixed-parameter-fibonacci-hierarchy.md](../../79-fixed-parameter-fibonacci-hierarchy.md); numeric-prefix
+- [more.py](../../scripts/79/more.py) — [79-fixed-parameter-fibonacci-hierarchy.md](../../79-fixed-parameter-fibonacci-hierarchy.md); numeric-prefix
+- [nested.py](../../scripts/79/nested.py) — [79-fixed-parameter-fibonacci-hierarchy.md](../../79-fixed-parameter-fibonacci-hierarchy.md); numeric-prefix
+- [precision.py](../../scripts/79/precision.py) — [79-fixed-parameter-fibonacci-hierarchy.md](../../79-fixed-parameter-fibonacci-hierarchy.md); numeric-prefix
+- [probe.py](../../scripts/79/probe.py) — [79-fixed-parameter-fibonacci-hierarchy.md](../../79-fixed-parameter-fibonacci-hierarchy.md); numeric-prefix
+- [area_dual.py](../../scripts/80/area_dual.py) — [80-golden-critical-circle-action-area.md](../../80-golden-critical-circle-action-area.md); numeric-prefix
+- [checkwind.py](../../scripts/80/checkwind.py) — [80-golden-critical-circle-action-area.md](../../80-golden-critical-circle-action-area.md); numeric-prefix
+- [curve.py](../../scripts/80/curve.py) — [80-golden-critical-circle-action-area.md](../../80-golden-critical-circle-action-area.md); numeric-prefix
+- [dual_orbit.py](../../scripts/80/dual_orbit.py) — [80-golden-critical-circle-action-area.md](../../80-golden-critical-circle-action-area.md); numeric-prefix
+- [even.py](../../scripts/80/even.py) — [80-golden-critical-circle-action-area.md](../../80-golden-critical-circle-action-area.md); numeric-prefix
+- [evencheck.py](../../scripts/80/evencheck.py) — [80-golden-critical-circle-action-area.md](../../80-golden-critical-circle-action-area.md); numeric-prefix
+- [mpcritical.py](../../scripts/80/mpcritical.py) — [80-golden-critical-circle-action-area.md](../../80-golden-critical-circle-action-area.md); numeric-prefix
+- [refine.py](../../scripts/80/refine.py) — [80-golden-critical-circle-action-area.md](../../80-golden-critical-circle-action-area.md); numeric-prefix
+- [threshold.py](../../scripts/80/threshold.py) — [80-golden-critical-circle-action-area.md](../../80-golden-critical-circle-action-area.md); numeric-prefix
+- [analyse.py](../../scripts/89/analyse.py) — [89-golden-critical-flux-scaling.md](../../89-golden-critical-flux-scaling.md); numeric-prefix
+- [gaps.py](../../scripts/89/gaps.py) — [89-golden-critical-flux-scaling.md](../../89-golden-critical-flux-scaling.md); numeric-prefix
+- [check.py](../../scripts/90/check.py) — [90-wedge-golden-critical-scaling.md](../../90-wedge-golden-critical-scaling.md); numeric-prefix
+- [high.py](../../scripts/90/high.py) — [90-wedge-golden-critical-scaling.md](../../90-wedge-golden-critical-scaling.md); numeric-prefix
+- [wedge.py](../../scripts/90/wedge.py) — [90-wedge-golden-critical-scaling.md](../../90-wedge-golden-critical-scaling.md); numeric-prefix
+- [audit.py](../../scripts/91/audit.py) — [91-physical-branch-audit-silver-circle.md](../../91-physical-branch-audit-silver-circle.md); numeric-prefix
+- [lens_audit.py](../../scripts/91/lens_audit.py) — [91-physical-branch-audit-silver-circle.md](../../91-physical-branch-audit-silver-circle.md); numeric-prefix
+- [refine_silver.py](../../scripts/91/refine_silver.py) — [91-physical-branch-audit-silver-circle.md](../../91-physical-branch-audit-silver-circle.md); numeric-prefix
+- [silver_curve.py](../../scripts/91/silver_curve.py) — [91-physical-branch-audit-silver-circle.md](../../91-physical-branch-audit-silver-circle.md); numeric-prefix
+- [silver_scan.py](../../scripts/91/silver_scan.py) — [91-physical-branch-audit-silver-circle.md](../../91-physical-branch-audit-silver-circle.md); numeric-prefix
+- [check.py](../../scripts/92/check.py) — [92-silver-critical-lens.md](../../92-silver-critical-lens.md); numeric-prefix
+- [curve.py](../../scripts/92/curve.py) — [92-silver-critical-lens.md](../../92-silver-critical-lens.md); numeric-prefix
+- [high.py](../../scripts/92/high.py) — [92-silver-critical-lens.md](../../92-silver-critical-lens.md); numeric-prefix
+- [roots.py](../../scripts/92/roots.py) — [92-silver-critical-lens.md](../../92-silver-critical-lens.md); numeric-prefix
+- [scan.py](../../scripts/92/scan.py) — [92-silver-critical-lens.md](../../92-silver-critical-lens.md); numeric-prefix
+- [bronze_curve.py](../../scripts/93/bronze_curve.py) — [93-bronze-critical-lens.md](../../93-bronze-critical-lens.md); numeric-prefix
+- [bronze_scan.py](../../scripts/93/bronze_scan.py) — [93-bronze-critical-lens.md](../../93-bronze-critical-lens.md); numeric-prefix
+- [check.py](../../scripts/93/check.py) — [93-bronze-critical-lens.md](../../93-bronze-critical-lens.md); numeric-prefix
+- [refine.py](../../scripts/93/refine.py) — [93-bronze-critical-lens.md](../../93-bronze-critical-lens.md); numeric-prefix
+- [roots.py](../../scripts/93/roots.py) — [93-bronze-critical-lens.md](../../93-bronze-critical-lens.md); numeric-prefix
+- [track.py](../../scripts/93/track.py) — [93-bronze-critical-lens.md](../../93-bronze-critical-lens.md); numeric-prefix
+- [cross.py](../../scripts/94/cross.py) — [94-standard-map-metallic-scaling.md](../../94-standard-map-metallic-scaling.md); numeric-prefix
+- [precise.py](../../scripts/94/precise.py) — [94-standard-map-metallic-scaling.md](../../94-standard-map-metallic-scaling.md); numeric-prefix
+- [standard.py](../../scripts/94/standard.py) — [94-standard-map-metallic-scaling.md](../../94-standard-map-metallic-scaling.md); numeric-prefix
+
+## Перехресні посилання
+
+- [174-functional-wedge-lens-bridge.md](../../174-functional-wedge-lens-bridge.md) (GEO)
+- [175-binary128-functional-bridge.md](../../175-binary128-functional-bridge.md) (GEO)
+- [180-mackay-1984-and-holographic-scope.md](../../180-mackay-1984-and-holographic-scope.md) (HB)
+- [195-scaling-functions-and-action-ratios.md](../../195-scaling-functions-and-action-ratios.md) (ACT)
+- [261-metallic-twist-code.md](../../261-metallic-twist-code.md) (CODE)
+- [262-metallic-second-twist.md](../../262-metallic-second-twist.md) (CODE)
+- [264-golden-isochronous-code.md](../../264-golden-isochronous-code.md) (CODE)
+- [77-intrinsic-action-scale.md](../../77-intrinsic-action-scale.md) (ACT)

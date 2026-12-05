@@ -1,0 +1,6554 @@
+{
+  "snapshot": "9a5cc8e91974a3fe01b211b85c8fa4e073522a0a",
+  "indexed_at": "c6053e196e8e4a4e1b30442cb8f09c7cf4c89c00",
+  "notes": [
+    {
+      "path": "research/01-wedge-lens-correspondence.md",
+      "blob": "ad0dca0bdfab4c371d7855b8da04401216033583",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 1
+    },
+    {
+      "path": "research/02-linear-resonances.md",
+      "blob": "ac6b8127be16d982d727b753edf9a729b9ec1368",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 2
+    },
+    {
+      "path": "research/03-universal-map.md",
+      "blob": "f6c7a9c9c50e2b3f28ac58875993e193337b2584",
+      "track": "HB",
+      "secondary": [
+        "CODE",
+        "GEO"
+      ],
+      "legacy_number": 3
+    },
+    {
+      "path": "research/04-degenerate-resonance.md",
+      "blob": "4599f72fd4fb5dcc394ca4cc2aecc0d651f326e0",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 4
+    },
+    {
+      "path": "research/05-normal-forms.md",
+      "blob": "1419f8ece205a392fe89be18e3561d8936dff30a",
+      "track": "CODE",
+      "secondary": [],
+      "legacy_number": 5
+    },
+    {
+      "path": "research/06-integrability.md",
+      "blob": "1b032db1aafb82616838230432d2200fffa8b964",
+      "track": "INT",
+      "secondary": [],
+      "legacy_number": 6
+    },
+    {
+      "path": "research/07-complex-periodic-orbits.md",
+      "blob": "b059a212b1454de1aff196c3ce8266dc2b3fe415",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 7
+    },
+    {
+      "path": "research/08-literature-and-novelty.md",
+      "blob": "432bb3059c024714aff6626e599b67b996656800",
+      "track": "PUB",
+      "secondary": [],
+      "legacy_number": 8
+    },
+    {
+      "path": "research/09-open-problems.md",
+      "blob": "2722f124e8bbec62c7d0c6a4df17768f9d3f98a6",
+      "track": "HB",
+      "secondary": [],
+      "legacy_number": 9
+    },
+    {
+      "path": "research/10-proof-audit.md",
+      "blob": "0221bc588251f4da9e890c74b337c8c82ac1eff8",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 10
+    },
+    {
+      "path": "research/100-mechanical-dispersion-mass-scaling.md",
+      "blob": "c7fb635a5d068d5b416cbd81c97b7051b9ff6125",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 100
+    },
+    {
+      "path": "research/101-hybrid-boundary-mass-compensation.md",
+      "blob": "a4f3a07d8113850b11da8a164c80d43295475962",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 101
+    },
+    {
+      "path": "research/102-mobile-bound-field-clock.md",
+      "blob": "ccb4169cfd92eb84a464f497d5a2a0c3070aca2c",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 102
+    },
+    {
+      "path": "research/103-topological-qkink-action-bound.md",
+      "blob": "e03d94ea8df870ec1fead3aacd3c8d45e4ecf01e",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 103
+    },
+    {
+      "path": "research/104-skyrmion-geometric-action-flux.md",
+      "blob": "d2d0e0909887bacb5160ef6aed7f2ce0cfb8639d",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 104
+    },
+    {
+      "path": "research/105-functional-map-spin-phase.md",
+      "blob": "b456cd4461cd9066a1b044b9b9048990f2d2374f",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 105
+    },
+    {
+      "path": "research/106-autonomous-rotor-collision.md",
+      "blob": "fbd2b7a1f492850dfa1329610c886e10c36314ce",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 106
+    },
+    {
+      "path": "research/107-action-scale-research-checkpoint.md",
+      "blob": "2f6212a7852e453d0b892ae36ed4c90d43564ed2",
+      "track": "ACT",
+      "secondary": [
+        "HB",
+        "QNT"
+      ],
+      "legacy_number": 107
+    },
+    {
+      "path": "research/108-higher-metallic-critical-scaling.md",
+      "blob": "cc5143cb18b60f37adbbc4ed65ec24462840dc43",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 108
+    },
+    {
+      "path": "research/109-separatrix-kink-reduction.md",
+      "blob": "c0abaa2826c4dfd2a7cbe8ec452a98dc1f57f06b",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 109
+    },
+    {
+      "path": "research/11-metallic-means.md",
+      "blob": "25ba8a8ff810997a73e1d2fe975d3230d0a81d26",
+      "track": "MET",
+      "secondary": [
+        "CODE",
+        "GEO"
+      ],
+      "legacy_number": 11
+    },
+    {
+      "path": "research/110-logarithmic-map-critical-scaling.md",
+      "blob": "72045ddd227df22bf440c60ed55035fc0d9e90b0",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 110
+    },
+    {
+      "path": "research/111-finite-spacing-kink-correction.md",
+      "blob": "24f5beddced13fe747635fa2bf114be3858ea892",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 111
+    },
+    {
+      "path": "research/112-continuous-kink-phase-map.md",
+      "blob": "5131dc3db8e4ef66e542f89c0187297997c61686",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 112
+    },
+    {
+      "path": "research/113-independent-kink-phases.md",
+      "blob": "9b0aed8f8b058e1b771c5560eee7140840dc8027",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 113
+    },
+    {
+      "path": "research/114-mixed-pinning-criticality.md",
+      "blob": "fe0204481df9a25d0028ae3bd1e9dd0d36bb5871",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 114
+    },
+    {
+      "path": "research/115-odd-pinning-nonlocal-hessian.md",
+      "blob": "f542f3fe379ca190052fd83cde3b15063cc28ce4",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 115
+    },
+    {
+      "path": "research/116-exact-segment-return-map.md",
+      "blob": "cfc2b76822a5a15bac9ae99133c81add9cfc93f6",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 116
+    },
+    {
+      "path": "research/117-core-saddle-action-expansion.md",
+      "blob": "4797351a3a3e49de36186bef50b2dc058a157822",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 117
+    },
+    {
+      "path": "research/118-metallic-composition-area-scaling.md",
+      "blob": "30be3bfa39f7ffab5950900debe0efdcc5388ff0",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 118
+    },
+    {
+      "path": "research/119-full-cycle-geometric-action-scaling.md",
+      "blob": "d9de7e6baf12b607622d647c0aa4f5020640cbc0",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 119
+    },
+    {
+      "path": "research/12-pensive-billiards.md",
+      "blob": "e2de54d2c1b1c5c6203c230a19ce3e653410afca",
+      "track": "INT",
+      "secondary": [],
+      "legacy_number": 12
+    },
+    {
+      "path": "research/120-normalized-period-action-profiles.md",
+      "blob": "663faa7d0c5df079ed9bb745b532a5c40cf18646",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 120
+    },
+    {
+      "path": "research/121-two-endpoint-canonical-gauge.md",
+      "blob": "ef1d6ae0f21223e3dc531be9fb011a680da51f34",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 121
+    },
+    {
+      "path": "research/122-shared-canonical-return-pair.md",
+      "blob": "8355ce98116d762d7b38c8020145440bc4f5393a",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 122
+    },
+    {
+      "path": "research/123-autonomous-pair-normalization.md",
+      "blob": "28a75ccc891e000d906453d87b78670b1818bebc",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 123
+    },
+    {
+      "path": "research/124-standalone-chebyshev-iteration.md",
+      "blob": "261ef106274f5768b83c187be42bc084a079fad3",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 124
+    },
+    {
+      "path": "research/125-reversible-composition-commutator.md",
+      "blob": "5b949a5a3079c7e7b4f0d14cc6e3bfedbda70b14",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 125
+    },
+    {
+      "path": "research/126-commutation-correction.md",
+      "blob": "180539715632c3b8d36f98a837730c098cde8517",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 126
+    },
+    {
+      "path": "research/127-deferred-phase-quantum-renormalization.md",
+      "blob": "c25d6187f7772d0d6d1fa823b7bdcc003284e1b4",
+      "track": "MET",
+      "secondary": [
+        "QNT"
+      ],
+      "legacy_number": 127
+    },
+    {
+      "path": "research/128-physical-parameter-tangent.md",
+      "blob": "aa6facecb47a0d37dfdcf14bf149055eea1aa6ea",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 128
+    },
+    {
+      "path": "research/129-cycle-newton-linearization.md",
+      "blob": "9b80cff003f8ea84d0cfd751c074a5f01bd889df",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 129
+    },
+    {
+      "path": "research/13-literature-mcmillan-qrt.md",
+      "blob": "12db0c92484753adfa09ab18af4fcb0512c4b38d",
+      "track": "INT",
+      "secondary": [],
+      "legacy_number": 13
+    },
+    {
+      "path": "research/130-commutation-penalized-cycle.md",
+      "blob": "134911b83103eeb1e8483dcf4fb414a59addcced",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 130
+    },
+    {
+      "path": "research/131-resolution-and-cross-model.md",
+      "blob": "74694e1060cd196bc3b842536289689d52cbc535",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 131
+    },
+    {
+      "path": "research/132-fourth-metallic-physical-lens.md",
+      "blob": "e9c622871212fb28f7df64d69b36897630ba095c",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 132
+    },
+    {
+      "path": "research/133-high-period-physical-lens.md",
+      "blob": "8becbd01df8fbff9a3818f82e472b2c2f0c9d249",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 133
+    },
+    {
+      "path": "research/134-independent-lens-cycle.md",
+      "blob": "fef80ea6662e368c240eee3840d48473e8f5f87b",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 134
+    },
+    {
+      "path": "research/135-fourth-metallic-gravitational-wedge.md",
+      "blob": "e97f0d60b4c887dd40a4c41d18a51561ee05ea79",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 135
+    },
+    {
+      "path": "research/136-independent-wedge-cycle.md",
+      "blob": "3bd7bdea37142dd1c16cac35b081958943eba9a3",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 136
+    },
+    {
+      "path": "research/137-three-model-resolution-audit.md",
+      "blob": "fc6c328bf10388d894cb4e4de372b598fcb39c33",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 137
+    },
+    {
+      "path": "research/138-silver-bronze-autonomous-composition.md",
+      "blob": "361580a1282dcbc434089bba5c7d45af2ed1db30",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 138
+    },
+    {
+      "path": "research/139-silver-bronze-cycle-audit.md",
+      "blob": "12022871711c52eeb929390209448c11297d0aec",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 139
+    },
+    {
+      "path": "research/14-classical-quantum-correspondence.md",
+      "blob": "069b35f917e432dd82f47f6d1bb909cc0829a3b3",
+      "track": "QNT",
+      "secondary": [
+        "CODE",
+        "ACT"
+      ],
+      "legacy_number": 14
+    },
+    {
+      "path": "research/140-metallic-phase-refinement.md",
+      "blob": "37c0dd0c5d03d1cb326c487eb99b0ff4b54e2092",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 140
+    },
+    {
+      "path": "research/141. Автономна композиція фізичної лінзи.md",
+      "blob": "661d69185223f56a1e308a62dc71f301e6b91ecc",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 141
+    },
+    {
+      "path": "research/142-bronze-lens-mode-control.md",
+      "blob": "5a5b18980b9e50603bef09f467affb770a2f387d",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 142
+    },
+    {
+      "path": "research/143-bronze-multiple-phase-continuation.md",
+      "blob": "2c46ab5926df1fcbbadcf90c796915efdd791400",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 143
+    },
+    {
+      "path": "research/144-exact-residual-transport.md",
+      "blob": "70cd7b8d965c05e767255a5f64d520504f3bae93",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 144
+    },
+    {
+      "path": "research/145-transport-convergence.md",
+      "blob": "b173aab609891222fa81f324d1e5d29aed3c6e1f",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 145
+    },
+    {
+      "path": "research/146-adaptive-transport-refinement.md",
+      "blob": "ff7222df56377a39166cc541d65b0e3e3f02a84e",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 146
+    },
+    {
+      "path": "research/147-direct-commutator-curvature.md",
+      "blob": "f4512f271cb08bd31c4037d2b61bdee784f25552",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 147
+    },
+    {
+      "path": "research/148-guard-constrained-quadratic-refinement.md",
+      "blob": "9194b31a784c8fd0a3cd36af6f4a9fdb3ff4d160",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 148
+    },
+    {
+      "path": "research/149-guard-quadratic-continuation.md",
+      "blob": "0ad3a3bcbb6f644f9e797dc6417c26f374a9184f",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 149
+    },
+    {
+      "path": "research/15-fourier-period-four-action.md",
+      "blob": "b424765c90b86cdb3eb5c421a725c399ed565532",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 15
+    },
+    {
+      "path": "research/150-resumable-quadratic-refinement.md",
+      "blob": "d6ab46ca799b0ca87aacf048efcb9277ef845c5d",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 150
+    },
+    {
+      "path": "research/151-bronze-degree56-refinement.md",
+      "blob": "e45062b5ceb83eb5253beef670ae8e584788ad46",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 151
+    },
+    {
+      "path": "research/152-bronze-degree56-continuation.md",
+      "blob": "91098bdc9070b642fcf33a8c876ecaf5683602fa",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 152
+    },
+    {
+      "path": "research/153-finite-difference-noise.md",
+      "blob": "035eb04ccab0dbcaaf606009726c5caaba4a9a8e",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 153
+    },
+    {
+      "path": "research/154-analytic-phase-curvature.md",
+      "blob": "86f4ed45a0a7526ae4ef76964a04373116cb74b0",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 154
+    },
+    {
+      "path": "research/155-stationary-action-second-jet.md",
+      "blob": "0bc12686261eb918868c2b0e24f76662fa8d7d79",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 155
+    },
+    {
+      "path": "research/156-chebyshev-step-second-jet.md",
+      "blob": "0899b41cc0f7cbfb0a4c685c89fb1ba65c83804d",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 156
+    },
+    {
+      "path": "research/157-full-residual-second-jet.md",
+      "blob": "da4a238839196bbe5d1ecc9eacb02636f3805c62",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 157
+    },
+    {
+      "path": "research/158-analytic-constrained-correction.md",
+      "blob": "25cea870e01b678d314d2bb2b1038e728bd9e74e",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 158
+    },
+    {
+      "path": "research/159-physical-bronze-reconstruction.md",
+      "blob": "c1a805c7e48310b40fa99b51bc539cec48cc4d37",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 159
+    },
+    {
+      "path": "research/16-chaos-uncertainty-otoc.md",
+      "blob": "9d88ade3a8a9fda70b0f586114516a5ad3b6ac38",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 16
+    },
+    {
+      "path": "research/160-complete-bronze-seed-reconstruction.md",
+      "blob": "da660e989fc82114f59090a4c9278734df813c19",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 160
+    },
+    {
+      "path": "research/161-bronze-autonomous-refinement-restored.md",
+      "blob": "940e7798673be4bc04597f3b08cc3cc9ba4ecadd",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 161
+    },
+    {
+      "path": "research/162-second-degree48-refinement-restored.md",
+      "blob": "14db775f845252ec503f331f1e4c38ed60241846",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 162
+    },
+    {
+      "path": "research/164-first-physical-analytic-correction.md",
+      "blob": "a6cbae1b84da854f9063b188e78e6190fe5f827b",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 164
+    },
+    {
+      "path": "research/165-matched-linear-quadratic-physical.md",
+      "blob": "f8786d6e69af3760797cfd69846090416e2de95d",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 165
+    },
+    {
+      "path": "research/166-physical-relinearization.md",
+      "blob": "6c6081848f06773bbab228bcc57e49f72194f60f",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 166
+    },
+    {
+      "path": "research/167-commutator-cocycle-spectrum.md",
+      "blob": "f2d460114f96da521b97d8024d20757941753e15",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 167
+    },
+    {
+      "path": "research/168-geometric-multiplier-countercheck.md",
+      "blob": "32ec2b00c86c00ee637e1e440138e247418dc11f",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 168
+    },
+    {
+      "path": "research/169-standard-m4-seed-reconstruction.md",
+      "blob": "6af9ee5582466586f8c57f1d773a9084defeaa9d",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 169
+    },
+    {
+      "path": "research/17-quantum-research-program.md",
+      "blob": "f42037472e507d118d98d0d41572d1efe5feef97",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 17
+    },
+    {
+      "path": "research/170-reversor-transverse-multiplier.md",
+      "blob": "c246019fec78a66c4faa75a52ba10d8c67c39931",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 170
+    },
+    {
+      "path": "research/171-physical-relevant-field.md",
+      "blob": "d8b653df874a6de2858f7083b99d9b9f42cc5b08",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 171
+    },
+    {
+      "path": "research/172-finite-critical-compensation.md",
+      "blob": "e8ee11d6d6b2c643a160d835f4c7ccd605e849db",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 172
+    },
+    {
+      "path": "research/173-analytic-critical-curvature.md",
+      "blob": "b3d7c79e2daae321feca5f5089aee0e89b25c771",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 173
+    },
+    {
+      "path": "research/174-functional-wedge-lens-bridge.md",
+      "blob": "a052bf71a74358d0c5a7711cd9cc75089f81099d",
+      "track": "GEO",
+      "secondary": [
+        "MET",
+        "CODE"
+      ],
+      "legacy_number": 174
+    },
+    {
+      "path": "research/175-binary128-functional-bridge.md",
+      "blob": "c9000dede9151630899289fc8b0966c3e61a2dc2",
+      "track": "GEO",
+      "secondary": [
+        "MET",
+        "CODE"
+      ],
+      "legacy_number": 175
+    },
+    {
+      "path": "research/176-inversion-symmetry-quotient.md",
+      "blob": "48e289c1228651b7427a3c6e46ce5bbeb4632e97",
+      "track": "MET",
+      "secondary": [
+        "CODE"
+      ],
+      "legacy_number": 176
+    },
+    {
+      "path": "research/177-quotient-class-cross-model.md",
+      "blob": "b7c4fcee5306df15a92caa8fc6b1c48d6b0f68c8",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 177
+    },
+    {
+      "path": "research/178-high-period-quotient-lens.md",
+      "blob": "84c2fd82b0ab0bb7ab8d832f504dcf2f5193a668",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 178
+    },
+    {
+      "path": "research/179-symmetry-renormalization-literature.md",
+      "blob": "4c651aeae7f7b5f9542226ea53b769b8b38e8430",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 179
+    },
+    {
+      "path": "research/18-publication-plan.md",
+      "blob": "3e9525259ef36a44e439dd29e64f6fa8632c6659",
+      "track": "PUB",
+      "secondary": [],
+      "legacy_number": 18
+    },
+    {
+      "path": "research/180-mackay-1984-and-holographic-scope.md",
+      "blob": "3d7ff8f01e28dc5c3c03f9ed4306f108523a7ace",
+      "track": "HB",
+      "secondary": [
+        "MET"
+      ],
+      "legacy_number": 180
+    },
+    {
+      "path": "research/181-tilted-wedge-crescent-bridge.md",
+      "blob": "923df505eb086bf45b95bec3d3e1c3cf8aac2531",
+      "track": "GEO",
+      "secondary": [
+        "CODE",
+        "SEP"
+      ],
+      "legacy_number": 181
+    },
+    {
+      "path": "research/182-resonant-wedge-crescent-bridge.md",
+      "blob": "cb005c5f5ea987fb5454405e8aa04976ab93b475",
+      "track": "GEO",
+      "secondary": [
+        "CODE",
+        "SEP"
+      ],
+      "legacy_number": 182
+    },
+    {
+      "path": "research/183-detuned-satellite-obstruction.md",
+      "blob": "6ded4687a1c6d12bb277aebbb86e7e19ad61558f",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 183
+    },
+    {
+      "path": "research/184-symmetry-guided-crescent-continuation.md",
+      "blob": "40accff34eb34dec327768f9088ee8f7a3ddfabe",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 184
+    },
+    {
+      "path": "research/185-degenerate-crescent-resonance.md",
+      "blob": "8fbe036cf08f31dea18e2ac2a643d82885e0094b",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 185
+    },
+    {
+      "path": "research/186-crescent-radius-unfolding.md",
+      "blob": "b1322ffcb88a366d4116c51e8a6ad18a7e92ab3c",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 186
+    },
+    {
+      "path": "research/187-crescent-nonlinear-stability.md",
+      "blob": "60bc329a9fdc92dc6c0bbbee1db16284ff9c4635",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 187
+    },
+    {
+      "path": "research/188-golden-wedge-instability.md",
+      "blob": "54e9d12b6e93b9e6fd2600e74a3d38feedfebfce",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 188
+    },
+    {
+      "path": "research/189-tilted-wedge-instability.md",
+      "blob": "a8a73b6848e8be43180da05b16801639d95e5167",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 189
+    },
+    {
+      "path": "research/19-phase-coordinate-literature-audit.md",
+      "blob": "1c5d7d5ee8f04b71ebe1b99dcc2a14658cb063ad",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 19
+    },
+    {
+      "path": "research/190-golden-wedge-exact-unfolding.md",
+      "blob": "f82d5526b0b2c63f4f4eadab76fb2d9c3476c198",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 190
+    },
+    {
+      "path": "research/191-golden-wedge-resonant-area.md",
+      "blob": "5674f21e357c1221de5a2347cd62993eadd7a4a0",
+      "track": "ACT",
+      "secondary": [
+        "SEP"
+      ],
+      "legacy_number": 191
+    },
+    {
+      "path": "research/192-effective-action-planck-scale.md",
+      "blob": "a08286487ed79683890564499b1a867c25644295",
+      "track": "ACT",
+      "secondary": [
+        "QNT",
+        "SEP"
+      ],
+      "legacy_number": 192
+    },
+    {
+      "path": "research/193-crescent-resonant-areas.md",
+      "blob": "d2f0a6c2dd4ca82899654ac6a23b4d082d57eebb",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 193
+    },
+    {
+      "path": "research/194-crescent-area-ratio-unfolding.md",
+      "blob": "2b37972ae38632f6cb0be9980ba8bcfb6ef93fc1",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 194
+    },
+    {
+      "path": "research/195-scaling-functions-and-action-ratios.md",
+      "blob": "c2a659b680b074a79ed4c2bce2e9fc3f2723489e",
+      "track": "ACT",
+      "secondary": [
+        "MET",
+        "SEP"
+      ],
+      "legacy_number": 195
+    },
+    {
+      "path": "research/196-crescent-negative-detuning.md",
+      "blob": "6ff867fa044b7abe911440987dc23a35b4f8bd0d",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 196
+    },
+    {
+      "path": "research/197-crescent-action-equality.md",
+      "blob": "b6bcc060e3244439d37c10cb3286002f6d940dd6",
+      "track": "ACT",
+      "secondary": [
+        "SEP"
+      ],
+      "legacy_number": 197
+    },
+    {
+      "path": "research/198-crescent-manifold-section.md",
+      "blob": "c049e0167cf3d981ec16a734ac7889421137ee46",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 198
+    },
+    {
+      "path": "research/199-crescent-local-manifold-parameterizations.md",
+      "blob": "b9a856592959ff517c0623d84885439e118737fb",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 199
+    },
+    {
+      "path": "research/20-shifted-lens-inverse-design.md",
+      "blob": "9ee8d48ed8f1fed9c1f9c4e3d8965e03753027ce",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 20
+    },
+    {
+      "path": "research/200-crescent-nonlinear-manifold-section.md",
+      "blob": "eb53fafd2c18635f33841753a2f71ac4ec2fd49f",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 200
+    },
+    {
+      "path": "research/201-crescent-beyond-all-orders-splitting.md",
+      "blob": "6de144e3f5c8ca238c831502c8fb5c1654aa8aed",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 201
+    },
+    {
+      "path": "research/202-crescent-complex-time-singularity.md",
+      "blob": "14c3d5b834d8330660163de3f29e8a1e969dfbae",
+      "track": "SEP",
+      "secondary": [],
+      "legacy_number": 202
+    },
+    {
+      "path": "research/203-research-synthesis-publication-roadmap.md",
+      "blob": "ad9c5dc1877050e861dbe2d4767aa5b70a2055f7",
+      "track": "HB",
+      "secondary": [
+        "PUB"
+      ],
+      "legacy_number": 203
+    },
+    {
+      "path": "research/204-literature-audit-and-prior-art.md",
+      "blob": "a4b713635f401041ac6e6ede5f8d0488db5215fd",
+      "track": "PUB",
+      "secondary": [],
+      "legacy_number": 204
+    },
+    {
+      "path": "research/205-circular-billiard-map-prior-art.md",
+      "blob": "e416f0044eed567397c95b38803437eac49d58a1",
+      "track": "PUB",
+      "secondary": [],
+      "legacy_number": 205
+    },
+    {
+      "path": "research/206-alternating-holographic-circular-maps.md",
+      "blob": "86696dc05ce3d9b279b0b8a30fcb1684106faadb",
+      "track": "GEO",
+      "secondary": [
+        "HB",
+        "CODE"
+      ],
+      "legacy_number": 206
+    },
+    {
+      "path": "research/207-magnetic-lens.md",
+      "blob": "bcd18a0e70b3591e2c4f58580f7eeae4dfe2f295",
+      "track": "MAG",
+      "secondary": [
+        "GEO",
+        "CODE"
+      ],
+      "legacy_number": 207
+    },
+    {
+      "path": "research/208-golden-magnetic-lens.md",
+      "blob": "1d2114f76fafadc6e9d86eab07933caa6c804152",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 208
+    },
+    {
+      "path": "research/209-magnetic-circle.md",
+      "blob": "8081a372a3a51ddc31cf6b9a01e6176b768d5530",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 209
+    },
+    {
+      "path": "research/21-shifted-lens-higher-order.md",
+      "blob": "26322d2ecef55f9af73b2473d80b647da03c5a7b",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 21
+    },
+    {
+      "path": "research/210-magnetic-invariants.md",
+      "blob": "1b0044394782aa2c8d15136577cfbb5cfaa5193b",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 210
+    },
+    {
+      "path": "research/211-magnetic-midpoint.md",
+      "blob": "c234741f4b20372dedd5abe3bc29ad4750dd336d",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 211
+    },
+    {
+      "path": "research/212-magnetic-T.md",
+      "blob": "e7524af64c220a95bc125fbf1e50aa2a50247ddc",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 212
+    },
+    {
+      "path": "research/213-magnetic-midplane.md",
+      "blob": "ee5a210e75989a05049f151de8d61bb80e00c9a1",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 213
+    },
+    {
+      "path": "research/214-magnetic-golden-jet.md",
+      "blob": "fe56a2d1e2517a53e4ddc251c8c76f411bc7f6ae",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 214
+    },
+    {
+      "path": "research/215-magnetic-critical-jet.md",
+      "blob": "e8965cb91a8be4688fe61bf8865105f0e15c222c",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 215
+    },
+    {
+      "path": "research/216-magnetic-physical-invariants.md",
+      "blob": "174c5162c79561ab4c31fc33193b1d3889f786a6",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 216
+    },
+    {
+      "path": "research/217-magnetic-pseudomomentum.md",
+      "blob": "dc698aec39792ae81ffef40f30fb362fa5f9f237",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 217
+    },
+    {
+      "path": "research/218-magnetic-midpoint-generator.md",
+      "blob": "f3f70790cd5c544f2c622752fb717224d25e5cd7",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 218
+    },
+    {
+      "path": "research/219-magnetic-discrete-action.md",
+      "blob": "08b63ab09549afaeb3c3d409c9d12ffaeb2bcb21",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 219
+    },
+    {
+      "path": "research/22-shifted-lens-formal-conjugacy.md",
+      "blob": "604fe3ed5393feac51845546b54be1fa3c0e9f26",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 22
+    },
+    {
+      "path": "research/220-magnetic-flux-axis-code.md",
+      "blob": "cabb7751ad5cbd8d6a32c27fe7141f4a01817099",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 220
+    },
+    {
+      "path": "research/221-magnetic-symplectic-average.md",
+      "blob": "2cd3e34ceaab05a14468865cec3392d6b256eee3",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 221
+    },
+    {
+      "path": "research/222-magnetic-seventh-obstruction.md",
+      "blob": "b1c92bfca5a19a27bc641083a1a841adaf506e67",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 222
+    },
+    {
+      "path": "research/223-magnetic-cycle-action.md",
+      "blob": "cd565b4da877a735786040ab86f3305314f69abb",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 223
+    },
+    {
+      "path": "research/224-magnetic-sector-action.md",
+      "blob": "3e02d6796ba21e1223dd8863cc8728a37714a6a5",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 224
+    },
+    {
+      "path": "research/225-magnetic-sector-split.md",
+      "blob": "88204b9a515604ab39c8a54d2a96a87beaa03422",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 225
+    },
+    {
+      "path": "research/226-geometric-distance-map.md",
+      "blob": "74b6af7735898d1e630c865432d70be3bea3d116",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 226
+    },
+    {
+      "path": "research/227-magnetic-projected-shift.md",
+      "blob": "14d1416cf23395e647a227b161695cb321bf7058",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 227
+    },
+    {
+      "path": "research/228-magnetic-midline-map.md",
+      "blob": "8ce72d920d291137b4508d3ba611227666962d57",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 228
+    },
+    {
+      "path": "research/229-magnetic-axis-height.md",
+      "blob": "48d5eedaf20b8c93a038015f783350236088941b",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 229
+    },
+    {
+      "path": "research/23-quantum-inverse-spectrum.md",
+      "blob": "2231a0b7908d699fedcfb3b79b218c1e120f06d5",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 23
+    },
+    {
+      "path": "research/230-magnetic-vertical-shift.md",
+      "blob": "41126133793fe1fa21500714da32dd509b9a77cd",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 230
+    },
+    {
+      "path": "research/231-magnetic-symmetric-shift.md",
+      "blob": "0d638bd582abbf71465d65a99c50f7591eaeb64d",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 231
+    },
+    {
+      "path": "research/232-magnetic-reparam-obstruction.md",
+      "blob": "8a35f0fa53af69c28cfc613d70430a22a50d8ff2",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 232
+    },
+    {
+      "path": "research/233-magnetic-triangle-areas.md",
+      "blob": "b929623d6ddf427e6c7718413c724af4ef3cc667",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 233
+    },
+    {
+      "path": "research/234-magnetic-flight-pair.md",
+      "blob": "2419c2701c43ef342a6fbde6df08fa59af1f3052",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 234
+    },
+    {
+      "path": "research/235-magnetic-chord-midpoint.md",
+      "blob": "6f71cfa2b026b468aadbd364b89dce2f97d5ffab",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 235
+    },
+    {
+      "path": "research/236-magnetic-transfer-factor.md",
+      "blob": "a752494c8555a0d44ce8693e6b822faece627382",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 236
+    },
+    {
+      "path": "research/237-magnetic-inverted-wedge.md",
+      "blob": "dd88d280e42eb26e5f2b85f8d38283c6e1e4ec4c",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 237
+    },
+    {
+      "path": "research/238-magnetic-projective-curvature.md",
+      "blob": "febd967759a64c538f584fd32e71145163055e21",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 238
+    },
+    {
+      "path": "research/239-magnetic-two-vertex-strip.md",
+      "blob": "8ef4b1ac307188b57375c7ee276635593478d62f",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 239
+    },
+    {
+      "path": "research/24-constrained-quantum-inverse.md",
+      "blob": "542af79bced16ed6cfd304ef16ae6c88266297ab",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 24
+    },
+    {
+      "path": "research/240-magnetic-M-corridor.md",
+      "blob": "153668066915e5b5252cf90ba77c09aac014d765",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 240
+    },
+    {
+      "path": "research/241-magnetic-escape-area.md",
+      "blob": "f05d91d126dc0d37f58fd6a9122b92b9620bb306",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 241
+    },
+    {
+      "path": "research/242-magnetic-stationary-code.md",
+      "blob": "3f8d50446dd798a1971e753ae2dfd9819cff791c",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 242
+    },
+    {
+      "path": "research/243-magnetic-fixed-charts.md",
+      "blob": "f8c475dbf75d5e0d8d5cdc5bb2cefef3bfe2fece",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 243
+    },
+    {
+      "path": "research/244-magnetic-mixed-invariants.md",
+      "blob": "6006a11c1a9da644e6907f02867e9af0584d1fd2",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 244
+    },
+    {
+      "path": "research/245-magnetic-single-code.md",
+      "blob": "b9bd635e2f5c150a555c7931f2bcc9341aba594b",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 245
+    },
+    {
+      "path": "research/246-magnetic-axis-continuation.md",
+      "blob": "71b38d4d8ee0a86d5e8860a542c23ee42de57e89",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 246
+    },
+    {
+      "path": "research/247-magnetic-boundary-compatibility.md",
+      "blob": "0f07fd011a2b79b431961d4f11d0d4ff3698a9cb",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 247
+    },
+    {
+      "path": "research/248-magnetic-compatibility-structure.md",
+      "blob": "f10abadcda975c7d96e49721abf4aaf7b27ea302",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 248
+    },
+    {
+      "path": "research/249-magnetic-degree15.md",
+      "blob": "e16da39b69c74b2c805b113948c797e308fb91d8",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 249
+    },
+    {
+      "path": "research/25-shifted-gravitational-wedge.md",
+      "blob": "ec1aa1850dbf8dbacf125de003284ca649cf19d1",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 25
+    },
+    {
+      "path": "research/250-magnetic-formal-conjugacy.md",
+      "blob": "7bcd0b3d56244556ef95edc8d19078a066ec816f",
+      "track": "MAG",
+      "secondary": [
+        "CODE"
+      ],
+      "legacy_number": 250
+    },
+    {
+      "path": "research/251-magnetic-compatibility-conditioning.md",
+      "blob": "3dc8acfee4c78d91f4fcf55db8e6ec59a3543611",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 251
+    },
+    {
+      "path": "research/252-magnetic-actual-residuals.md",
+      "blob": "da1fd310976de9274eeeaec37d6d40075840315a",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 252
+    },
+    {
+      "path": "research/253-magnetic-stable-internal-inverse.md",
+      "blob": "e588f0938a1115d4aa715963bf655cc0847b69ec",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 253
+    },
+    {
+      "path": "research/254-magnetic-characteristic-period.md",
+      "blob": "47c8ad15a1dfb61f9fff2eb2173b41db4923ff3a",
+      "track": "MAG",
+      "secondary": [
+        "SEP"
+      ],
+      "legacy_number": 254
+    },
+    {
+      "path": "research/255-magnetic-action-variation.md",
+      "blob": "646d61f9554bb2563e7d012b4da42c89465edabb",
+      "track": "MAG",
+      "secondary": [],
+      "legacy_number": 255
+    },
+    {
+      "path": "research/256-magnetic-discrete-cohomology.md",
+      "blob": "dca659076d74eee35040d20ca63cf970ababf43b",
+      "track": "MAG",
+      "secondary": [
+        "SEP"
+      ],
+      "legacy_number": 256
+    },
+    {
+      "path": "research/257-magnetic-complex-separatrices.md",
+      "blob": "b24df07c97eb34734e49f9c67c37cc3c049472dc",
+      "track": "MAG",
+      "secondary": [
+        "SEP"
+      ],
+      "legacy_number": 257
+    },
+    {
+      "path": "research/258-two-simple-lenses.md",
+      "blob": "31349e49f0469bc75586199ff79b4d4f9a15f6cd",
+      "track": "GEO",
+      "secondary": [
+        "HB",
+        "CODE"
+      ],
+      "legacy_number": 258
+    },
+    {
+      "path": "research/259-magnetic-sectorial-curves.md",
+      "blob": "a089894c0fe47805b7d531a1049f81d98a0b5dd8",
+      "track": "MAG",
+      "secondary": [
+        "SEP"
+      ],
+      "legacy_number": 259
+    },
+    {
+      "path": "research/26-shifted-wedge-quantum-control.md",
+      "blob": "c01023b3212e9cbc79360fe2a163c6db522c6caa",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 26
+    },
+    {
+      "path": "research/260-functional-code-classification.md",
+      "blob": "c969dbe0bd22d4b561b7aca0d0c102ed97b6d40e",
+      "track": "HB",
+      "secondary": [
+        "CODE",
+        "GEO"
+      ],
+      "legacy_number": 260
+    },
+    {
+      "path": "research/261-metallic-twist-code.md",
+      "blob": "81d0bfdbc7aea578ce509bf97038e9794734d5e9",
+      "track": "CODE",
+      "secondary": [
+        "MET"
+      ],
+      "legacy_number": 261
+    },
+    {
+      "path": "research/262-metallic-second-twist.md",
+      "blob": "d32888d653af5f72254ad6f4c40cae27fee8235d",
+      "track": "CODE",
+      "secondary": [
+        "MET"
+      ],
+      "legacy_number": 262
+    },
+    {
+      "path": "research/263-magnetic-gevrey-summability.md",
+      "blob": "d37adbcac4eee4fcb65976210b0b680a7f729a0f",
+      "track": "MAG",
+      "secondary": [
+        "SEP"
+      ],
+      "legacy_number": 263
+    },
+    {
+      "path": "research/264-golden-isochronous-code.md",
+      "blob": "b930c5c37a270103e5c1614ebf4e141c14b20d2e",
+      "track": "CODE",
+      "secondary": [
+        "MET"
+      ],
+      "legacy_number": 264
+    },
+    {
+      "path": "research/27-universal-function-inverse.md",
+      "blob": "c9676c1a5efb89a72dc2ac9a96f5a66b918d8192",
+      "track": "CODE",
+      "secondary": [],
+      "legacy_number": 27
+    },
+    {
+      "path": "research/28-universal-convergence.md",
+      "blob": "c4839dc49b356e107dc748921cc934f0771ac849",
+      "track": "CODE",
+      "secondary": [],
+      "legacy_number": 28
+    },
+    {
+      "path": "research/29-universal-four-coefficient-smooth.md",
+      "blob": "ba43d304ac7e1b0d5ff0814bbed26940b5162e4d",
+      "track": "CODE",
+      "secondary": [],
+      "legacy_number": 29
+    },
+    {
+      "path": "research/30-oscillator-analytic-inverse.md",
+      "blob": "dba869dd853a987140415677a03b3595144c7e0f",
+      "track": "CODE",
+      "secondary": [],
+      "legacy_number": 30
+    },
+    {
+      "path": "research/31-anharmonic-analytic-inverse.md",
+      "blob": "c62cc2d769abef2b5c49371214e7d52b14159851",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 31
+    },
+    {
+      "path": "research/32-oscillator-geometric-inverse.md",
+      "blob": "d126d4a0c49862a48c9bdde26794946c64e38d82",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 32
+    },
+    {
+      "path": "research/33-oscillator-wall-high-order.md",
+      "blob": "7a440c7aafbdb8f1b1a6f28af3834e2afdfb1432",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 33
+    },
+    {
+      "path": "research/34-shifted-semicircle-universal-map.md",
+      "blob": "7e424cc758254662b3ed203017e908ebd22559d8",
+      "track": "GEO",
+      "secondary": [
+        "HB",
+        "CODE"
+      ],
+      "legacy_number": 34
+    },
+    {
+      "path": "research/35-shifted-semicircle-literature-audit.md",
+      "blob": "9ddeae0c7215f8b954ba8e5cc0ccd8d788952c0a",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 35
+    },
+    {
+      "path": "research/36-integrable-single-delay-lens.md",
+      "blob": "22d1f89f8ae26aa1f7adccf71039c88ed6827ed5",
+      "track": "INT",
+      "secondary": [],
+      "legacy_number": 36
+    },
+    {
+      "path": "research/37-anharmonic-fixed-k.md",
+      "blob": "c791a97000fd4dda7f7cee29b52f5ec8147aa4d6",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 37
+    },
+    {
+      "path": "research/38-two-potential-order8.md",
+      "blob": "5cf3b20120e68390e05a1e01ef999ba9b4653e94",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 38
+    },
+    {
+      "path": "research/39-exact-quantum-mcmillan.md",
+      "blob": "bd8f6f55aca66dcdb22c574f560b3af278a1b47a",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 39
+    },
+    {
+      "path": "research/40-cylinder-inverse-and-spheroidal-phases.md",
+      "blob": "e2486f2a9484c068140a7ddc7c1bbeab632681c5",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 40
+    },
+    {
+      "path": "research/41-qrt-quantum-and-hermite-rigidity.md",
+      "blob": "b5ec4c23378113b98d7ec8f42edef981bee12a80",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 41
+    },
+    {
+      "path": "research/42-higher-integrals-and-quantum-pentagon.md",
+      "blob": "b794c22b0efe2a4d8a70c186acc26849141fdd0b",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 42
+    },
+    {
+      "path": "research/43-programmed-semicircle-kerr.md",
+      "blob": "6c10bbdec4313c51e5eba67d142aa95d04709928",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 43
+    },
+    {
+      "path": "research/44-lipschitz-obstruction-and-pattern-functions.md",
+      "blob": "15ef255a456d9703555cccbba26e15b9e41a530d",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 44
+    },
+    {
+      "path": "research/45-pattern-newton-resonances.md",
+      "blob": "1f578f5518997cfb0033a8a9bc6551d75dcc85b6",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 45
+    },
+    {
+      "path": "research/46-two-wall-pattern-correction.md",
+      "blob": "a94d6a2403cc495ee1aa1b27dbfbf00b5b6172d5",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 46
+    },
+    {
+      "path": "research/47-quartic-two-wall-nullspace.md",
+      "blob": "787303c660fc48e6a01fa8e5f50c7327146d11b5",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 47
+    },
+    {
+      "path": "research/48-quartic-third-order.md",
+      "blob": "44b232f79460439d64f117dacb1c18b417eff094",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 48
+    },
+    {
+      "path": "research/49-quartic-all-order-recursion.md",
+      "blob": "1a5d04c2983876ca82d6c03c3fb7ac409b0b2f2a",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 49
+    },
+    {
+      "path": "research/50-quartic-coefficient-growth.md",
+      "blob": "ba7fcbb80534e0d15bca85c00d08accbfb1a6234",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 50
+    },
+    {
+      "path": "research/51-classical-resonance-growth.md",
+      "blob": "ff71c1a51aac2fc9d0a440faadf3d9e7d989d131",
+      "track": "CODE",
+      "secondary": [],
+      "legacy_number": 51
+    },
+    {
+      "path": "research/52-resonance-prediction-test.md",
+      "blob": "af8087e33391fd280becfa5ba157e2f05bcf1412",
+      "track": "CODE",
+      "secondary": [],
+      "legacy_number": 52
+    },
+    {
+      "path": "research/53-resonance-exponent-mechanism.md",
+      "blob": "450119f4e0f5203c6cea7680aa7ab61ff02bfaf8",
+      "track": "CODE",
+      "secondary": [],
+      "legacy_number": 53
+    },
+    {
+      "path": "research/54-resonance-amplitudes.md",
+      "blob": "fde156396cae341cb4505a9e5a4e71ed8628b07c",
+      "track": "CODE",
+      "secondary": [],
+      "legacy_number": 54
+    },
+    {
+      "path": "research/55-two-wall-resonance-control.md",
+      "blob": "f1bba1265897ba30b8bb59c342c6754d6342a0b3",
+      "track": "CODE",
+      "secondary": [],
+      "legacy_number": 55
+    },
+    {
+      "path": "research/56-minimal-asymmetry-test.md",
+      "blob": "82944388b5caaae8fdb6a3673a9904c339a44449",
+      "track": "CODE",
+      "secondary": [],
+      "legacy_number": 56
+    },
+    {
+      "path": "research/57-variational-profile-optimization.md",
+      "blob": "bc02aa28fa471db3525509ef65927eb85d3b5104",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 57
+    },
+    {
+      "path": "research/58-direct-functional-optimization.md",
+      "blob": "037b078a0642c9613ae4f05980dc4f944b8a7374",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 58
+    },
+    {
+      "path": "research/59-quantum-functional-correction.md",
+      "blob": "0c65d59111cebefde445d930b3f10a17fedff751",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 59
+    },
+    {
+      "path": "research/60-multiple-spectral-laws.md",
+      "blob": "16e45d800fdfcb6e76b75a8643453b8abc142f8d",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 60
+    },
+    {
+      "path": "research/61-fractional-basis-test.md",
+      "blob": "da74418b22a94fd1bd8d39f72a9b57e322f1f342",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 61
+    },
+    {
+      "path": "research/62-physical-anharmonic-oscillator.md",
+      "blob": "25cc66518ca87df1462f4e65920173178aa78615",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 62
+    },
+    {
+      "path": "research/63-universal-billiard-goal.md",
+      "blob": "b3838404c78914256a4834c46acf36a8ea18d15c",
+      "track": "HB",
+      "secondary": [
+        "GEO",
+        "CODE",
+        "QNT"
+      ],
+      "legacy_number": 63
+    },
+    {
+      "path": "research/64-jacobi-metric-and-boundary-synthesis.md",
+      "blob": "a3de456a36b71381b0613ef12001f45040d19280",
+      "track": "GEO",
+      "secondary": [],
+      "legacy_number": 64
+    },
+    {
+      "path": "research/65-holographic-billiards.md",
+      "blob": "bf443ec4b68699d11aed8b7403d78c7c80b8093a",
+      "track": "HB",
+      "secondary": [
+        "GEO",
+        "CODE"
+      ],
+      "legacy_number": 65
+    },
+    {
+      "path": "research/66-inverse-quantum-wedge.md",
+      "blob": "bdd25676cc741d8389b41fdfe9209f52c5141826",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 66
+    },
+    {
+      "path": "research/67-wedge-floquet-returns.md",
+      "blob": "c18b77136bd19a8c0ccf7d505276ab10ed6b9be4",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 67
+    },
+    {
+      "path": "research/68-golden-wedge-spectral-unfolding.md",
+      "blob": "764ab4083a598591b389e440df54a4cc5b8e5ae8",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 68
+    },
+    {
+      "path": "research/69-period-three-quantum-resonance.md",
+      "blob": "9b829387ab7b30477fe6195e6ebdcaf8dfd1300c",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 69
+    },
+    {
+      "path": "research/70-period-three-six-normal-forms.md",
+      "blob": "601715385cffaf2932f688932e8cea2bcf17bd6a",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 70
+    },
+    {
+      "path": "research/71-asymmetric-period-six-resonance.md",
+      "blob": "b8b5c14059309596ad47c910f04354a95d5dd23b",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 71
+    },
+    {
+      "path": "research/72-competing-three-six-resonances.md",
+      "blob": "fb1332dd73f1422f9680258d7c0592ac9e399666",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 72
+    },
+    {
+      "path": "research/73-tunneling-multiplet-asymptotics.md",
+      "blob": "40c5a52b922e608eb727cd7c9891e5dd6a6c58fe",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 73
+    },
+    {
+      "path": "research/74-full-map-quasimodes.md",
+      "blob": "3961054a94548f69b20f7a1ded102c37688ae40f",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 74
+    },
+    {
+      "path": "research/75-rotor-multiplets-in-quantum-map.md",
+      "blob": "5930b910f4e98b4d3d8e6a3b02c0ea1d67499b8a",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 75
+    },
+    {
+      "path": "research/76-physical-airy-wall-operator.md",
+      "blob": "169eb792ee289bdaf61a3d4ccc243684c1e0c219",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 76
+    },
+    {
+      "path": "research/76-physical-quantum-wall.md",
+      "blob": "f05d27e22b8b9066ef071ac4caed392bf173b9b0",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 76
+    },
+    {
+      "path": "research/77-intrinsic-action-scale.md",
+      "blob": "ca62dd6342f6ee38caf2a5342afd826c9824060c",
+      "track": "ACT",
+      "secondary": [
+        "QNT",
+        "MET"
+      ],
+      "legacy_number": 77
+    },
+    {
+      "path": "research/78-period-doubling-area-hierarchy.md",
+      "blob": "82a8e2d6361489641346776fbff5db394759e0e9",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 78
+    },
+    {
+      "path": "research/79-fixed-parameter-fibonacci-hierarchy.md",
+      "blob": "0366b20fc057671b27ae434bebd037df78356b64",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 79
+    },
+    {
+      "path": "research/80-golden-critical-circle-action-area.md",
+      "blob": "ff3fe33282954ff145d17a59ba651e29871ce3db",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 80
+    },
+    {
+      "path": "research/81-quantum-test-intrinsic-action.md",
+      "blob": "e2ae840c88086a1ff987b79c9632e86562bb5c34",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 81
+    },
+    {
+      "path": "research/82-rational-barrier-flux.md",
+      "blob": "516c5f8285ac32f86b0eec5ea913220bac4460b1",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 82
+    },
+    {
+      "path": "research/83-local-quantum-transport-lobes.md",
+      "blob": "80b6e14aefbdb7d394376ff955d76b5c745f6167",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 83
+    },
+    {
+      "path": "research/84-quantum-lobe-transmission.md",
+      "blob": "0d91dee1bfef8082e644626b96cda65a390d6444",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 84
+    },
+    {
+      "path": "research/85-adaptive-metaplectic-transport.md",
+      "blob": "efd695ea68edff743ddff4bbb8aed109a7e01860",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 85
+    },
+    {
+      "path": "research/86-independent-boundary-strip-transport.md",
+      "blob": "12b18ec8db6c369a685827bd02d2567315203df2",
+      "track": "QNT",
+      "secondary": [],
+      "legacy_number": 86
+    },
+    {
+      "path": "research/87-collective-transport-action.md",
+      "blob": "3335cc4bb31c9465d0d834bc5323b7ac2518e4de",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 87
+    },
+    {
+      "path": "research/88-terminal-limit-collective-flux.md",
+      "blob": "56194d3838d62fd3a1e9fc1615b061076de1e3d6",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 88
+    },
+    {
+      "path": "research/89-golden-critical-flux-scaling.md",
+      "blob": "cee929470d96e6e5ae9af9d6d023fed932fe49d1",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 89
+    },
+    {
+      "path": "research/90-wedge-golden-critical-scaling.md",
+      "blob": "7f65fc3fbc9be3bfae3986e1b9a7f4682b4e2dc4",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 90
+    },
+    {
+      "path": "research/91-physical-branch-audit-silver-circle.md",
+      "blob": "2fb9cdb6d4aaef89ef97777ca5dac7a91d47b80f",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 91
+    },
+    {
+      "path": "research/92-silver-critical-lens.md",
+      "blob": "baa7fcf6ba4f84f7d3fa3393c2ec4e80c9f3c436",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 92
+    },
+    {
+      "path": "research/93-bronze-critical-lens.md",
+      "blob": "eeae2734592a3306e11528152f3a3c942183a60b",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 93
+    },
+    {
+      "path": "research/94-standard-map-metallic-scaling.md",
+      "blob": "78203812abf904beb591e2904b65d1e43f4e52b6",
+      "track": "MET",
+      "secondary": [],
+      "legacy_number": 94
+    },
+    {
+      "path": "research/95-classical-spectrum-action-phase.md",
+      "blob": "89b0d6f0aec686a22a7824f0135415af9ea18f89",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 95
+    },
+    {
+      "path": "research/96-boundary-phase-lift.md",
+      "blob": "36c41d8e62358574608a317326b76a1a5a94ca87",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 96
+    },
+    {
+      "path": "research/97-resonant-boundary-frequency-selection.md",
+      "blob": "db68d4db895072477307cc41ecdd9307202b1e6a",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 97
+    },
+    {
+      "path": "research/98-autonomous-wave-particle-locking.md",
+      "blob": "5be3eb9df59fc41bc15f60be64bfb1a88ba3e562",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 98
+    },
+    {
+      "path": "research/99-mobile-classical-wave-packet.md",
+      "blob": "5330670d401d515e50a1bd712acac299646f8ce6",
+      "track": "ACT",
+      "secondary": [],
+      "legacy_number": 99
+    }
+  ],
+  "support": [
+    {
+      "path": "research/checkpoints/159/batch000.txt",
+      "track": "MET",
+      "notes": [
+        "research/159-physical-bronze-reconstruction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 159
+    },
+    {
+      "path": "research/checkpoints/159/manifest.json",
+      "track": "MET",
+      "notes": [
+        "research/159-physical-bronze-reconstruction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 159
+    },
+    {
+      "path": "research/checkpoints/161/manifest.json",
+      "track": "MET",
+      "notes": [
+        "research/161-bronze-autonomous-refinement-restored.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 161
+    },
+    {
+      "path": "research/checkpoints/161/refine1.log",
+      "track": "MET",
+      "notes": [
+        "research/161-bronze-autonomous-refinement-restored.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 161
+    },
+    {
+      "path": "research/checkpoints/162/manifest.json",
+      "track": "MET",
+      "notes": [
+        "research/162-second-degree48-refinement-restored.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 162
+    },
+    {
+      "path": "research/checkpoints/162/refine2.log",
+      "track": "MET",
+      "notes": [
+        "research/162-second-degree48-refinement-restored.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 162
+    },
+    {
+      "path": "research/checkpoints/163/manifest.json",
+      "track": "MET",
+      "notes": [],
+      "evidence": "ambiguous-or-missing-note",
+      "legacy_number": 163
+    },
+    {
+      "path": "research/checkpoints/164/manifest.json",
+      "track": "MET",
+      "notes": [
+        "research/164-first-physical-analytic-correction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 164
+    },
+    {
+      "path": "research/checkpoints/165/manifest.json",
+      "track": "MET",
+      "notes": [
+        "research/165-matched-linear-quadratic-physical.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 165
+    },
+    {
+      "path": "research/checkpoints/166/manifest.json",
+      "track": "MET",
+      "notes": [
+        "research/166-physical-relinearization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 166
+    },
+    {
+      "path": "research/checkpoints/169/manifest.json",
+      "track": "MET",
+      "notes": [
+        "research/169-standard-m4-seed-reconstruction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 169
+    },
+    {
+      "path": "research/checkpoints/170/manifest.json",
+      "track": "MET",
+      "notes": [
+        "research/170-reversor-transverse-multiplier.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 170
+    },
+    {
+      "path": "research/checkpoints/171/manifest.json",
+      "track": "MET",
+      "notes": [
+        "research/171-physical-relevant-field.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 171
+    },
+    {
+      "path": "research/checkpoints/172/manifest.json",
+      "track": "MET",
+      "notes": [
+        "research/172-finite-critical-compensation.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 172
+    },
+    {
+      "path": "research/checkpoints/174/manifest.json",
+      "track": "GEO",
+      "notes": [
+        "research/174-functional-wedge-lens-bridge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 174
+    },
+    {
+      "path": "research/checkpoints/175/manifest.json",
+      "track": "GEO",
+      "notes": [
+        "research/175-binary128-functional-bridge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 175
+    },
+    {
+      "path": "research/checkpoints/176/manifest.json",
+      "track": "MET",
+      "notes": [
+        "research/176-inversion-symmetry-quotient.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 176
+    },
+    {
+      "path": "research/checkpoints/177/manifest.json",
+      "track": "MET",
+      "notes": [
+        "research/177-quotient-class-cross-model.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 177
+    },
+    {
+      "path": "research/checkpoints/178/manifest.json",
+      "track": "MET",
+      "notes": [
+        "research/178-high-period-quotient-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 178
+    },
+    {
+      "path": "research/checkpoints/182/manifest.json",
+      "track": "GEO",
+      "notes": [
+        "research/182-resonant-wedge-crescent-bridge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 182
+    },
+    {
+      "path": "research/checkpoints/183/manifest.json",
+      "track": "GEO",
+      "notes": [
+        "research/183-detuned-satellite-obstruction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 183
+    },
+    {
+      "path": "research/checkpoints/184/manifest.json",
+      "track": "GEO",
+      "notes": [
+        "research/184-symmetry-guided-crescent-continuation.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 184
+    },
+    {
+      "path": "research/checkpoints/185/manifest.json",
+      "track": "SEP",
+      "notes": [
+        "research/185-degenerate-crescent-resonance.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 185
+    },
+    {
+      "path": "research/checkpoints/186/manifest.json",
+      "track": "SEP",
+      "notes": [
+        "research/186-crescent-radius-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 186
+    },
+    {
+      "path": "research/checkpoints/189/manifest.json",
+      "track": "SEP",
+      "notes": [
+        "research/189-tilted-wedge-instability.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 189
+    },
+    {
+      "path": "research/checkpoints/190/manifest.json",
+      "track": "SEP",
+      "notes": [
+        "research/190-golden-wedge-exact-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 190
+    },
+    {
+      "path": "research/checkpoints/191/manifest.json",
+      "track": "ACT",
+      "notes": [
+        "research/191-golden-wedge-resonant-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 191
+    },
+    {
+      "path": "research/checkpoints/193/manifest.json",
+      "track": "ACT",
+      "notes": [
+        "research/193-crescent-resonant-areas.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 193
+    },
+    {
+      "path": "research/checkpoints/194/manifest.json",
+      "track": "ACT",
+      "notes": [
+        "research/194-crescent-area-ratio-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 194
+    },
+    {
+      "path": "research/checkpoints/196/manifest.json",
+      "track": "ACT",
+      "notes": [
+        "research/196-crescent-negative-detuning.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 196
+    },
+    {
+      "path": "research/checkpoints/197/manifest.json",
+      "track": "ACT",
+      "notes": [
+        "research/197-crescent-action-equality.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 197
+    },
+    {
+      "path": "research/checkpoints/198/manifest.json",
+      "track": "SEP",
+      "notes": [
+        "research/198-crescent-manifold-section.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 198
+    },
+    {
+      "path": "research/checkpoints/199/manifest.json",
+      "track": "SEP",
+      "notes": [
+        "research/199-crescent-local-manifold-parameterizations.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 199
+    },
+    {
+      "path": "research/checkpoints/200/manifest.json",
+      "track": "SEP",
+      "notes": [
+        "research/200-crescent-nonlinear-manifold-section.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 200
+    },
+    {
+      "path": "research/checkpoints/202/manifest.json",
+      "track": "SEP",
+      "notes": [
+        "research/202-crescent-complex-time-singularity.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 202
+    },
+    {
+      "path": "research/checkpoints/249/degree15.json",
+      "track": "MAG",
+      "notes": [
+        "research/249-magnetic-degree15.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 249
+    },
+    {
+      "path": "research/checkpoints/249/manifest.json",
+      "track": "MAG",
+      "notes": [
+        "research/249-magnetic-degree15.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 249
+    },
+    {
+      "path": "research/checkpoints/259/manifest.json",
+      "track": "MAG",
+      "notes": [
+        "research/259-magnetic-sectorial-curves.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 259
+    },
+    {
+      "path": "research/checkpoints/259/sector-attract.json",
+      "track": "MAG",
+      "notes": [
+        "research/259-magnetic-sectorial-curves.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 259
+    },
+    {
+      "path": "research/checkpoints/259/sector-overlap.json",
+      "track": "MAG",
+      "notes": [
+        "research/259-magnetic-sectorial-curves.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 259
+    },
+    {
+      "path": "research/checkpoints/263/graph-128-512.b64",
+      "track": "MAG",
+      "notes": [
+        "research/263-magnetic-gevrey-summability.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 263
+    },
+    {
+      "path": "research/checkpoints/263/manifest.json",
+      "track": "MAG",
+      "notes": [
+        "research/263-magnetic-gevrey-summability.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 263
+    },
+    {
+      "path": "research/results/252-magnetic-actual-residuals.json",
+      "track": "MAG",
+      "notes": [
+        "research/252-magnetic-actual-residuals.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 252
+    },
+    {
+      "path": "research/scripts/100/chain.py",
+      "track": "ACT",
+      "notes": [
+        "research/100-mechanical-dispersion-mass-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 100
+    },
+    {
+      "path": "research/scripts/101/hybrid.py",
+      "track": "ACT",
+      "notes": [
+        "research/101-hybrid-boundary-mass-compensation.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 101
+    },
+    {
+      "path": "research/scripts/102/clock.py",
+      "track": "ACT",
+      "notes": [
+        "research/102-mobile-bound-field-clock.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 102
+    },
+    {
+      "path": "research/scripts/103/qkink.py",
+      "track": "ACT",
+      "notes": [
+        "research/103-topological-qkink-action-bound.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 103
+    },
+    {
+      "path": "research/scripts/104/geometry.py",
+      "track": "ACT",
+      "notes": [
+        "research/104-skyrmion-geometric-action-flux.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 104
+    },
+    {
+      "path": "research/scripts/105/spin.py",
+      "track": "ACT",
+      "notes": [
+        "research/105-functional-map-spin-phase.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 105
+    },
+    {
+      "path": "research/scripts/106/rotor.py",
+      "track": "ACT",
+      "notes": [
+        "research/106-autonomous-rotor-collision.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 106
+    },
+    {
+      "path": "research/scripts/108/extend.py",
+      "track": "MET",
+      "notes": [
+        "research/108-higher-metallic-critical-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 108
+    },
+    {
+      "path": "research/scripts/108/refine.cpp",
+      "track": "MET",
+      "notes": [
+        "research/108-higher-metallic-critical-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 108
+    },
+    {
+      "path": "research/scripts/108/scan.py",
+      "track": "MET",
+      "notes": [
+        "research/108-higher-metallic-critical-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 108
+    },
+    {
+      "path": "research/scripts/108/seeds.py",
+      "track": "MET",
+      "notes": [
+        "research/108-higher-metallic-critical-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 108
+    },
+    {
+      "path": "research/scripts/109/asympt.py",
+      "track": "MET",
+      "notes": [
+        "research/109-separatrix-kink-reduction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 109
+    },
+    {
+      "path": "research/scripts/109/diagnostics.py",
+      "track": "MET",
+      "notes": [
+        "research/109-separatrix-kink-reduction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 109
+    },
+    {
+      "path": "research/scripts/109/kinks.py",
+      "track": "MET",
+      "notes": [
+        "research/109-separatrix-kink-reduction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 109
+    },
+    {
+      "path": "research/scripts/110/precise.cpp",
+      "track": "MET",
+      "notes": [
+        "research/110-logarithmic-map-critical-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 110
+    },
+    {
+      "path": "research/scripts/111/check.py",
+      "track": "MET",
+      "notes": [
+        "research/111-finite-spacing-kink-correction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 111
+    },
+    {
+      "path": "research/scripts/111/controls.py",
+      "track": "MET",
+      "notes": [
+        "research/111-finite-spacing-kink-correction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 111
+    },
+    {
+      "path": "research/scripts/112/maptest.py",
+      "track": "MET",
+      "notes": [
+        "research/112-continuous-kink-phase-map.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 112
+    },
+    {
+      "path": "research/scripts/112/phase.py",
+      "track": "MET",
+      "notes": [
+        "research/112-continuous-kink-phase-map.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 112
+    },
+    {
+      "path": "research/scripts/112/predict.py",
+      "track": "MET",
+      "notes": [
+        "research/112-continuous-kink-phase-map.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 112
+    },
+    {
+      "path": "research/scripts/113/geometric.py",
+      "track": "MET",
+      "notes": [
+        "research/113-independent-kink-phases.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 113
+    },
+    {
+      "path": "research/scripts/113/holdout.py",
+      "track": "MET",
+      "notes": [
+        "research/113-independent-kink-phases.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 113
+    },
+    {
+      "path": "research/scripts/113/two.py",
+      "track": "MET",
+      "notes": [
+        "research/113-independent-kink-phases.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 113
+    },
+    {
+      "path": "research/scripts/114/physical.py",
+      "track": "MET",
+      "notes": [
+        "research/114-mixed-pinning-criticality.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 114
+    },
+    {
+      "path": "research/scripts/114/test.py",
+      "track": "MET",
+      "notes": [
+        "research/114-mixed-pinning-criticality.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 114
+    },
+    {
+      "path": "research/scripts/115/hessian.py",
+      "track": "MET",
+      "notes": [
+        "research/115-odd-pinning-nonlocal-hessian.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 115
+    },
+    {
+      "path": "research/scripts/115/localcheck.py",
+      "track": "MET",
+      "notes": [
+        "research/115-odd-pinning-nonlocal-hessian.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 115
+    },
+    {
+      "path": "research/scripts/115/odd.py",
+      "track": "MET",
+      "notes": [
+        "research/115-odd-pinning-nonlocal-hessian.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 115
+    },
+    {
+      "path": "research/scripts/116/tail.py",
+      "track": "MET",
+      "notes": [
+        "research/116-exact-segment-return-map.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 116
+    },
+    {
+      "path": "research/scripts/116/words.py",
+      "track": "MET",
+      "notes": [
+        "research/116-exact-segment-return-map.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 116
+    },
+    {
+      "path": "research/scripts/117/core.py",
+      "track": "MET",
+      "notes": [
+        "research/117-core-saddle-action-expansion.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 117
+    },
+    {
+      "path": "research/scripts/117/higher.py",
+      "track": "MET",
+      "notes": [
+        "research/117-core-saddle-action-expansion.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 117
+    },
+    {
+      "path": "research/scripts/117/orders.py",
+      "track": "MET",
+      "notes": [
+        "research/117-core-saddle-action-expansion.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 117
+    },
+    {
+      "path": "research/scripts/118/scales.py",
+      "track": "MET",
+      "notes": [
+        "research/118-metallic-composition-area-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 118
+    },
+    {
+      "path": "research/scripts/119/scale.cpp",
+      "track": "MET",
+      "notes": [
+        "research/119-full-cycle-geometric-action-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 119
+    },
+    {
+      "path": "research/scripts/119/seed.py",
+      "track": "MET",
+      "notes": [
+        "research/119-full-cycle-geometric-action-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 119
+    },
+    {
+      "path": "research/scripts/120/profile.cpp",
+      "track": "MET",
+      "notes": [
+        "research/120-normalized-period-action-profiles.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 120
+    },
+    {
+      "path": "research/scripts/121/report.py",
+      "track": "MET",
+      "notes": [
+        "research/121-two-endpoint-canonical-gauge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 121
+    },
+    {
+      "path": "research/scripts/121/surface.cpp",
+      "track": "MET",
+      "notes": [
+        "research/121-two-endpoint-canonical-gauge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 121
+    },
+    {
+      "path": "research/scripts/121/surface0.cpp",
+      "track": "MET",
+      "notes": [
+        "research/121-two-endpoint-canonical-gauge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 121
+    },
+    {
+      "path": "research/scripts/122/compose.cpp",
+      "track": "MET",
+      "notes": [
+        "research/122-shared-canonical-return-pair.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 122
+    },
+    {
+      "path": "research/scripts/122/pair.cpp",
+      "track": "MET",
+      "notes": [
+        "research/122-shared-canonical-return-pair.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 122
+    },
+    {
+      "path": "research/scripts/122/report.py",
+      "track": "MET",
+      "notes": [
+        "research/122-shared-canonical-return-pair.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 122
+    },
+    {
+      "path": "research/scripts/123/autonomous.cpp",
+      "track": "MET",
+      "notes": [
+        "research/123-autonomous-pair-normalization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 123
+    },
+    {
+      "path": "research/scripts/123/domain.cpp",
+      "track": "MET",
+      "notes": [
+        "research/123-autonomous-pair-normalization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 123
+    },
+    {
+      "path": "research/scripts/124/iterate.py",
+      "track": "MET",
+      "notes": [
+        "research/124-standalone-chebyshev-iteration.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 124
+    },
+    {
+      "path": "research/scripts/124/sample.cpp",
+      "track": "MET",
+      "notes": [
+        "research/124-standalone-chebyshev-iteration.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 124
+    },
+    {
+      "path": "research/scripts/125/check.py",
+      "track": "MET",
+      "notes": [
+        "research/125-reversible-composition-commutator.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 125
+    },
+    {
+      "path": "research/scripts/125/narrow.py",
+      "track": "MET",
+      "notes": [
+        "research/125-reversible-composition-commutator.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 125
+    },
+    {
+      "path": "research/scripts/126/diagonal.py",
+      "track": "MET",
+      "notes": [
+        "research/126-commutation-correction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 126
+    },
+    {
+      "path": "research/scripts/126/project.py",
+      "track": "MET",
+      "notes": [
+        "research/126-commutation-correction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 126
+    },
+    {
+      "path": "research/scripts/128/compare.py",
+      "track": "MET",
+      "notes": [
+        "research/128-physical-parameter-tangent.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 128
+    },
+    {
+      "path": "research/scripts/128/samplek.cpp",
+      "track": "MET",
+      "notes": [
+        "research/128-physical-parameter-tangent.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 128
+    },
+    {
+      "path": "research/scripts/128/tangent.cpp",
+      "track": "MET",
+      "notes": [
+        "research/128-physical-parameter-tangent.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 128
+    },
+    {
+      "path": "research/scripts/129/cycle.py",
+      "track": "MET",
+      "notes": [
+        "research/129-cycle-newton-linearization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 129
+    },
+    {
+      "path": "research/scripts/129/physical.py",
+      "track": "MET",
+      "notes": [
+        "research/129-cycle-newton-linearization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 129
+    },
+    {
+      "path": "research/scripts/129/refine.py",
+      "track": "MET",
+      "notes": [
+        "research/129-cycle-newton-linearization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 129
+    },
+    {
+      "path": "research/scripts/129/warm.py",
+      "track": "MET",
+      "notes": [
+        "research/129-cycle-newton-linearization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 129
+    },
+    {
+      "path": "research/scripts/130/constrained.py",
+      "track": "MET",
+      "notes": [
+        "research/130-commutation-penalized-cycle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 130
+    },
+    {
+      "path": "research/scripts/131/compare_models.py",
+      "track": "MET",
+      "notes": [
+        "research/131-resolution-and-cross-model.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 131
+    },
+    {
+      "path": "research/scripts/131/logpair.cpp",
+      "track": "MET",
+      "notes": [
+        "research/131-resolution-and-cross-model.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 131
+    },
+    {
+      "path": "research/scripts/131/resolution.py",
+      "track": "MET",
+      "notes": [
+        "research/131-resolution-and-cross-model.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 131
+    },
+    {
+      "path": "research/scripts/132/audit.py",
+      "track": "MET",
+      "notes": [
+        "research/132-fourth-metallic-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 132
+    },
+    {
+      "path": "research/scripts/132/compare.py",
+      "track": "MET",
+      "notes": [
+        "research/132-fourth-metallic-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 132
+    },
+    {
+      "path": "research/scripts/132/cross.py",
+      "track": "MET",
+      "notes": [
+        "research/132-fourth-metallic-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 132
+    },
+    {
+      "path": "research/scripts/132/curve.py",
+      "track": "MET",
+      "notes": [
+        "research/132-fourth-metallic-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 132
+    },
+    {
+      "path": "research/scripts/132/precise.cpp",
+      "track": "MET",
+      "notes": [
+        "research/132-fourth-metallic-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 132
+    },
+    {
+      "path": "research/scripts/132/roots.py",
+      "track": "MET",
+      "notes": [
+        "research/132-fourth-metallic-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 132
+    },
+    {
+      "path": "research/scripts/132/scan.py",
+      "track": "MET",
+      "notes": [
+        "research/132-fourth-metallic-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 132
+    },
+    {
+      "path": "research/scripts/132/surface.cpp",
+      "track": "MET",
+      "notes": [
+        "research/132-fourth-metallic-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 132
+    },
+    {
+      "path": "research/scripts/133/audit.py",
+      "track": "MET",
+      "notes": [
+        "research/133-high-period-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 133
+    },
+    {
+      "path": "research/scripts/133/center.cpp",
+      "track": "MET",
+      "notes": [
+        "research/133-high-period-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 133
+    },
+    {
+      "path": "research/scripts/133/compare.py",
+      "track": "MET",
+      "notes": [
+        "research/133-high-period-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 133
+    },
+    {
+      "path": "research/scripts/133/crossing.cpp",
+      "track": "MET",
+      "notes": [
+        "research/133-high-period-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 133
+    },
+    {
+      "path": "research/scripts/133/precise.cpp",
+      "track": "MET",
+      "notes": [
+        "research/133-high-period-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 133
+    },
+    {
+      "path": "research/scripts/133/probe.py",
+      "track": "MET",
+      "notes": [
+        "research/133-high-period-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 133
+    },
+    {
+      "path": "research/scripts/133/surface.cpp",
+      "track": "MET",
+      "notes": [
+        "research/133-high-period-physical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 133
+    },
+    {
+      "path": "research/scripts/134/advance.py",
+      "track": "MET",
+      "notes": [
+        "research/134-independent-lens-cycle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 134
+    },
+    {
+      "path": "research/scripts/134/compare.py",
+      "track": "MET",
+      "notes": [
+        "research/134-independent-lens-cycle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 134
+    },
+    {
+      "path": "research/scripts/134/lens.py",
+      "track": "MET",
+      "notes": [
+        "research/134-independent-lens-cycle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 134
+    },
+    {
+      "path": "research/scripts/134/sample.cpp",
+      "track": "MET",
+      "notes": [
+        "research/134-independent-lens-cycle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 134
+    },
+    {
+      "path": "research/scripts/135/audit.py",
+      "track": "MET",
+      "notes": [
+        "research/135-fourth-metallic-gravitational-wedge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 135
+    },
+    {
+      "path": "research/scripts/135/audit_high.py",
+      "track": "MET",
+      "notes": [
+        "research/135-fourth-metallic-gravitational-wedge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 135
+    },
+    {
+      "path": "research/scripts/135/crossing.py",
+      "track": "MET",
+      "notes": [
+        "research/135-fourth-metallic-gravitational-wedge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 135
+    },
+    {
+      "path": "research/scripts/135/curve.py",
+      "track": "MET",
+      "notes": [
+        "research/135-fourth-metallic-gravitational-wedge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 135
+    },
+    {
+      "path": "research/scripts/135/high.cpp",
+      "track": "MET",
+      "notes": [
+        "research/135-fourth-metallic-gravitational-wedge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 135
+    },
+    {
+      "path": "research/scripts/135/precise.cpp",
+      "track": "MET",
+      "notes": [
+        "research/135-fourth-metallic-gravitational-wedge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 135
+    },
+    {
+      "path": "research/scripts/135/roots.py",
+      "track": "MET",
+      "notes": [
+        "research/135-fourth-metallic-gravitational-wedge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 135
+    },
+    {
+      "path": "research/scripts/135/search.py",
+      "track": "MET",
+      "notes": [
+        "research/135-fourth-metallic-gravitational-wedge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 135
+    },
+    {
+      "path": "research/scripts/136/advance.py",
+      "track": "MET",
+      "notes": [
+        "research/136-independent-wedge-cycle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 136
+    },
+    {
+      "path": "research/scripts/136/compare.py",
+      "track": "MET",
+      "notes": [
+        "research/136-independent-wedge-cycle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 136
+    },
+    {
+      "path": "research/scripts/136/loader.py",
+      "track": "MET",
+      "notes": [
+        "research/136-independent-wedge-cycle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 136
+    },
+    {
+      "path": "research/scripts/136/sample.cpp",
+      "track": "MET",
+      "notes": [
+        "research/136-independent-wedge-cycle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 136
+    },
+    {
+      "path": "research/scripts/137/audit.py",
+      "track": "MET",
+      "notes": [
+        "research/137-three-model-resolution-audit.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 137
+    },
+    {
+      "path": "research/scripts/137/compare.py",
+      "track": "MET",
+      "notes": [
+        "research/137-three-model-resolution-audit.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 137
+    },
+    {
+      "path": "research/scripts/138/cycle.py",
+      "track": "MET",
+      "notes": [
+        "research/138-silver-bronze-autonomous-composition.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 138
+    },
+    {
+      "path": "research/scripts/138/iterate.py",
+      "track": "MET",
+      "notes": [
+        "research/138-silver-bronze-autonomous-composition.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 138
+    },
+    {
+      "path": "research/scripts/138/reflected.py",
+      "track": "MET",
+      "notes": [
+        "research/138-silver-bronze-autonomous-composition.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 138
+    },
+    {
+      "path": "research/scripts/138/sample.cpp",
+      "track": "MET",
+      "notes": [
+        "research/138-silver-bronze-autonomous-composition.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 138
+    },
+    {
+      "path": "research/scripts/139/audit.py",
+      "track": "MET",
+      "notes": [
+        "research/139-silver-bronze-cycle-audit.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 139
+    },
+    {
+      "path": "research/scripts/139/branch.py",
+      "track": "MET",
+      "notes": [
+        "research/139-silver-bronze-cycle-audit.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 139
+    },
+    {
+      "path": "research/scripts/139/match.py",
+      "track": "MET",
+      "notes": [
+        "research/139-silver-bronze-cycle-audit.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 139
+    },
+    {
+      "path": "research/scripts/139/phase.py",
+      "track": "MET",
+      "notes": [
+        "research/139-silver-bronze-cycle-audit.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 139
+    },
+    {
+      "path": "research/scripts/139/refine.py",
+      "track": "MET",
+      "notes": [
+        "research/139-silver-bronze-cycle-audit.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 139
+    },
+    {
+      "path": "research/scripts/140/lens.cpp",
+      "track": "MET",
+      "notes": [
+        "research/140-metallic-phase-refinement.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 140
+    },
+    {
+      "path": "research/scripts/140/lens_iter.py",
+      "track": "MET",
+      "notes": [
+        "research/140-metallic-phase-refinement.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 140
+    },
+    {
+      "path": "research/scripts/140/spectral.py",
+      "track": "MET",
+      "notes": [
+        "research/140-metallic-phase-refinement.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 140
+    },
+    {
+      "path": "research/scripts/141/lens.cpp",
+      "track": "MET",
+      "notes": [
+        "research/141. Автономна композиція фізичної лінзи.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 141
+    },
+    {
+      "path": "research/scripts/141/lens_seed.cpp",
+      "track": "MET",
+      "notes": [
+        "research/141. Автономна композиція фізичної лінзи.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 141
+    },
+    {
+      "path": "research/scripts/142/modes.py",
+      "track": "MET",
+      "notes": [
+        "research/142-bronze-lens-mode-control.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 142
+    },
+    {
+      "path": "research/scripts/142/multiple.py",
+      "track": "MET",
+      "notes": [
+        "research/142-bronze-lens-mode-control.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 142
+    },
+    {
+      "path": "research/scripts/143/hybrid.py",
+      "track": "MET",
+      "notes": [
+        "research/143-bronze-multiple-phase-continuation.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 143
+    },
+    {
+      "path": "research/scripts/143/restart.py",
+      "track": "MET",
+      "notes": [
+        "research/143-bronze-multiple-phase-continuation.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 143
+    },
+    {
+      "path": "research/scripts/143/ridge.py",
+      "track": "MET",
+      "notes": [
+        "research/143-bronze-multiple-phase-continuation.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 143
+    },
+    {
+      "path": "research/scripts/144/resume.py",
+      "track": "MET",
+      "notes": [
+        "research/144-exact-residual-transport.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 144
+    },
+    {
+      "path": "research/scripts/144/transport.py",
+      "track": "MET",
+      "notes": [
+        "research/144-exact-residual-transport.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 144
+    },
+    {
+      "path": "research/scripts/145/direct.py",
+      "track": "MET",
+      "notes": [
+        "research/145-transport-convergence.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 145
+    },
+    {
+      "path": "research/scripts/145/full.py",
+      "track": "MET",
+      "notes": [
+        "research/145-transport-convergence.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 145
+    },
+    {
+      "path": "research/scripts/146/trial.py",
+      "track": "MET",
+      "notes": [
+        "research/146-adaptive-transport-refinement.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 146
+    },
+    {
+      "path": "research/scripts/147/accelerate.py",
+      "track": "MET",
+      "notes": [
+        "research/147-direct-commutator-curvature.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 147
+    },
+    {
+      "path": "research/scripts/147/curvature.py",
+      "track": "MET",
+      "notes": [
+        "research/147-direct-commutator-curvature.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 147
+    },
+    {
+      "path": "research/scripts/147/trial.py",
+      "track": "MET",
+      "notes": [
+        "research/147-direct-commutator-curvature.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 147
+    },
+    {
+      "path": "research/scripts/148/guard.py",
+      "track": "MET",
+      "notes": [
+        "research/148-guard-constrained-quadratic-refinement.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 148
+    },
+    {
+      "path": "research/scripts/148/resolution.py",
+      "track": "MET",
+      "notes": [
+        "research/148-guard-constrained-quadratic-refinement.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 148
+    },
+    {
+      "path": "research/scripts/148/trial.py",
+      "track": "MET",
+      "notes": [
+        "research/148-guard-constrained-quadratic-refinement.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 148
+    },
+    {
+      "path": "research/scripts/149/reuse.py",
+      "track": "MET",
+      "notes": [
+        "research/149-guard-quadratic-continuation.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 149
+    },
+    {
+      "path": "research/scripts/150/cache.py",
+      "track": "MET",
+      "notes": [
+        "research/150-resumable-quadratic-refinement.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 150
+    },
+    {
+      "path": "research/scripts/150/compare.py",
+      "track": "MET",
+      "notes": [
+        "research/150-resumable-quadratic-refinement.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 150
+    },
+    {
+      "path": "research/scripts/151/trial_weighted.py",
+      "track": "MET",
+      "notes": [
+        "research/151-bronze-degree56-refinement.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 151
+    },
+    {
+      "path": "research/scripts/151/weighted.py",
+      "track": "MET",
+      "notes": [
+        "research/151-bronze-degree56-refinement.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 151
+    },
+    {
+      "path": "research/scripts/153/directscan.py",
+      "track": "MET",
+      "notes": [
+        "research/153-finite-difference-noise.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 153
+    },
+    {
+      "path": "research/scripts/153/recorrect.py",
+      "track": "MET",
+      "notes": [
+        "research/153-finite-difference-noise.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 153
+    },
+    {
+      "path": "research/scripts/153/sample.py",
+      "track": "MET",
+      "notes": [
+        "research/153-finite-difference-noise.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 153
+    },
+    {
+      "path": "research/scripts/153/scan.py",
+      "track": "MET",
+      "notes": [
+        "research/153-finite-difference-noise.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 153
+    },
+    {
+      "path": "research/scripts/153/trialfast.py",
+      "track": "MET",
+      "notes": [
+        "research/153-finite-difference-noise.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 153
+    },
+    {
+      "path": "research/scripts/154/phase_jet.py",
+      "track": "MET",
+      "notes": [
+        "research/154-analytic-phase-curvature.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 154
+    },
+    {
+      "path": "research/scripts/154/test_phase_jet.py",
+      "track": "MET",
+      "notes": [
+        "research/154-analytic-phase-curvature.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 154
+    },
+    {
+      "path": "research/scripts/155/test_chain_jet.js",
+      "track": "MET",
+      "notes": [
+        "research/155-stationary-action-second-jet.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 155
+    },
+    {
+      "path": "research/scripts/156/step_jet.py",
+      "track": "MET",
+      "notes": [
+        "research/156-chebyshev-step-second-jet.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 156
+    },
+    {
+      "path": "research/scripts/156/test_step_jet.py",
+      "track": "MET",
+      "notes": [
+        "research/156-chebyshev-step-second-jet.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 156
+    },
+    {
+      "path": "research/scripts/157/residual_jet.py",
+      "track": "MET",
+      "notes": [
+        "research/157-full-residual-second-jet.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 157
+    },
+    {
+      "path": "research/scripts/157/test_residual_jet.py",
+      "track": "MET",
+      "notes": [
+        "research/157-full-residual-second-jet.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 157
+    },
+    {
+      "path": "research/scripts/158/optimize.py",
+      "track": "MET",
+      "notes": [
+        "research/158-analytic-constrained-correction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 158
+    },
+    {
+      "path": "research/scripts/158/test_optimize.py",
+      "track": "MET",
+      "notes": [
+        "research/158-analytic-constrained-correction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 158
+    },
+    {
+      "path": "research/scripts/159/interpolate.py",
+      "track": "MET",
+      "notes": [
+        "research/159-physical-bronze-reconstruction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 159
+    },
+    {
+      "path": "research/scripts/161/restore_step.py",
+      "track": "MET",
+      "notes": [
+        "research/161-bronze-autonomous-refinement-restored.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 161
+    },
+    {
+      "path": "research/scripts/163/physical_trial.py",
+      "track": "MET",
+      "notes": [],
+      "evidence": "ambiguous-or-missing-note",
+      "legacy_number": 163
+    },
+    {
+      "path": "research/scripts/164/trial164.py",
+      "track": "MET",
+      "notes": [
+        "research/164-first-physical-analytic-correction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 164
+    },
+    {
+      "path": "research/scripts/165/compare.py",
+      "track": "MET",
+      "notes": [
+        "research/165-matched-linear-quadratic-physical.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 165
+    },
+    {
+      "path": "research/scripts/166/relinearize.py",
+      "track": "MET",
+      "notes": [
+        "research/166-physical-relinearization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 166
+    },
+    {
+      "path": "research/scripts/167/test_cocycle.py",
+      "track": "MET",
+      "notes": [
+        "research/167-commutator-cocycle-spectrum.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 167
+    },
+    {
+      "path": "research/scripts/168/finite.log",
+      "track": "MET",
+      "notes": [
+        "research/168-geometric-multiplier-countercheck.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 168
+    },
+    {
+      "path": "research/scripts/168/finite.py",
+      "track": "MET",
+      "notes": [
+        "research/168-geometric-multiplier-countercheck.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 168
+    },
+    {
+      "path": "research/scripts/169/refine.py",
+      "track": "MET",
+      "notes": [
+        "research/169-standard-m4-seed-reconstruction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 169
+    },
+    {
+      "path": "research/scripts/169/sample.py",
+      "track": "MET",
+      "notes": [
+        "research/169-standard-m4-seed-reconstruction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 169
+    },
+    {
+      "path": "research/scripts/170/spectral.log",
+      "track": "MET",
+      "notes": [
+        "research/170-reversor-transverse-multiplier.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 170
+    },
+    {
+      "path": "research/scripts/170/spectral.py",
+      "track": "MET",
+      "notes": [
+        "research/170-reversor-transverse-multiplier.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 170
+    },
+    {
+      "path": "research/scripts/170/symmetry.log",
+      "track": "MET",
+      "notes": [
+        "research/170-reversor-transverse-multiplier.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 170
+    },
+    {
+      "path": "research/scripts/170/symmetry.py",
+      "track": "MET",
+      "notes": [
+        "research/170-reversor-transverse-multiplier.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 170
+    },
+    {
+      "path": "research/scripts/171/check.py",
+      "track": "MET",
+      "notes": [
+        "research/171-physical-relevant-field.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 171
+    },
+    {
+      "path": "research/scripts/171/response.py",
+      "track": "MET",
+      "notes": [
+        "research/171-physical-relevant-field.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 171
+    },
+    {
+      "path": "research/scripts/172/cross.py",
+      "track": "MET",
+      "notes": [
+        "research/172-finite-critical-compensation.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 172
+    },
+    {
+      "path": "research/scripts/173/curvature.log",
+      "track": "MET",
+      "notes": [
+        "research/173-analytic-critical-curvature.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 173
+    },
+    {
+      "path": "research/scripts/173/curvature.py",
+      "track": "MET",
+      "notes": [
+        "research/173-analytic-critical-curvature.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 173
+    },
+    {
+      "path": "research/scripts/182/bridge.py",
+      "track": "GEO",
+      "notes": [
+        "research/182-resonant-wedge-crescent-bridge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 182
+    },
+    {
+      "path": "research/scripts/182/results.json",
+      "track": "GEO",
+      "notes": [
+        "research/182-resonant-wedge-crescent-bridge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 182
+    },
+    {
+      "path": "research/scripts/183/satellite.json",
+      "track": "GEO",
+      "notes": [
+        "research/183-detuned-satellite-obstruction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 183
+    },
+    {
+      "path": "research/scripts/183/satellite.py",
+      "track": "GEO",
+      "notes": [
+        "research/183-detuned-satellite-obstruction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 183
+    },
+    {
+      "path": "research/scripts/185/check.py",
+      "track": "SEP",
+      "notes": [
+        "research/185-degenerate-crescent-resonance.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 185
+    },
+    {
+      "path": "research/scripts/185/check.txt",
+      "track": "SEP",
+      "notes": [
+        "research/185-degenerate-crescent-resonance.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 185
+    },
+    {
+      "path": "research/scripts/185/derive.py",
+      "track": "SEP",
+      "notes": [
+        "research/185-degenerate-crescent-resonance.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 185
+    },
+    {
+      "path": "research/scripts/185/derive.txt",
+      "track": "SEP",
+      "notes": [
+        "research/185-degenerate-crescent-resonance.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 185
+    },
+    {
+      "path": "research/scripts/186/check.json",
+      "track": "SEP",
+      "notes": [
+        "research/186-crescent-radius-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 186
+    },
+    {
+      "path": "research/scripts/186/check.py",
+      "track": "SEP",
+      "notes": [
+        "research/186-crescent-radius-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 186
+    },
+    {
+      "path": "research/scripts/186/check.txt",
+      "track": "SEP",
+      "notes": [
+        "research/186-crescent-radius-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 186
+    },
+    {
+      "path": "research/scripts/186/derive.py",
+      "track": "SEP",
+      "notes": [
+        "research/186-crescent-radius-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 186
+    },
+    {
+      "path": "research/scripts/186/derive.txt",
+      "track": "SEP",
+      "notes": [
+        "research/186-crescent-radius-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 186
+    },
+    {
+      "path": "research/scripts/189/verify.py",
+      "track": "SEP",
+      "notes": [
+        "research/189-tilted-wedge-instability.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 189
+    },
+    {
+      "path": "research/scripts/189/verify.txt",
+      "track": "SEP",
+      "notes": [
+        "research/189-tilted-wedge-instability.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 189
+    },
+    {
+      "path": "research/scripts/190/check.json",
+      "track": "SEP",
+      "notes": [
+        "research/190-golden-wedge-exact-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 190
+    },
+    {
+      "path": "research/scripts/190/check.py",
+      "track": "SEP",
+      "notes": [
+        "research/190-golden-wedge-exact-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 190
+    },
+    {
+      "path": "research/scripts/190/check.txt",
+      "track": "SEP",
+      "notes": [
+        "research/190-golden-wedge-exact-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 190
+    },
+    {
+      "path": "research/scripts/190/derive.py",
+      "track": "SEP",
+      "notes": [
+        "research/190-golden-wedge-exact-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 190
+    },
+    {
+      "path": "research/scripts/190/derive.txt",
+      "track": "SEP",
+      "notes": [
+        "research/190-golden-wedge-exact-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 190
+    },
+    {
+      "path": "research/scripts/191/results.json",
+      "track": "ACT",
+      "notes": [
+        "research/191-golden-wedge-resonant-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 191
+    },
+    {
+      "path": "research/scripts/191/verify.py",
+      "track": "ACT",
+      "notes": [
+        "research/191-golden-wedge-resonant-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 191
+    },
+    {
+      "path": "research/scripts/191/verify.txt",
+      "track": "ACT",
+      "notes": [
+        "research/191-golden-wedge-resonant-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 191
+    },
+    {
+      "path": "research/scripts/193/results.json",
+      "track": "ACT",
+      "notes": [
+        "research/193-crescent-resonant-areas.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 193
+    },
+    {
+      "path": "research/scripts/193/verify.py",
+      "track": "ACT",
+      "notes": [
+        "research/193-crescent-resonant-areas.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 193
+    },
+    {
+      "path": "research/scripts/193/verify.txt",
+      "track": "ACT",
+      "notes": [
+        "research/193-crescent-resonant-areas.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 193
+    },
+    {
+      "path": "research/scripts/194/results.json",
+      "track": "ACT",
+      "notes": [
+        "research/194-crescent-area-ratio-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 194
+    },
+    {
+      "path": "research/scripts/194/verify.py",
+      "track": "ACT",
+      "notes": [
+        "research/194-crescent-area-ratio-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 194
+    },
+    {
+      "path": "research/scripts/194/verify.txt",
+      "track": "ACT",
+      "notes": [
+        "research/194-crescent-area-ratio-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 194
+    },
+    {
+      "path": "research/scripts/196/results.json",
+      "track": "ACT",
+      "notes": [
+        "research/196-crescent-negative-detuning.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 196
+    },
+    {
+      "path": "research/scripts/196/verify.py",
+      "track": "ACT",
+      "notes": [
+        "research/196-crescent-negative-detuning.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 196
+    },
+    {
+      "path": "research/scripts/196/verify.txt",
+      "track": "ACT",
+      "notes": [
+        "research/196-crescent-negative-detuning.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 196
+    },
+    {
+      "path": "research/scripts/197/action.py",
+      "track": "ACT",
+      "notes": [
+        "research/197-crescent-action-equality.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 197
+    },
+    {
+      "path": "research/scripts/197/action.txt",
+      "track": "ACT",
+      "notes": [
+        "research/197-crescent-action-equality.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 197
+    },
+    {
+      "path": "research/scripts/197/results.json",
+      "track": "ACT",
+      "notes": [
+        "research/197-crescent-action-equality.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 197
+    },
+    {
+      "path": "research/scripts/198/section.cpp",
+      "track": "SEP",
+      "notes": [
+        "research/198-crescent-manifold-section.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 198
+    },
+    {
+      "path": "research/scripts/198/section_double.txt",
+      "track": "SEP",
+      "notes": [
+        "research/198-crescent-manifold-section.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 198
+    },
+    {
+      "path": "research/scripts/198/section_inputs.py",
+      "track": "SEP",
+      "notes": [
+        "research/198-crescent-manifold-section.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 198
+    },
+    {
+      "path": "research/scripts/198/section_inputs.txt",
+      "track": "SEP",
+      "notes": [
+        "research/198-crescent-manifold-section.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 198
+    },
+    {
+      "path": "research/scripts/198/section_ld.txt",
+      "track": "SEP",
+      "notes": [
+        "research/198-crescent-manifold-section.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 198
+    },
+    {
+      "path": "research/scripts/199/local.json",
+      "track": "SEP",
+      "notes": [
+        "research/199-crescent-local-manifold-parameterizations.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 199
+    },
+    {
+      "path": "research/scripts/199/local.py",
+      "track": "SEP",
+      "notes": [
+        "research/199-crescent-local-manifold-parameterizations.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 199
+    },
+    {
+      "path": "research/scripts/199/local.txt",
+      "track": "SEP",
+      "notes": [
+        "research/199-crescent-local-manifold-parameterizations.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 199
+    },
+    {
+      "path": "research/scripts/200/trace.json",
+      "track": "SEP",
+      "notes": [
+        "research/200-crescent-nonlinear-manifold-section.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 200
+    },
+    {
+      "path": "research/scripts/200/trace.py",
+      "track": "SEP",
+      "notes": [
+        "research/200-crescent-nonlinear-manifold-section.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 200
+    },
+    {
+      "path": "research/scripts/200/trace.txt",
+      "track": "SEP",
+      "notes": [
+        "research/200-crescent-nonlinear-manifold-section.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 200
+    },
+    {
+      "path": "research/scripts/202/results.json",
+      "track": "SEP",
+      "notes": [
+        "research/202-crescent-complex-time-singularity.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 202
+    },
+    {
+      "path": "research/scripts/202/verify.py",
+      "track": "SEP",
+      "notes": [
+        "research/202-crescent-complex-time-singularity.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 202
+    },
+    {
+      "path": "research/scripts/202/verify.txt",
+      "track": "SEP",
+      "notes": [
+        "research/202-crescent-complex-time-singularity.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 202
+    },
+    {
+      "path": "research/scripts/205/verify.py",
+      "track": "PUB",
+      "notes": [
+        "research/205-circular-billiard-map-prior-art.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 205
+    },
+    {
+      "path": "research/scripts/205/verify.txt",
+      "track": "PUB",
+      "notes": [
+        "research/205-circular-billiard-map-prior-art.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 205
+    },
+    {
+      "path": "research/scripts/207-magnetic-lens.py",
+      "track": "MAG",
+      "notes": [
+        "research/207-magnetic-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 207
+    },
+    {
+      "path": "research/scripts/208-golden-magnetic.py",
+      "track": "MAG",
+      "notes": [
+        "research/208-golden-magnetic-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 208
+    },
+    {
+      "path": "research/scripts/209-magnetic-circle.py",
+      "track": "MAG",
+      "notes": [
+        "research/209-magnetic-circle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 209
+    },
+    {
+      "path": "research/scripts/210-magnetic-invariants.js",
+      "track": "MAG",
+      "notes": [
+        "research/210-magnetic-invariants.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 210
+    },
+    {
+      "path": "research/scripts/211-magnetic-midpoint.py",
+      "track": "MAG",
+      "notes": [
+        "research/211-magnetic-midpoint.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 211
+    },
+    {
+      "path": "research/scripts/212-magnetic-T.js",
+      "track": "MAG",
+      "notes": [
+        "research/212-magnetic-T.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 212
+    },
+    {
+      "path": "research/scripts/213-magnetic-midplane.js",
+      "track": "MAG",
+      "notes": [
+        "research/213-magnetic-midplane.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 213
+    },
+    {
+      "path": "research/scripts/214-magnetic-golden-jet.py",
+      "track": "MAG",
+      "notes": [
+        "research/214-magnetic-golden-jet.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 214
+    },
+    {
+      "path": "research/scripts/215-magnetic-critical-jet.py",
+      "track": "MAG",
+      "notes": [
+        "research/215-magnetic-critical-jet.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 215
+    },
+    {
+      "path": "research/scripts/217-magnetic-pseudomomentum.js",
+      "track": "MAG",
+      "notes": [
+        "research/217-magnetic-pseudomomentum.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 217
+    },
+    {
+      "path": "research/scripts/218-magnetic-midpoint-generator.js",
+      "track": "MAG",
+      "notes": [
+        "research/218-magnetic-midpoint-generator.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 218
+    },
+    {
+      "path": "research/scripts/219-magnetic-discrete-action.js",
+      "track": "MAG",
+      "notes": [
+        "research/219-magnetic-discrete-action.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 219
+    },
+    {
+      "path": "research/scripts/220-magnetic-flux-axis-code.js",
+      "track": "MAG",
+      "notes": [
+        "research/220-magnetic-flux-axis-code.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 220
+    },
+    {
+      "path": "research/scripts/221-magnetic-symplectic-average-mp.py",
+      "track": "MAG",
+      "notes": [
+        "research/221-magnetic-symplectic-average.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 221
+    },
+    {
+      "path": "research/scripts/221-magnetic-symplectic-average.js",
+      "track": "MAG",
+      "notes": [
+        "research/221-magnetic-symplectic-average.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 221
+    },
+    {
+      "path": "research/scripts/222-magnetic-seventh-mp.py",
+      "track": "MAG",
+      "notes": [
+        "research/222-magnetic-seventh-obstruction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 222
+    },
+    {
+      "path": "research/scripts/222-magnetic-seventh-obstruction.py",
+      "track": "MAG",
+      "notes": [
+        "research/222-magnetic-seventh-obstruction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 222
+    },
+    {
+      "path": "research/scripts/223-magnetic-cycle-action.py",
+      "track": "MAG",
+      "notes": [
+        "research/223-magnetic-cycle-action.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 223
+    },
+    {
+      "path": "research/scripts/224-magnetic-sector-action.py",
+      "track": "MAG",
+      "notes": [
+        "research/224-magnetic-sector-action.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 224
+    },
+    {
+      "path": "research/scripts/225-magnetic-sector-split.py",
+      "track": "MAG",
+      "notes": [
+        "research/225-magnetic-sector-split.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 225
+    },
+    {
+      "path": "research/scripts/226-geometric-distance-map.js",
+      "track": "MAG",
+      "notes": [
+        "research/226-geometric-distance-map.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 226
+    },
+    {
+      "path": "research/scripts/227-magnetic-projected-shift.js",
+      "track": "MAG",
+      "notes": [
+        "research/227-magnetic-projected-shift.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 227
+    },
+    {
+      "path": "research/scripts/228-magnetic-midline-map.js",
+      "track": "MAG",
+      "notes": [
+        "research/228-magnetic-midline-map.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 228
+    },
+    {
+      "path": "research/scripts/229-magnetic-axis-height.js",
+      "track": "MAG",
+      "notes": [
+        "research/229-magnetic-axis-height.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 229
+    },
+    {
+      "path": "research/scripts/230-magnetic-vertical-shift.js",
+      "track": "MAG",
+      "notes": [
+        "research/230-magnetic-vertical-shift.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 230
+    },
+    {
+      "path": "research/scripts/231-magnetic-symmetric-shift.js",
+      "track": "MAG",
+      "notes": [
+        "research/231-magnetic-symmetric-shift.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 231
+    },
+    {
+      "path": "research/scripts/232-magnetic-reparam-obstruction.py",
+      "track": "MAG",
+      "notes": [
+        "research/232-magnetic-reparam-obstruction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 232
+    },
+    {
+      "path": "research/scripts/233-magnetic-triangle-areas.js",
+      "track": "MAG",
+      "notes": [
+        "research/233-magnetic-triangle-areas.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 233
+    },
+    {
+      "path": "research/scripts/234-magnetic-flight-pair.js",
+      "track": "MAG",
+      "notes": [
+        "research/234-magnetic-flight-pair.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 234
+    },
+    {
+      "path": "research/scripts/235-magnetic-chord-midpoint.js",
+      "track": "MAG",
+      "notes": [
+        "research/235-magnetic-chord-midpoint.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 235
+    },
+    {
+      "path": "research/scripts/236-magnetic-transfer-factor.js",
+      "track": "MAG",
+      "notes": [
+        "research/236-magnetic-transfer-factor.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 236
+    },
+    {
+      "path": "research/scripts/237-magnetic-inverted-wedge.js",
+      "track": "MAG",
+      "notes": [
+        "research/237-magnetic-inverted-wedge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 237
+    },
+    {
+      "path": "research/scripts/238-magnetic-projective-curvature.js",
+      "track": "MAG",
+      "notes": [
+        "research/238-magnetic-projective-curvature.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 238
+    },
+    {
+      "path": "research/scripts/239-magnetic-two-vertex-strip.js",
+      "track": "MAG",
+      "notes": [
+        "research/239-magnetic-two-vertex-strip.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 239
+    },
+    {
+      "path": "research/scripts/240-magnetic-M-corridor.js",
+      "track": "MAG",
+      "notes": [
+        "research/240-magnetic-M-corridor.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 240
+    },
+    {
+      "path": "research/scripts/241-magnetic-escape-area.js",
+      "track": "MAG",
+      "notes": [
+        "research/241-magnetic-escape-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 241
+    },
+    {
+      "path": "research/scripts/242-magnetic-stationary-code.js",
+      "track": "MAG",
+      "notes": [
+        "research/242-magnetic-stationary-code.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 242
+    },
+    {
+      "path": "research/scripts/243-magnetic-fixed-charts.js",
+      "track": "MAG",
+      "notes": [
+        "research/243-magnetic-fixed-charts.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 243
+    },
+    {
+      "path": "research/scripts/243-magnetic-height-obstruction.py",
+      "track": "MAG",
+      "notes": [
+        "research/243-magnetic-fixed-charts.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 243
+    },
+    {
+      "path": "research/scripts/244-magnetic-mixed-invariants.py",
+      "track": "MAG",
+      "notes": [
+        "research/244-magnetic-mixed-invariants.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 244
+    },
+    {
+      "path": "research/scripts/245-magnetic-single-code.py",
+      "track": "MAG",
+      "notes": [
+        "research/245-magnetic-single-code.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 245
+    },
+    {
+      "path": "research/scripts/246-magnetic-axis-continuation.py",
+      "track": "MAG",
+      "notes": [
+        "research/246-magnetic-axis-continuation.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 246
+    },
+    {
+      "path": "research/scripts/247-magnetic-boundary-compatibility.py",
+      "track": "MAG",
+      "notes": [
+        "research/247-magnetic-boundary-compatibility.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 247
+    },
+    {
+      "path": "research/scripts/248-magnetic-compatibility-ranks.py",
+      "track": "MAG",
+      "notes": [
+        "research/248-magnetic-compatibility-structure.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 248
+    },
+    {
+      "path": "research/scripts/248-magnetic-degree13.py",
+      "track": "MAG",
+      "notes": [
+        "research/248-magnetic-compatibility-structure.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 248
+    },
+    {
+      "path": "research/scripts/249-magnetic-degree15.py",
+      "track": "MAG",
+      "notes": [
+        "research/249-magnetic-degree15.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 249
+    },
+    {
+      "path": "research/scripts/250-magnetic-formal-conjugacy.py",
+      "track": "MAG",
+      "notes": [
+        "research/250-magnetic-formal-conjugacy.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 250
+    },
+    {
+      "path": "research/scripts/251-magnetic-compatibility-conditioning.py",
+      "track": "MAG",
+      "notes": [
+        "research/251-magnetic-compatibility-conditioning.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 251
+    },
+    {
+      "path": "research/scripts/252-magnetic-actual-residuals.py",
+      "track": "MAG",
+      "notes": [
+        "research/252-magnetic-actual-residuals.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 252
+    },
+    {
+      "path": "research/scripts/252-restore-prior-jets.py",
+      "track": "MAG",
+      "notes": [
+        "research/252-magnetic-actual-residuals.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 252
+    },
+    {
+      "path": "research/scripts/253-magnetic-stable-internal-inverse.py",
+      "track": "MAG",
+      "notes": [
+        "research/253-magnetic-stable-internal-inverse.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 253
+    },
+    {
+      "path": "research/scripts/254-magnetic-characteristic-period.py",
+      "track": "MAG",
+      "notes": [
+        "research/254-magnetic-characteristic-period.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 254
+    },
+    {
+      "path": "research/scripts/255-magnetic-action-variation.py",
+      "track": "MAG",
+      "notes": [
+        "research/255-magnetic-action-variation.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 255
+    },
+    {
+      "path": "research/scripts/256-magnetic-discrete-cohomology.py",
+      "track": "MAG",
+      "notes": [
+        "research/256-magnetic-discrete-cohomology.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 256
+    },
+    {
+      "path": "research/scripts/257-chm-complex-separatrix.py",
+      "track": "MAG",
+      "notes": [
+        "research/257-magnetic-complex-separatrices.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 257
+    },
+    {
+      "path": "research/scripts/257-magnetic-complex-separatrix.py",
+      "track": "MAG",
+      "notes": [
+        "research/257-magnetic-complex-separatrices.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 257
+    },
+    {
+      "path": "research/scripts/258-two-simple-lenses.py",
+      "track": "GEO",
+      "notes": [
+        "research/258-two-simple-lenses.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 258
+    },
+    {
+      "path": "research/scripts/259-magnetic-sectorial-shooting.py",
+      "track": "MAG",
+      "notes": [
+        "research/259-magnetic-sectorial-curves.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 259
+    },
+    {
+      "path": "research/scripts/261-metallic-twist-code.py",
+      "track": "CODE",
+      "notes": [
+        "research/261-metallic-twist-code.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 261
+    },
+    {
+      "path": "research/scripts/262-metallic-second-twist-symbolic.py",
+      "track": "CODE",
+      "notes": [
+        "research/262-metallic-second-twist.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 262
+    },
+    {
+      "path": "research/scripts/262-metallic-second-twist.py",
+      "track": "CODE",
+      "notes": [
+        "research/262-metallic-second-twist.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 262
+    },
+    {
+      "path": "research/scripts/263-magnetic-borel.py",
+      "track": "MAG",
+      "notes": [
+        "research/263-magnetic-gevrey-summability.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 263
+    },
+    {
+      "path": "research/scripts/263-magnetic-graph-fixed.py",
+      "track": "MAG",
+      "notes": [
+        "research/263-magnetic-gevrey-summability.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 263
+    },
+    {
+      "path": "research/scripts/264-golden-isochronous-code.py",
+      "track": "CODE",
+      "notes": [
+        "research/264-golden-isochronous-code.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 264
+    },
+    {
+      "path": "research/scripts/46/experiment.py",
+      "track": "GEO",
+      "notes": [
+        "research/46-two-wall-pattern-correction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 46
+    },
+    {
+      "path": "research/scripts/46/validate.py",
+      "track": "GEO",
+      "notes": [
+        "research/46-two-wall-pattern-correction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 46
+    },
+    {
+      "path": "research/scripts/46/validate_dvr.py",
+      "track": "GEO",
+      "notes": [
+        "research/46-two-wall-pattern-correction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 46
+    },
+    {
+      "path": "research/scripts/47/adaptive.py",
+      "track": "GEO",
+      "notes": [
+        "research/47-quartic-two-wall-nullspace.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 47
+    },
+    {
+      "path": "research/scripts/47/cancel.py",
+      "track": "GEO",
+      "notes": [
+        "research/47-quartic-two-wall-nullspace.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 47
+    },
+    {
+      "path": "research/scripts/47/cancel48.py",
+      "track": "GEO",
+      "notes": [
+        "research/47-quartic-two-wall-nullspace.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 47
+    },
+    {
+      "path": "research/scripts/47/nullspace.py",
+      "track": "GEO",
+      "notes": [
+        "research/47-quartic-two-wall-nullspace.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 47
+    },
+    {
+      "path": "research/scripts/47/quartic.py",
+      "track": "GEO",
+      "notes": [
+        "research/47-quartic-two-wall-nullspace.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 47
+    },
+    {
+      "path": "research/scripts/47/scale.py",
+      "track": "GEO",
+      "notes": [
+        "research/47-quartic-two-wall-nullspace.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 47
+    },
+    {
+      "path": "research/scripts/48/quartic.py",
+      "track": "GEO",
+      "notes": [
+        "research/48-quartic-third-order.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 48
+    },
+    {
+      "path": "research/scripts/48/test_third.py",
+      "track": "GEO",
+      "notes": [
+        "research/48-quartic-third-order.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 48
+    },
+    {
+      "path": "research/scripts/48/third.py",
+      "track": "GEO",
+      "notes": [
+        "research/48-quartic-third-order.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 48
+    },
+    {
+      "path": "research/scripts/49/higher.py",
+      "track": "GEO",
+      "notes": [
+        "research/49-quartic-all-order-recursion.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 49
+    },
+    {
+      "path": "research/scripts/49/test_orders.py",
+      "track": "GEO",
+      "notes": [
+        "research/49-quartic-all-order-recursion.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 49
+    },
+    {
+      "path": "research/scripts/50/growth.py",
+      "track": "GEO",
+      "notes": [
+        "research/50-quartic-coefficient-growth.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 50
+    },
+    {
+      "path": "research/scripts/51/classical.py",
+      "track": "CODE",
+      "notes": [
+        "research/51-classical-resonance-growth.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 51
+    },
+    {
+      "path": "research/scripts/52/resonance.py",
+      "track": "CODE",
+      "notes": [
+        "research/52-resonance-prediction-test.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 52
+    },
+    {
+      "path": "research/scripts/53/check.py",
+      "track": "CODE",
+      "notes": [
+        "research/53-resonance-exponent-mechanism.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 53
+    },
+    {
+      "path": "research/scripts/54/amplitude.py",
+      "track": "CODE",
+      "notes": [
+        "research/54-resonance-amplitudes.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 54
+    },
+    {
+      "path": "research/scripts/55/two_walls.py",
+      "track": "CODE",
+      "notes": [
+        "research/55-two-wall-resonance-control.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 55
+    },
+    {
+      "path": "research/scripts/56/check.py",
+      "track": "CODE",
+      "notes": [
+        "research/56-minimal-asymmetry-test.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 56
+    },
+    {
+      "path": "research/scripts/56/formula.py",
+      "track": "CODE",
+      "notes": [
+        "research/56-minimal-asymmetry-test.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 56
+    },
+    {
+      "path": "research/scripts/57/fit.py",
+      "track": "GEO",
+      "notes": [
+        "research/57-variational-profile-optimization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 57
+    },
+    {
+      "path": "research/scripts/57/local.py",
+      "track": "GEO",
+      "notes": [
+        "research/57-variational-profile-optimization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 57
+    },
+    {
+      "path": "research/scripts/57/multi.py",
+      "track": "GEO",
+      "notes": [
+        "research/57-variational-profile-optimization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 57
+    },
+    {
+      "path": "research/scripts/57/opt.py",
+      "track": "GEO",
+      "notes": [
+        "research/57-variational-profile-optimization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 57
+    },
+    {
+      "path": "research/scripts/57/scan40.py",
+      "track": "GEO",
+      "notes": [
+        "research/57-variational-profile-optimization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 57
+    },
+    {
+      "path": "research/scripts/58/asym.py",
+      "track": "GEO",
+      "notes": [
+        "research/58-direct-functional-optimization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 58
+    },
+    {
+      "path": "research/scripts/58/direct.py",
+      "track": "GEO",
+      "notes": [
+        "research/58-direct-functional-optimization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 58
+    },
+    {
+      "path": "research/scripts/58/orbit_check.py",
+      "track": "GEO",
+      "notes": [
+        "research/58-direct-functional-optimization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 58
+    },
+    {
+      "path": "research/scripts/58/refine.py",
+      "track": "GEO",
+      "notes": [
+        "research/58-direct-functional-optimization.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 58
+    },
+    {
+      "path": "research/scripts/59/quantum.py",
+      "track": "QNT",
+      "notes": [
+        "research/59-quantum-functional-correction.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 59
+    },
+    {
+      "path": "research/scripts/60/broad.py",
+      "track": "QNT",
+      "notes": [
+        "research/60-multiple-spectral-laws.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 60
+    },
+    {
+      "path": "research/scripts/60/frac_quantum.py",
+      "track": "QNT",
+      "notes": [
+        "research/60-multiple-spectral-laws.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 60
+    },
+    {
+      "path": "research/scripts/60/fractional_basis.py",
+      "track": "QNT",
+      "notes": [
+        "research/60-multiple-spectral-laws.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 60
+    },
+    {
+      "path": "research/scripts/60/test.py",
+      "track": "QNT",
+      "notes": [
+        "research/60-multiple-spectral-laws.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 60
+    },
+    {
+      "path": "research/scripts/62/oscillator.py",
+      "track": "QNT",
+      "notes": [
+        "research/62-physical-anharmonic-oscillator.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 62
+    },
+    {
+      "path": "research/scripts/62/profiles.json",
+      "track": "QNT",
+      "notes": [
+        "research/62-physical-anharmonic-oscillator.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 62
+    },
+    {
+      "path": "research/scripts/62/validate.py",
+      "track": "QNT",
+      "notes": [
+        "research/62-physical-anharmonic-oscillator.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 62
+    },
+    {
+      "path": "research/scripts/64/verify_jacobi.py",
+      "track": "GEO",
+      "notes": [
+        "research/64-jacobi-metric-and-boundary-synthesis.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 64
+    },
+    {
+      "path": "research/scripts/66/verify_wedge_kicks.py",
+      "track": "QNT",
+      "notes": [
+        "research/66-inverse-quantum-wedge.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 66
+    },
+    {
+      "path": "research/scripts/67/jet.py",
+      "track": "QNT",
+      "notes": [
+        "research/67-wedge-floquet-returns.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 67
+    },
+    {
+      "path": "research/scripts/67/probe.py",
+      "track": "QNT",
+      "notes": [
+        "research/67-wedge-floquet-returns.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 67
+    },
+    {
+      "path": "research/scripts/68/unfold.py",
+      "track": "QNT",
+      "notes": [
+        "research/68-golden-wedge-spectral-unfolding.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 68
+    },
+    {
+      "path": "research/scripts/69/period_three.py",
+      "track": "QNT",
+      "notes": [
+        "research/69-period-three-quantum-resonance.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 69
+    },
+    {
+      "path": "research/scripts/70/fft.py",
+      "track": "QNT",
+      "notes": [
+        "research/70-period-three-six-normal-forms.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 70
+    },
+    {
+      "path": "research/scripts/70/quartic_jet.py",
+      "track": "QNT",
+      "notes": [
+        "research/70-period-three-six-normal-forms.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 70
+    },
+    {
+      "path": "research/scripts/70/sextic.py",
+      "track": "QNT",
+      "notes": [
+        "research/70-period-three-six-normal-forms.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 70
+    },
+    {
+      "path": "research/scripts/71/asym.py",
+      "track": "QNT",
+      "notes": [
+        "research/71-asymmetric-period-six-resonance.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 71
+    },
+    {
+      "path": "research/scripts/71/fft.py",
+      "track": "QNT",
+      "notes": [
+        "research/71-asymmetric-period-six-resonance.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 71
+    },
+    {
+      "path": "research/scripts/71/fold.py",
+      "track": "QNT",
+      "notes": [
+        "research/71-asymmetric-period-six-resonance.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 71
+    },
+    {
+      "path": "research/scripts/71/slope.py",
+      "track": "QNT",
+      "notes": [
+        "research/71-asymmetric-period-six-resonance.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 71
+    },
+    {
+      "path": "research/scripts/71/spectrum.py",
+      "track": "QNT",
+      "notes": [
+        "research/71-asymmetric-period-six-resonance.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 71
+    },
+    {
+      "path": "research/scripts/72/compete.py",
+      "track": "QNT",
+      "notes": [
+        "research/72-competing-three-six-resonances.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 72
+    },
+    {
+      "path": "research/scripts/72/rotor.py",
+      "track": "QNT",
+      "notes": [
+        "research/72-competing-three-six-resonances.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 72
+    },
+    {
+      "path": "research/scripts/73/tunnel.py",
+      "track": "QNT",
+      "notes": [
+        "research/73-tunneling-multiplet-asymptotics.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 73
+    },
+    {
+      "path": "research/scripts/74/probe.py",
+      "track": "QNT",
+      "notes": [
+        "research/74-full-map-quasimodes.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 74
+    },
+    {
+      "path": "research/scripts/74/ritz.py",
+      "track": "QNT",
+      "notes": [
+        "research/74-full-map-quasimodes.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 74
+    },
+    {
+      "path": "research/scripts/75/shell.py",
+      "track": "QNT",
+      "notes": [
+        "research/75-rotor-multiplets-in-quantum-map.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 75
+    },
+    {
+      "path": "research/scripts/76/airy_wall.py",
+      "track": "QNT",
+      "notes": [
+        "research/76-physical-airy-wall-operator.md",
+        "research/76-physical-quantum-wall.md"
+      ],
+      "evidence": "ambiguous-or-missing-note",
+      "legacy_number": 76
+    },
+    {
+      "path": "research/scripts/76/compare.py",
+      "track": "QNT",
+      "notes": [
+        "research/76-physical-airy-wall-operator.md",
+        "research/76-physical-quantum-wall.md"
+      ],
+      "evidence": "ambiguous-or-missing-note",
+      "legacy_number": 76
+    },
+    {
+      "path": "research/scripts/77/actions.py",
+      "track": "ACT",
+      "notes": [
+        "research/77-intrinsic-action-scale.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 77
+    },
+    {
+      "path": "research/scripts/77/area.py",
+      "track": "ACT",
+      "notes": [
+        "research/77-intrinsic-action-scale.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 77
+    },
+    {
+      "path": "research/scripts/77/curves.py",
+      "track": "ACT",
+      "notes": [
+        "research/77-intrinsic-action-scale.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 77
+    },
+    {
+      "path": "research/scripts/78/areas.py",
+      "track": "MET",
+      "notes": [
+        "research/78-period-doubling-area-hierarchy.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 78
+    },
+    {
+      "path": "research/scripts/78/cascade.py",
+      "track": "MET",
+      "notes": [
+        "research/78-period-doubling-area-hierarchy.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 78
+    },
+    {
+      "path": "research/scripts/78/scan.py",
+      "track": "MET",
+      "notes": [
+        "research/78-period-doubling-area-hierarchy.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 78
+    },
+    {
+      "path": "research/scripts/79/deep.py",
+      "track": "MET",
+      "notes": [
+        "research/79-fixed-parameter-fibonacci-hierarchy.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 79
+    },
+    {
+      "path": "research/scripts/79/fixed.py",
+      "track": "MET",
+      "notes": [
+        "research/79-fixed-parameter-fibonacci-hierarchy.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 79
+    },
+    {
+      "path": "research/scripts/79/more.py",
+      "track": "MET",
+      "notes": [
+        "research/79-fixed-parameter-fibonacci-hierarchy.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 79
+    },
+    {
+      "path": "research/scripts/79/nested.py",
+      "track": "MET",
+      "notes": [
+        "research/79-fixed-parameter-fibonacci-hierarchy.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 79
+    },
+    {
+      "path": "research/scripts/79/precision.py",
+      "track": "MET",
+      "notes": [
+        "research/79-fixed-parameter-fibonacci-hierarchy.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 79
+    },
+    {
+      "path": "research/scripts/79/probe.py",
+      "track": "MET",
+      "notes": [
+        "research/79-fixed-parameter-fibonacci-hierarchy.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 79
+    },
+    {
+      "path": "research/scripts/80/area_dual.py",
+      "track": "MET",
+      "notes": [
+        "research/80-golden-critical-circle-action-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 80
+    },
+    {
+      "path": "research/scripts/80/checkwind.py",
+      "track": "MET",
+      "notes": [
+        "research/80-golden-critical-circle-action-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 80
+    },
+    {
+      "path": "research/scripts/80/curve.py",
+      "track": "MET",
+      "notes": [
+        "research/80-golden-critical-circle-action-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 80
+    },
+    {
+      "path": "research/scripts/80/dual_orbit.py",
+      "track": "MET",
+      "notes": [
+        "research/80-golden-critical-circle-action-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 80
+    },
+    {
+      "path": "research/scripts/80/even.py",
+      "track": "MET",
+      "notes": [
+        "research/80-golden-critical-circle-action-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 80
+    },
+    {
+      "path": "research/scripts/80/evencheck.py",
+      "track": "MET",
+      "notes": [
+        "research/80-golden-critical-circle-action-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 80
+    },
+    {
+      "path": "research/scripts/80/mpcritical.py",
+      "track": "MET",
+      "notes": [
+        "research/80-golden-critical-circle-action-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 80
+    },
+    {
+      "path": "research/scripts/80/refine.py",
+      "track": "MET",
+      "notes": [
+        "research/80-golden-critical-circle-action-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 80
+    },
+    {
+      "path": "research/scripts/80/threshold.py",
+      "track": "MET",
+      "notes": [
+        "research/80-golden-critical-circle-action-area.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 80
+    },
+    {
+      "path": "research/scripts/81/control.py",
+      "track": "QNT",
+      "notes": [
+        "research/81-quantum-test-intrinsic-action.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 81
+    },
+    {
+      "path": "research/scripts/81/local.py",
+      "track": "QNT",
+      "notes": [
+        "research/81-quantum-test-intrinsic-action.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 81
+    },
+    {
+      "path": "research/scripts/81/sweep.py",
+      "track": "QNT",
+      "notes": [
+        "research/81-quantum-test-intrinsic-action.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 81
+    },
+    {
+      "path": "research/scripts/82/flux.py",
+      "track": "ACT",
+      "notes": [
+        "research/82-rational-barrier-flux.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 82
+    },
+    {
+      "path": "research/scripts/83/globalcheck.py",
+      "track": "QNT",
+      "notes": [
+        "research/83-local-quantum-transport-lobes.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 83
+    },
+    {
+      "path": "research/scripts/83/local.py",
+      "track": "QNT",
+      "notes": [
+        "research/83-local-quantum-transport-lobes.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 83
+    },
+    {
+      "path": "research/scripts/83/refine.py",
+      "track": "QNT",
+      "notes": [
+        "research/83-local-quantum-transport-lobes.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 83
+    },
+    {
+      "path": "research/scripts/83/shape.py",
+      "track": "QNT",
+      "notes": [
+        "research/83-local-quantum-transport-lobes.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 83
+    },
+    {
+      "path": "research/scripts/84/transmit.py",
+      "track": "QNT",
+      "notes": [
+        "research/84-quantum-lobe-transmission.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 84
+    },
+    {
+      "path": "research/scripts/85/adaptive.py",
+      "track": "QNT",
+      "notes": [
+        "research/85-adaptive-metaplectic-transport.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 85
+    },
+    {
+      "path": "research/scripts/86/geometry.py",
+      "track": "QNT",
+      "notes": [
+        "research/86-independent-boundary-strip-transport.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 86
+    },
+    {
+      "path": "research/scripts/86/independent.py",
+      "track": "QNT",
+      "notes": [
+        "research/86-independent-boundary-strip-transport.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 86
+    },
+    {
+      "path": "research/scripts/87/collective.py",
+      "track": "ACT",
+      "notes": [
+        "research/87-collective-transport-action.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 87
+    },
+    {
+      "path": "research/scripts/87/entry_both.py",
+      "track": "ACT",
+      "notes": [
+        "research/87-collective-transport-action.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 87
+    },
+    {
+      "path": "research/scripts/87/full_band.py",
+      "track": "ACT",
+      "notes": [
+        "research/87-collective-transport-action.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 87
+    },
+    {
+      "path": "research/scripts/87/network.py",
+      "track": "ACT",
+      "notes": [
+        "research/87-collective-transport-action.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 87
+    },
+    {
+      "path": "research/scripts/88/pairs.py",
+      "track": "ACT",
+      "notes": [
+        "research/88-terminal-limit-collective-flux.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 88
+    },
+    {
+      "path": "research/scripts/89/analyse.py",
+      "track": "MET",
+      "notes": [
+        "research/89-golden-critical-flux-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 89
+    },
+    {
+      "path": "research/scripts/89/gaps.py",
+      "track": "MET",
+      "notes": [
+        "research/89-golden-critical-flux-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 89
+    },
+    {
+      "path": "research/scripts/90/check.py",
+      "track": "MET",
+      "notes": [
+        "research/90-wedge-golden-critical-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 90
+    },
+    {
+      "path": "research/scripts/90/high.py",
+      "track": "MET",
+      "notes": [
+        "research/90-wedge-golden-critical-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 90
+    },
+    {
+      "path": "research/scripts/90/wedge.py",
+      "track": "MET",
+      "notes": [
+        "research/90-wedge-golden-critical-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 90
+    },
+    {
+      "path": "research/scripts/91/audit.py",
+      "track": "MET",
+      "notes": [
+        "research/91-physical-branch-audit-silver-circle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 91
+    },
+    {
+      "path": "research/scripts/91/lens_audit.py",
+      "track": "MET",
+      "notes": [
+        "research/91-physical-branch-audit-silver-circle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 91
+    },
+    {
+      "path": "research/scripts/91/refine_silver.py",
+      "track": "MET",
+      "notes": [
+        "research/91-physical-branch-audit-silver-circle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 91
+    },
+    {
+      "path": "research/scripts/91/silver_curve.py",
+      "track": "MET",
+      "notes": [
+        "research/91-physical-branch-audit-silver-circle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 91
+    },
+    {
+      "path": "research/scripts/91/silver_scan.py",
+      "track": "MET",
+      "notes": [
+        "research/91-physical-branch-audit-silver-circle.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 91
+    },
+    {
+      "path": "research/scripts/92/check.py",
+      "track": "MET",
+      "notes": [
+        "research/92-silver-critical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 92
+    },
+    {
+      "path": "research/scripts/92/curve.py",
+      "track": "MET",
+      "notes": [
+        "research/92-silver-critical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 92
+    },
+    {
+      "path": "research/scripts/92/high.py",
+      "track": "MET",
+      "notes": [
+        "research/92-silver-critical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 92
+    },
+    {
+      "path": "research/scripts/92/roots.py",
+      "track": "MET",
+      "notes": [
+        "research/92-silver-critical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 92
+    },
+    {
+      "path": "research/scripts/92/scan.py",
+      "track": "MET",
+      "notes": [
+        "research/92-silver-critical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 92
+    },
+    {
+      "path": "research/scripts/93/bronze_curve.py",
+      "track": "MET",
+      "notes": [
+        "research/93-bronze-critical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 93
+    },
+    {
+      "path": "research/scripts/93/bronze_scan.py",
+      "track": "MET",
+      "notes": [
+        "research/93-bronze-critical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 93
+    },
+    {
+      "path": "research/scripts/93/check.py",
+      "track": "MET",
+      "notes": [
+        "research/93-bronze-critical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 93
+    },
+    {
+      "path": "research/scripts/93/refine.py",
+      "track": "MET",
+      "notes": [
+        "research/93-bronze-critical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 93
+    },
+    {
+      "path": "research/scripts/93/roots.py",
+      "track": "MET",
+      "notes": [
+        "research/93-bronze-critical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 93
+    },
+    {
+      "path": "research/scripts/93/track.py",
+      "track": "MET",
+      "notes": [
+        "research/93-bronze-critical-lens.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 93
+    },
+    {
+      "path": "research/scripts/94/cross.py",
+      "track": "MET",
+      "notes": [
+        "research/94-standard-map-metallic-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 94
+    },
+    {
+      "path": "research/scripts/94/precise.py",
+      "track": "MET",
+      "notes": [
+        "research/94-standard-map-metallic-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 94
+    },
+    {
+      "path": "research/scripts/94/standard.py",
+      "track": "MET",
+      "notes": [
+        "research/94-standard-map-metallic-scaling.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 94
+    },
+    {
+      "path": "research/scripts/95/cocycle.py",
+      "track": "ACT",
+      "notes": [
+        "research/95-classical-spectrum-action-phase.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 95
+    },
+    {
+      "path": "research/scripts/95/spectral.py",
+      "track": "ACT",
+      "notes": [
+        "research/95-classical-spectrum-action-phase.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 95
+    },
+    {
+      "path": "research/scripts/96/test.py",
+      "track": "ACT",
+      "notes": [
+        "research/96-boundary-phase-lift.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 96
+    },
+    {
+      "path": "research/scripts/97/resonator.py",
+      "track": "ACT",
+      "notes": [
+        "research/97-resonant-boundary-frequency-selection.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 97
+    },
+    {
+      "path": "research/scripts/98/locking.py",
+      "track": "ACT",
+      "notes": [
+        "research/98-autonomous-wave-particle-locking.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 98
+    },
+    {
+      "path": "research/scripts/99/packet.py",
+      "track": "ACT",
+      "notes": [
+        "research/99-mobile-classical-wave-packet.md"
+      ],
+      "evidence": "numeric-prefix",
+      "legacy_number": 99
+    },
+    {
+      "path": "research/scripts/README.md",
+      "track": "COMMON",
+      "notes": [],
+      "evidence": "unresolved; see script README / historical context",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/check_quantum_constrained_classical.py",
+      "track": "QNT",
+      "notes": [
+        "research/24-constrained-quantum-inverse.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/klin_complex_periodic.py",
+      "track": "SEP",
+      "notes": [],
+      "evidence": "unresolved; see script README / historical context",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/klin_wall_fit9.py",
+      "track": "GEO",
+      "notes": [
+        "research/33-oscillator-wall-high-order.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/klin_wall_hom.py",
+      "track": "GEO",
+      "notes": [
+        "research/33-oscillator-wall-high-order.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/universal_four_quad_checkpoint.txt",
+      "track": "CODE",
+      "notes": [
+        "research/29-universal-four-coefficient-smooth.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_anharmonic_inverse.py",
+      "track": "QNT",
+      "notes": [
+        "research/31-anharmonic-analytic-inverse.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_central_orbit.mjs",
+      "track": "COMMON",
+      "notes": [],
+      "evidence": "unresolved; see script README / historical context",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_even_anharmonic.py",
+      "track": "QNT",
+      "notes": [
+        "research/37-anharmonic-fixed-k.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_exact_quantum_mcmillan.py",
+      "track": "QNT",
+      "notes": [
+        "research/39-exact-quantum-mcmillan.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_global_golden.mjs",
+      "track": "SEP",
+      "notes": [],
+      "evidence": "unresolved; see script README / historical context",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_integrable_lens.py",
+      "track": "INT",
+      "notes": [
+        "research/36-integrable-single-delay-lens.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_nonlinear_resonance.mjs",
+      "track": "SEP",
+      "notes": [],
+      "evidence": "unresolved; see script README / historical context",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_oscillator_inverse.py",
+      "track": "CODE",
+      "notes": [
+        "research/30-oscillator-analytic-inverse.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_oscillator_wall.py",
+      "track": "GEO",
+      "notes": [
+        "research/32-oscillator-geometric-inverse.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_pattern_kerr.py",
+      "track": "QNT",
+      "notes": [
+        "research/44-lipschitz-obstruction-and-pattern-functions.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_pattern_newton.py",
+      "track": "GEO",
+      "notes": [
+        "research/45-pattern-newton-resonances.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_programmed_kerr.py",
+      "track": "QNT",
+      "notes": [
+        "research/43-programmed-semicircle-kerr.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_qrt_quantum.py",
+      "track": "QNT",
+      "notes": [
+        "research/41-qrt-quantum-and-hermite-rigidity.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_quantum_constrained.py",
+      "track": "QNT",
+      "notes": [
+        "research/24-constrained-quantum-inverse.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_quantum_inverse.py",
+      "track": "QNT",
+      "notes": [
+        "research/23-quantum-inverse-spectrum.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_quantum_pentagon.py",
+      "track": "QNT",
+      "notes": [
+        "research/42-higher-integrals-and-quantum-pentagon.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_resonance_degree12.py",
+      "track": "SEP",
+      "notes": [],
+      "evidence": "unresolved; see script README / historical context",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_resonance_diagram.mjs",
+      "track": "SEP",
+      "notes": [],
+      "evidence": "unresolved; see script README / historical context",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_resonance_jets.py",
+      "track": "SEP",
+      "notes": [],
+      "evidence": "unresolved; see script README / historical context",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_semicircle_oscillator.py",
+      "track": "GEO",
+      "notes": [
+        "research/34-shifted-semicircle-universal-map.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_shift_sensitivity.py",
+      "track": "GEO",
+      "notes": [
+        "research/22-shifted-lens-formal-conjugacy.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_shifted_lens.py",
+      "track": "GEO",
+      "notes": [
+        "research/20-shifted-lens-inverse-design.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_shifted_lens_higher.py",
+      "track": "GEO",
+      "notes": [
+        "research/21-shifted-lens-higher-order.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_shifted_wedge_cycles.py",
+      "track": "GEO",
+      "notes": [
+        "research/26-shifted-wedge-quantum-control.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_shifted_wedge_quantum.py",
+      "track": "QNT",
+      "notes": [
+        "research/26-shifted-wedge-quantum-control.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_shifted_wedge_quartic.py",
+      "track": "GEO",
+      "notes": [
+        "research/25-shifted-gravitational-wedge.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_smooth_grid_invariance.py",
+      "track": "COMMON",
+      "notes": [
+        "research/29-universal-four-coefficient-smooth.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_spheroidal_connection.py",
+      "track": "QNT",
+      "notes": [
+        "research/40-cylinder-inverse-and-spheroidal-phases.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_two_potential_order8.py",
+      "track": "COMMON",
+      "notes": [
+        "research/38-two-potential-order8.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_universal_compensated.py",
+      "track": "CODE",
+      "notes": [
+        "research/27-universal-function-inverse.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_universal_convergence.py",
+      "track": "CODE",
+      "notes": [
+        "research/28-universal-convergence.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_universal_fast.cpp",
+      "track": "CODE",
+      "notes": [
+        "research/29-universal-four-coefficient-smooth.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_universal_quantum.py",
+      "track": "QNT",
+      "notes": [
+        "research/27-universal-function-inverse.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_universal_resonance.py",
+      "track": "SEP",
+      "notes": [],
+      "evidence": "unresolved; see script README / historical context",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_universal_sensitivity.py",
+      "track": "CODE",
+      "notes": [
+        "research/27-universal-function-inverse.md"
+      ],
+      "evidence": "scripts/README.md explicit association",
+      "legacy_number": null
+    },
+    {
+      "path": "research/scripts/verify_wedge_branches.mjs",
+      "track": "GEO",
+      "notes": [],
+      "evidence": "unresolved; see script README / historical context",
+      "legacy_number": null
+    }
+  ],
+  "dependencies": [
+    {
+      "from": 257,
+      "to": [
+        252,
+        253,
+        254,
+        255,
+        256
+      ],
+      "type": "normalization correction",
+      "detail": "Scaled H6 /16; internal P and inverse constants doubled relative to /8; boundary corrections unchanged. See 257.",
+      "source": "research/257-magnetic-complex-separatrices.md",
+      "targets": [
+        "research/252-magnetic-actual-residuals.md",
+        "research/253-magnetic-stable-internal-inverse.md",
+        "research/254-magnetic-characteristic-period.md",
+        "research/255-magnetic-action-variation.md",
+        "research/256-magnetic-discrete-cohomology.md"
+      ]
+    },
+    {
+      "from": 263,
+      "to": [
+        257,
+        259
+      ],
+      "type": "continuation",
+      "detail": "Gevrey and Borel diagnostics; not convergence proof.",
+      "source": "research/263-magnetic-gevrey-summability.md",
+      "targets": [
+        "research/257-magnetic-complex-separatrices.md",
+        "research/259-magnetic-sectorial-curves.md"
+      ]
+    },
+    {
+      "from": 264,
+      "to": [
+        260,
+        261,
+        262
+      ],
+      "type": "continuation",
+      "detail": "Formal isochrony; independent of 263.",
+      "source": "research/264-golden-isochronous-code.md",
+      "targets": [
+        "research/260-functional-code-classification.md",
+        "research/261-metallic-twist-code.md",
+        "research/262-metallic-second-twist.md"
+      ]
+    },
+    {
+      "from": 250,
+      "to": [
+        245,
+        246,
+        247,
+        248,
+        249
+      ],
+      "type": "continuation",
+      "detail": "Formal all-order conjugacy; no analytic claim.",
+      "source": "research/250-magnetic-formal-conjugacy.md",
+      "targets": [
+        "research/245-magnetic-single-code.md",
+        "research/246-magnetic-axis-continuation.md",
+        "research/247-magnetic-boundary-compatibility.md",
+        "research/248-magnetic-compatibility-structure.md",
+        "research/249-magnetic-degree15.md"
+      ]
+    },
+    {
+      "from": 163,
+      "to": [
+        138,
+        139,
+        154,
+        156,
+        157,
+        158
+      ],
+      "type": "manifest dependencies",
+      "detail": "No standalone note; external Library arrays not restored.",
+      "source": "research/checkpoints/163/manifest.json",
+      "targets": [
+        "research/138-silver-bronze-autonomous-composition.md",
+        "research/139-silver-bronze-cycle-audit.md",
+        "research/154-analytic-phase-curvature.md",
+        "research/156-chebyshev-step-second-jet.md",
+        "research/157-full-residual-second-jet.md",
+        "research/158-analytic-constrained-correction.md"
+      ]
+    },
+    {
+      "from": 107,
+      "to": [
+        77,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106
+      ],
+      "type": "synthesis",
+      "detail": "Action scale search deferred; not solved.",
+      "source": "research/107-action-scale-research-checkpoint.md",
+      "targets": [
+        "research/77-intrinsic-action-scale.md",
+        "research/95-classical-spectrum-action-phase.md",
+        "research/96-boundary-phase-lift.md",
+        "research/97-resonant-boundary-frequency-selection.md",
+        "research/98-autonomous-wave-particle-locking.md",
+        "research/99-mobile-classical-wave-packet.md",
+        "research/100-mechanical-dispersion-mass-scaling.md",
+        "research/101-hybrid-boundary-mass-compensation.md",
+        "research/102-mobile-bound-field-clock.md",
+        "research/103-topological-qkink-action-bound.md",
+        "research/104-skyrmion-geometric-action-flux.md",
+        "research/105-functional-map-spin-phase.md",
+        "research/106-autonomous-rotor-collision.md"
+      ]
+    },
+    {
+      "from": 203,
+      "to": [
+        63,
+        65,
+        107,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202
+      ],
+      "type": "synthesis",
+      "detail": "Research roadmap; not independent proof audit.",
+      "source": "research/203-research-synthesis-publication-roadmap.md",
+      "targets": [
+        "research/63-universal-billiard-goal.md",
+        "research/65-holographic-billiards.md",
+        "research/107-action-scale-research-checkpoint.md",
+        "research/180-mackay-1984-and-holographic-scope.md",
+        "research/181-tilted-wedge-crescent-bridge.md",
+        "research/182-resonant-wedge-crescent-bridge.md",
+        "research/183-detuned-satellite-obstruction.md",
+        "research/184-symmetry-guided-crescent-continuation.md",
+        "research/185-degenerate-crescent-resonance.md",
+        "research/186-crescent-radius-unfolding.md",
+        "research/187-crescent-nonlinear-stability.md",
+        "research/188-golden-wedge-instability.md",
+        "research/189-tilted-wedge-instability.md",
+        "research/190-golden-wedge-exact-unfolding.md",
+        "research/191-golden-wedge-resonant-area.md",
+        "research/192-effective-action-planck-scale.md",
+        "research/193-crescent-resonant-areas.md",
+        "research/194-crescent-area-ratio-unfolding.md",
+        "research/195-scaling-functions-and-action-ratios.md",
+        "research/196-crescent-negative-detuning.md",
+        "research/197-crescent-action-equality.md",
+        "research/198-crescent-manifold-section.md",
+        "research/199-crescent-local-manifold-parameterizations.md",
+        "research/200-crescent-nonlinear-manifold-section.md",
+        "research/201-crescent-beyond-all-orders-splitting.md",
+        "research/202-crescent-complex-time-singularity.md"
+      ]
+    }
+  ],
+  "exceptions": [
+    "76: two notes, path identity required",
+    "163: script and manifest, no standalone note; external Library data referenced, not restored here",
+    "unnumbered scripts: association heuristic; review in #17",
+    "publication/editorial files and common support are not scientific workstreams"
+  ]
+}

@@ -1,6 +1,6 @@
 # Дослідницькі напрями Klin
 
-Правила: [research-workflow.md](../../standards/research-workflow.md). Історичний архів: [research/README.md](../README.md); [аудит #13](../infrastructure/audit-13/README.md). Історичні шляхи незмінні.
+Правила: [research-workflow.md](../../standards/research-workflow.md). Історичний архів: [research/README.md](../README.md); [аудит #13](../infrastructure/audit-13/README.md). Історичні шляхи незмінні. [Тематичний покажчик](../infrastructure/legacy-index/README.md).
 
 ## Зареєстровані робочі напрями
 

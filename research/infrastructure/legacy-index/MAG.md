@@ -1,0 +1,133 @@
+# MAG — Магнітні більярди
+
+[Загальний покажчик](README.md). Зріз 9a5cc8e91974a3fe01b211b85c8fa4e073522a0a. Первинна категорія — навігація, не науковий статус.
+
+## Нотатки (53)
+
+- [207-magnetic-lens.md](../../207-magnetic-lens.md) — також GEO, CODE — 1 пов'язаних файлів (див. нижче або index.json)
+- [208-golden-magnetic-lens.md](../../208-golden-magnetic-lens.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [209-magnetic-circle.md](../../209-magnetic-circle.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [210-magnetic-invariants.md](../../210-magnetic-invariants.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [211-magnetic-midpoint.md](../../211-magnetic-midpoint.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [212-magnetic-T.md](../../212-magnetic-T.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [213-magnetic-midplane.md](../../213-magnetic-midplane.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [214-magnetic-golden-jet.md](../../214-magnetic-golden-jet.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [215-magnetic-critical-jet.md](../../215-magnetic-critical-jet.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [216-magnetic-physical-invariants.md](../../216-magnetic-physical-invariants.md)
+- [217-magnetic-pseudomomentum.md](../../217-magnetic-pseudomomentum.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [218-magnetic-midpoint-generator.md](../../218-magnetic-midpoint-generator.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [219-magnetic-discrete-action.md](../../219-magnetic-discrete-action.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [220-magnetic-flux-axis-code.md](../../220-magnetic-flux-axis-code.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [221-magnetic-symplectic-average.md](../../221-magnetic-symplectic-average.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [222-magnetic-seventh-obstruction.md](../../222-magnetic-seventh-obstruction.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [223-magnetic-cycle-action.md](../../223-magnetic-cycle-action.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [224-magnetic-sector-action.md](../../224-magnetic-sector-action.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [225-magnetic-sector-split.md](../../225-magnetic-sector-split.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [226-geometric-distance-map.md](../../226-geometric-distance-map.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [227-magnetic-projected-shift.md](../../227-magnetic-projected-shift.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [228-magnetic-midline-map.md](../../228-magnetic-midline-map.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [229-magnetic-axis-height.md](../../229-magnetic-axis-height.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [230-magnetic-vertical-shift.md](../../230-magnetic-vertical-shift.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [231-magnetic-symmetric-shift.md](../../231-magnetic-symmetric-shift.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [232-magnetic-reparam-obstruction.md](../../232-magnetic-reparam-obstruction.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [233-magnetic-triangle-areas.md](../../233-magnetic-triangle-areas.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [234-magnetic-flight-pair.md](../../234-magnetic-flight-pair.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [235-magnetic-chord-midpoint.md](../../235-magnetic-chord-midpoint.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [236-magnetic-transfer-factor.md](../../236-magnetic-transfer-factor.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [237-magnetic-inverted-wedge.md](../../237-magnetic-inverted-wedge.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [238-magnetic-projective-curvature.md](../../238-magnetic-projective-curvature.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [239-magnetic-two-vertex-strip.md](../../239-magnetic-two-vertex-strip.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [240-magnetic-M-corridor.md](../../240-magnetic-M-corridor.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [241-magnetic-escape-area.md](../../241-magnetic-escape-area.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [242-magnetic-stationary-code.md](../../242-magnetic-stationary-code.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [243-magnetic-fixed-charts.md](../../243-magnetic-fixed-charts.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [244-magnetic-mixed-invariants.md](../../244-magnetic-mixed-invariants.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [245-magnetic-single-code.md](../../245-magnetic-single-code.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [246-magnetic-axis-continuation.md](../../246-magnetic-axis-continuation.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [247-magnetic-boundary-compatibility.md](../../247-magnetic-boundary-compatibility.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [248-magnetic-compatibility-structure.md](../../248-magnetic-compatibility-structure.md) — 2 пов'язаних файлів (див. нижче або index.json)
+- [249-magnetic-degree15.md](../../249-magnetic-degree15.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [250-magnetic-formal-conjugacy.md](../../250-magnetic-formal-conjugacy.md) — також CODE — 1 пов'язаних файлів (див. нижче або index.json)
+- [251-magnetic-compatibility-conditioning.md](../../251-magnetic-compatibility-conditioning.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [252-magnetic-actual-residuals.md](../../252-magnetic-actual-residuals.md) — 3 пов'язаних файлів (див. нижче або index.json)
+- [253-magnetic-stable-internal-inverse.md](../../253-magnetic-stable-internal-inverse.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [254-magnetic-characteristic-period.md](../../254-magnetic-characteristic-period.md) — також SEP — 1 пов'язаних файлів (див. нижче або index.json)
+- [255-magnetic-action-variation.md](../../255-magnetic-action-variation.md) — 1 пов'язаних файлів (див. нижче або index.json)
+- [256-magnetic-discrete-cohomology.md](../../256-magnetic-discrete-cohomology.md) — також SEP — 1 пов'язаних файлів (див. нижче або index.json)
+- [257-magnetic-complex-separatrices.md](../../257-magnetic-complex-separatrices.md) — також SEP — 2 пов'язаних файлів (див. нижче або index.json)
+- [259-magnetic-sectorial-curves.md](../../259-magnetic-sectorial-curves.md) — також SEP — 4 пов'язаних файлів (див. нижче або index.json)
+- [263-magnetic-gevrey-summability.md](../../263-magnetic-gevrey-summability.md) — також SEP — 4 пов'язаних файлів (див. нижче або index.json)
+
+## Скрипти, контрольні точки й результати
+
+- [degree15.json](../../checkpoints/249/degree15.json) — [249-magnetic-degree15.md](../../249-magnetic-degree15.md); numeric-prefix
+- [manifest.json](../../checkpoints/249/manifest.json) — [249-magnetic-degree15.md](../../249-magnetic-degree15.md); numeric-prefix
+- [manifest.json](../../checkpoints/259/manifest.json) — [259-magnetic-sectorial-curves.md](../../259-magnetic-sectorial-curves.md); numeric-prefix
+- [sector-attract.json](../../checkpoints/259/sector-attract.json) — [259-magnetic-sectorial-curves.md](../../259-magnetic-sectorial-curves.md); numeric-prefix
+- [sector-overlap.json](../../checkpoints/259/sector-overlap.json) — [259-magnetic-sectorial-curves.md](../../259-magnetic-sectorial-curves.md); numeric-prefix
+- [graph-128-512.b64](../../checkpoints/263/graph-128-512.b64) — [263-magnetic-gevrey-summability.md](../../263-magnetic-gevrey-summability.md); numeric-prefix
+- [manifest.json](../../checkpoints/263/manifest.json) — [263-magnetic-gevrey-summability.md](../../263-magnetic-gevrey-summability.md); numeric-prefix
+- [252-magnetic-actual-residuals.json](../../results/252-magnetic-actual-residuals.json) — [252-magnetic-actual-residuals.md](../../252-magnetic-actual-residuals.md); numeric-prefix
+- [207-magnetic-lens.py](../../scripts/207-magnetic-lens.py) — [207-magnetic-lens.md](../../207-magnetic-lens.md); numeric-prefix
+- [208-golden-magnetic.py](../../scripts/208-golden-magnetic.py) — [208-golden-magnetic-lens.md](../../208-golden-magnetic-lens.md); numeric-prefix
+- [209-magnetic-circle.py](../../scripts/209-magnetic-circle.py) — [209-magnetic-circle.md](../../209-magnetic-circle.md); numeric-prefix
+- [210-magnetic-invariants.js](../../scripts/210-magnetic-invariants.js) — [210-magnetic-invariants.md](../../210-magnetic-invariants.md); numeric-prefix
+- [211-magnetic-midpoint.py](../../scripts/211-magnetic-midpoint.py) — [211-magnetic-midpoint.md](../../211-magnetic-midpoint.md); numeric-prefix
+- [212-magnetic-T.js](../../scripts/212-magnetic-T.js) — [212-magnetic-T.md](../../212-magnetic-T.md); numeric-prefix
+- [213-magnetic-midplane.js](../../scripts/213-magnetic-midplane.js) — [213-magnetic-midplane.md](../../213-magnetic-midplane.md); numeric-prefix
+- [214-magnetic-golden-jet.py](../../scripts/214-magnetic-golden-jet.py) — [214-magnetic-golden-jet.md](../../214-magnetic-golden-jet.md); numeric-prefix
+- [215-magnetic-critical-jet.py](../../scripts/215-magnetic-critical-jet.py) — [215-magnetic-critical-jet.md](../../215-magnetic-critical-jet.md); numeric-prefix
+- [217-magnetic-pseudomomentum.js](../../scripts/217-magnetic-pseudomomentum.js) — [217-magnetic-pseudomomentum.md](../../217-magnetic-pseudomomentum.md); numeric-prefix
+- [218-magnetic-midpoint-generator.js](../../scripts/218-magnetic-midpoint-generator.js) — [218-magnetic-midpoint-generator.md](../../218-magnetic-midpoint-generator.md); numeric-prefix
+- [219-magnetic-discrete-action.js](../../scripts/219-magnetic-discrete-action.js) — [219-magnetic-discrete-action.md](../../219-magnetic-discrete-action.md); numeric-prefix
+- [220-magnetic-flux-axis-code.js](../../scripts/220-magnetic-flux-axis-code.js) — [220-magnetic-flux-axis-code.md](../../220-magnetic-flux-axis-code.md); numeric-prefix
+- [221-magnetic-symplectic-average-mp.py](../../scripts/221-magnetic-symplectic-average-mp.py) — [221-magnetic-symplectic-average.md](../../221-magnetic-symplectic-average.md); numeric-prefix
+- [221-magnetic-symplectic-average.js](../../scripts/221-magnetic-symplectic-average.js) — [221-magnetic-symplectic-average.md](../../221-magnetic-symplectic-average.md); numeric-prefix
+- [222-magnetic-seventh-mp.py](../../scripts/222-magnetic-seventh-mp.py) — [222-magnetic-seventh-obstruction.md](../../222-magnetic-seventh-obstruction.md); numeric-prefix
+- [222-magnetic-seventh-obstruction.py](../../scripts/222-magnetic-seventh-obstruction.py) — [222-magnetic-seventh-obstruction.md](../../222-magnetic-seventh-obstruction.md); numeric-prefix
+- [223-magnetic-cycle-action.py](../../scripts/223-magnetic-cycle-action.py) — [223-magnetic-cycle-action.md](../../223-magnetic-cycle-action.md); numeric-prefix
+- [224-magnetic-sector-action.py](../../scripts/224-magnetic-sector-action.py) — [224-magnetic-sector-action.md](../../224-magnetic-sector-action.md); numeric-prefix
+- [225-magnetic-sector-split.py](../../scripts/225-magnetic-sector-split.py) — [225-magnetic-sector-split.md](../../225-magnetic-sector-split.md); numeric-prefix
+- [226-geometric-distance-map.js](../../scripts/226-geometric-distance-map.js) — [226-geometric-distance-map.md](../../226-geometric-distance-map.md); numeric-prefix
+- [227-magnetic-projected-shift.js](../../scripts/227-magnetic-projected-shift.js) — [227-magnetic-projected-shift.md](../../227-magnetic-projected-shift.md); numeric-prefix
+- [228-magnetic-midline-map.js](../../scripts/228-magnetic-midline-map.js) — [228-magnetic-midline-map.md](../../228-magnetic-midline-map.md); numeric-prefix
+- [229-magnetic-axis-height.js](../../scripts/229-magnetic-axis-height.js) — [229-magnetic-axis-height.md](../../229-magnetic-axis-height.md); numeric-prefix
+- [230-magnetic-vertical-shift.js](../../scripts/230-magnetic-vertical-shift.js) — [230-magnetic-vertical-shift.md](../../230-magnetic-vertical-shift.md); numeric-prefix
+- [231-magnetic-symmetric-shift.js](../../scripts/231-magnetic-symmetric-shift.js) — [231-magnetic-symmetric-shift.md](../../231-magnetic-symmetric-shift.md); numeric-prefix
+- [232-magnetic-reparam-obstruction.py](../../scripts/232-magnetic-reparam-obstruction.py) — [232-magnetic-reparam-obstruction.md](../../232-magnetic-reparam-obstruction.md); numeric-prefix
+- [233-magnetic-triangle-areas.js](../../scripts/233-magnetic-triangle-areas.js) — [233-magnetic-triangle-areas.md](../../233-magnetic-triangle-areas.md); numeric-prefix
+- [234-magnetic-flight-pair.js](../../scripts/234-magnetic-flight-pair.js) — [234-magnetic-flight-pair.md](../../234-magnetic-flight-pair.md); numeric-prefix
+- [235-magnetic-chord-midpoint.js](../../scripts/235-magnetic-chord-midpoint.js) — [235-magnetic-chord-midpoint.md](../../235-magnetic-chord-midpoint.md); numeric-prefix
+- [236-magnetic-transfer-factor.js](../../scripts/236-magnetic-transfer-factor.js) — [236-magnetic-transfer-factor.md](../../236-magnetic-transfer-factor.md); numeric-prefix
+- [237-magnetic-inverted-wedge.js](../../scripts/237-magnetic-inverted-wedge.js) — [237-magnetic-inverted-wedge.md](../../237-magnetic-inverted-wedge.md); numeric-prefix
+- [238-magnetic-projective-curvature.js](../../scripts/238-magnetic-projective-curvature.js) — [238-magnetic-projective-curvature.md](../../238-magnetic-projective-curvature.md); numeric-prefix
+- [239-magnetic-two-vertex-strip.js](../../scripts/239-magnetic-two-vertex-strip.js) — [239-magnetic-two-vertex-strip.md](../../239-magnetic-two-vertex-strip.md); numeric-prefix
+- [240-magnetic-M-corridor.js](../../scripts/240-magnetic-M-corridor.js) — [240-magnetic-M-corridor.md](../../240-magnetic-M-corridor.md); numeric-prefix
+- [241-magnetic-escape-area.js](../../scripts/241-magnetic-escape-area.js) — [241-magnetic-escape-area.md](../../241-magnetic-escape-area.md); numeric-prefix
+- [242-magnetic-stationary-code.js](../../scripts/242-magnetic-stationary-code.js) — [242-magnetic-stationary-code.md](../../242-magnetic-stationary-code.md); numeric-prefix
+- [243-magnetic-fixed-charts.js](../../scripts/243-magnetic-fixed-charts.js) — [243-magnetic-fixed-charts.md](../../243-magnetic-fixed-charts.md); numeric-prefix
+- [243-magnetic-height-obstruction.py](../../scripts/243-magnetic-height-obstruction.py) — [243-magnetic-fixed-charts.md](../../243-magnetic-fixed-charts.md); numeric-prefix
+- [244-magnetic-mixed-invariants.py](../../scripts/244-magnetic-mixed-invariants.py) — [244-magnetic-mixed-invariants.md](../../244-magnetic-mixed-invariants.md); numeric-prefix
+- [245-magnetic-single-code.py](../../scripts/245-magnetic-single-code.py) — [245-magnetic-single-code.md](../../245-magnetic-single-code.md); numeric-prefix
+- [246-magnetic-axis-continuation.py](../../scripts/246-magnetic-axis-continuation.py) — [246-magnetic-axis-continuation.md](../../246-magnetic-axis-continuation.md); numeric-prefix
+- [247-magnetic-boundary-compatibility.py](../../scripts/247-magnetic-boundary-compatibility.py) — [247-magnetic-boundary-compatibility.md](../../247-magnetic-boundary-compatibility.md); numeric-prefix
+- [248-magnetic-compatibility-ranks.py](../../scripts/248-magnetic-compatibility-ranks.py) — [248-magnetic-compatibility-structure.md](../../248-magnetic-compatibility-structure.md); numeric-prefix
+- [248-magnetic-degree13.py](../../scripts/248-magnetic-degree13.py) — [248-magnetic-compatibility-structure.md](../../248-magnetic-compatibility-structure.md); numeric-prefix
+- [249-magnetic-degree15.py](../../scripts/249-magnetic-degree15.py) — [249-magnetic-degree15.md](../../249-magnetic-degree15.md); numeric-prefix
+- [250-magnetic-formal-conjugacy.py](../../scripts/250-magnetic-formal-conjugacy.py) — [250-magnetic-formal-conjugacy.md](../../250-magnetic-formal-conjugacy.md); numeric-prefix
+- [251-magnetic-compatibility-conditioning.py](../../scripts/251-magnetic-compatibility-conditioning.py) — [251-magnetic-compatibility-conditioning.md](../../251-magnetic-compatibility-conditioning.md); numeric-prefix
+- [252-magnetic-actual-residuals.py](../../scripts/252-magnetic-actual-residuals.py) — [252-magnetic-actual-residuals.md](../../252-magnetic-actual-residuals.md); numeric-prefix
+- [252-restore-prior-jets.py](../../scripts/252-restore-prior-jets.py) — [252-magnetic-actual-residuals.md](../../252-magnetic-actual-residuals.md); numeric-prefix
+- [253-magnetic-stable-internal-inverse.py](../../scripts/253-magnetic-stable-internal-inverse.py) — [253-magnetic-stable-internal-inverse.md](../../253-magnetic-stable-internal-inverse.md); numeric-prefix
+- [254-magnetic-characteristic-period.py](../../scripts/254-magnetic-characteristic-period.py) — [254-magnetic-characteristic-period.md](../../254-magnetic-characteristic-period.md); numeric-prefix
+- [255-magnetic-action-variation.py](../../scripts/255-magnetic-action-variation.py) — [255-magnetic-action-variation.md](../../255-magnetic-action-variation.md); numeric-prefix
+- [256-magnetic-discrete-cohomology.py](../../scripts/256-magnetic-discrete-cohomology.py) — [256-magnetic-discrete-cohomology.md](../../256-magnetic-discrete-cohomology.md); numeric-prefix
+- [257-chm-complex-separatrix.py](../../scripts/257-chm-complex-separatrix.py) — [257-magnetic-complex-separatrices.md](../../257-magnetic-complex-separatrices.md); numeric-prefix
+- [257-magnetic-complex-separatrix.py](../../scripts/257-magnetic-complex-separatrix.py) — [257-magnetic-complex-separatrices.md](../../257-magnetic-complex-separatrices.md); numeric-prefix
+- [259-magnetic-sectorial-shooting.py](../../scripts/259-magnetic-sectorial-shooting.py) — [259-magnetic-sectorial-curves.md](../../259-magnetic-sectorial-curves.md); numeric-prefix
+- [263-magnetic-borel.py](../../scripts/263-magnetic-borel.py) — [263-magnetic-gevrey-summability.md](../../263-magnetic-gevrey-summability.md); numeric-prefix
+- [263-magnetic-graph-fixed.py](../../scripts/263-magnetic-graph-fixed.py) — [263-magnetic-gevrey-summability.md](../../263-magnetic-gevrey-summability.md); numeric-prefix
+
+## Перехресні посилання
+
+
