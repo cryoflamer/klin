@@ -1,0 +1,57 @@
+{
+  "id": "CODE-029",
+  "status": "accepted finite numerical inverse; fixed cubic jet exact; infinite and physical realization open",
+  "source_revision": "2888acf2b0c026b2e6fe0658dc1f374101794c8d",
+  "format": "base64(gzip(UTF-8 JSON)); exact mpmath tuples as integer arrays",
+  "parameters": {
+    "K": "1.1813714997082354",
+    "n": [
+      17,
+      72
+    ],
+    "extra": [
+      0,
+      2
+    ],
+    "dps": 65,
+    "target_ratios": [
+      "1",
+      "1.01"
+    ],
+    "family": "q+q^2/2+u*q^4+v*q^5"
+  },
+  "dependencies": [
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-029/c29.py",
+      "blob": "6c3638148c8d51f5df3e591e206f28f54b7a2c04"
+    },
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-023/c23.py",
+      "blob": "c762a59731d25d4a9ebb9f9e1e9b1bf12de321a5"
+    },
+    {
+      "path": "research/tracks/functional-codes/checkpoints/CODE-023/state.json.gz.b64",
+      "blob": "723fb45e6bea01bf41646b40fa521d9ab0174e64"
+    },
+    {
+      "path": "research/tracks/functional-codes/checkpoints/CODE-025/rank.json",
+      "blob": "ec8a55155435f129279871fb51f0bf1be319ba01"
+    },
+    {
+      "path": "research/tracks/functional-codes/checkpoints/CODE-028/rank.json",
+      "blob": "54f467513262e148a148bf70addb453dc94560a1"
+    }
+  ],
+  "files": [
+    {
+      "path": "final.json.gz.b64",
+      "size": 4093,
+      "sha256": "20b5855e57727f666e62b7fcd31c1ecac39c7c33294e3e676c2e9f17801a5ad5",
+      "decoded_size": 8356,
+      "decoded_sha256": "a7d1c5e0021e6bbb6fb103bc9e41c58b7b0748d45d6004fa53355c16340fa985",
+      "blob": "138bca006afa574c86749609961edd0f643e077b"
+    }
+  ],
+  "restore_command": "python research/tracks/functional-codes/scripts/CODE-029/restore.py research/tracks/functional-codes/checkpoints/CODE-029",
+  "next": "After author approval, rigorous control of infinite tails and response rank, or higher fixed jet test; no automatic period increase."
+}
