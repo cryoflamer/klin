@@ -1,5 +1,7 @@
 # 253. Stable internal inversion and isolation of the boundary amplification
 
+**Normalization correction (2026-12-05, [Research 257](257-magnetic-complex-separatrices.md)).** The /8 Hamiltonian below is twice the actual scaled leading return. For application to the physical return the internal inverse bound and P coefficients must be doubled; the proof and O(D^(-1/2)) rate remain valid. The boundary amplification eta is unchanged.
+
 2026-12-05. PROVEN uniform and O(D^(-1/2)) upper bounds on the inverse of the internal bracket restricted to compatible residuals; PROVEN exponential conditioning of the full operator is isolated in a single scalar boundary projection (up to polynomial factors). VERIFIED exact tail solves reproduce all four physical residual corrections of 252. OPEN uniform control of the actual scalar projection, nonlinear convergence/divergence. Continuation 250–252; no new high-order fit, no manuscript or issue changes.
 
 ## 1. Separate the two inverse problems

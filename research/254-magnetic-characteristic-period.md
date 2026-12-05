@@ -1,5 +1,7 @@
 # 254. Characteristic period representation of the CHM compatibility functional
 
+**Normalization correction (2026-12-05, [Research 257](257-magnetic-complex-separatrices.md)).** The /8 Hamiltonian below is a model with twice the actual scaled leading vector field. The same characteristic curve has actual Hamiltonian value 1/16 and twice the time differential; normalized periods and the kernel/image criterion are unchanged.
+
 2026-12-05. PROVEN exact complex characteristic period representation of ell_D of 250, explicit normalization and its exponential asymptotic. PROVEN analytic kernel/image characterization for the internal linear bracket (using 253). VERIFIED direct complex quadrature and Gamma normalization. OPEN uniform bound on actual boundary amplification eta_D, nonlinear convergence/divergence. Continuation 250–253. No new nonlinear jet calculation, no manuscript/issue changes, priority not checked.
 
 ## 1. Characteristic curve and complex time

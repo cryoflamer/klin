@@ -1,5 +1,7 @@
 # 252. Conditioning on actual magnetic return residuals
 
+**Normalization correction (2026-12-05, [Research 257](257-magnetic-complex-separatrices.md)).** For the actual scaled magnetic return the leading Hamiltonian is divided by 2 relative to the /8 model used below. Thus the internal generators P must be doubled; the actual amplification values are 0.1343395834, 0.0988140008, 0.5697720667, 0.4406231064. The stored JSON is retained in its original normalization. The boundary code corrections, scalar projection and residuals are unchanged.
+
 2026-12-05. VERIFIED exact rational calculation of physical return residuals at degrees n=11,13,15,17 from accepted finite representatives of degrees n-2, and their inverse images under the homogeneous compatibility operator. NUMERICAL summary of exact ratios: no amplification in these four examples; actual inverse norms much smaller than worst-case norms. OPEN systematic cancellation, convergence/divergence, full new degree-17 checkpoint. Continuation 249–251. No priority claim, no manuscript/issue changes.
 
 ## Method (no high-degree fit)

@@ -1,5 +1,7 @@
 # 256. Exact transverse discrete cohomology and a divergence counterexample
 
+**Normalization correction (2026-12-05, [Research 257](257-magnetic-complex-separatrices.md)).** The /8 Hamiltonian in the model calculation below is twice the actual scaled leading magnetic return; the model identities remain valid as stated, but do not use it as the actual scaled leading Hamiltonian.
+
 2026-12-05. PROVEN exact transverse-layer solvability criterion for the magnetic return, with axis-fixing Hamiltonian generators; PROVEN explicit analytic discrete forcing with a formal but no analytic solution for the time-one map of the leading H6, even in the symmetry class of 250. VERIFIED finite symbolic identities and exact Bernoulli coefficients. OPEN whether the actual magnetic-to-CHM forcing has the exceptional compatibility required for analytic solvability; convergence/divergence of CHM conjugacy itself remains OPEN. Continuation 253–255. No manuscript, issue or accepted checkpoint changes; no priority claim.
 
 ## 1. Exact transverse equations for the physical return
