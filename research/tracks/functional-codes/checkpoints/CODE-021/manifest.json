@@ -1,0 +1,58 @@
+{
+  "id": "CODE-021",
+  "status": "candidate numerical finite contour; negative test of two predicted values for selected pair",
+  "source_revision": "df534ceadb87782328f06c23358243e1e314831a",
+  "format": "base64(gzip(original bytes)); JSON exact mpf tuples",
+  "parameters": {
+    "n": 1292,
+    "h": 305,
+    "K": "1.1813714997082354",
+    "dps": 65,
+    "extra": [
+      0,
+      2
+    ]
+  },
+  "dependencies": [
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-020/c20.py",
+      "blob": "05bafb5c31eb93386c76492166541bfcfac0dd50"
+    },
+    {
+      "path": "research/tracks/functional-codes/checkpoints/CODE-020/orbit.json",
+      "revision": "354e18faf114a669661153480768b6557c267684"
+    },
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-021/c21.py",
+      "blob": "f8c468aba2c94970adc4ad7d2e6d873449b96421"
+    }
+  ],
+  "files": [
+    {
+      "path": "scan-positive.log.gz.b64",
+      "size": 2817,
+      "sha256": "e530ffbea271ce078c234fa8e591af4eb021dca74b453bde72555dffe5c2a2e6",
+      "decoded_size": 7184,
+      "decoded_sha256": "d779811dc754937a58b3cd6077541259a9a055eb911b7e3aab3fea28810d475b",
+      "blob": "ce2d4a0344c76fea8e388907711d55e24a069642"
+    },
+    {
+      "path": "refinement.log.gz.b64",
+      "size": 1653,
+      "sha256": "623a1ab0d7017d80b0e1ddb869551999d84a74dcf64fa451bccf99a52c94f0f4",
+      "decoded_size": 2822,
+      "decoded_sha256": "547b02a7203b9c38f627db22bbdad1ba609b619ac931de4faae4b2cbffe540fb",
+      "blob": "f3f39303c9bf680404bb394fa2c35a4c72cbcda2"
+    },
+    {
+      "path": "state.json.gz.b64",
+      "size": 1553,
+      "sha256": "38b2b234b92a5cab2827b56e77b751fe8f7278d2ce3a0bafae64fe9bdfd365f4",
+      "decoded_size": 3124,
+      "decoded_sha256": "a2c4047a005b858df4649b1e0a8ea7f789505aa4030464307d01049a7695df64",
+      "blob": "4c871ba08d5ff3e0b75db4ef9986ec616c921f19"
+    }
+  ],
+  "restore_command": "python research/tracks/functional-codes/scripts/CODE-021/restore.py research/tracks/functional-codes/checkpoints/CODE-021",
+  "next": "General CHM action response; no further metallic periods until geometric correspondence justified."
+}
