@@ -1,0 +1,25 @@
+% Exact geometric comparison: golden wedge alpha=atan(sqrt(phi)), D/R=1.
+% The panel scales differ; only boundaries and circle centres are shown.
+\begin{tikzpicture}[>=Stealth,x=1cm,y=1cm]
+\begin{scope}[shift={(-3.4,0)}]
+ \pgfmathsetmacro{\alphaG}{atan(sqrt((1+sqrt(5))/2))}
+ \draw[black,line width=.85pt] ({-1.85/tan(\alphaG)},1.85)--(0,0)--({1.85/tan(\alphaG)},1.85);
+ \draw[gray,densely dashed,line width=.35pt] (0,0)--(0,1.95);
+ \node[above,font=\small\bfseries] at (0,2.32) {Золотий клин};
+ \node[below,font=\small] at (0,-.46) {$\alpha\approx64.09^\circ$};
+ \node[below] at (0,-.90) {$f(z)=z+z^2/2$};
+\end{scope}
+\begin{scope}[shift={(3.4,.94)}]
+ \draw[gray,densely dashed,line width=.35pt] (-.65,0) circle (1.3);
+ \draw[gray,densely dashed,line width=.35pt] (.65,0) circle (1.3);
+ \draw[black,line width=.85pt] (0,{1.3*sqrt(3)/2}) arc (120:240:1.3) arc (-60:60:1.3);
+ \fill (-.65,0) circle (1.2pt);\fill (.65,0) circle (1.2pt);
+ \draw[<->,thin] (-.65,0)--(.65,0) node[midway,above] {$D$};
+ \node[above,font=\small\bfseries] at (0,1.38) {Кругова лінза};
+ \node[below,font=\small] at (0,-1.40) {$D=R$};
+ \node[below] at (0,-1.84) {$f(z)=\sin z$};
+\end{scope}
+\draw[->,gray] (-3.4,-1.43)--(-1.34,-1.92);
+\draw[->,gray] (3.4,-1.43)--(1.34,-1.92);
+\node[draw=klinblue,rounded corners=2pt,inner sep=6pt,align=center] at (0,-1.92) {$k=1$\quad $1:4$};
+\end{tikzpicture}
