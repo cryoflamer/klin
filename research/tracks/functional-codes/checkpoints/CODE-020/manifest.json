@@ -1,0 +1,28 @@
+{
+  "id": "CODE-020",
+  "status": "candidate",
+  "format": "JSON exact mpmath mpf tuples (sign, mantissa integer, exponent, bitcount); Python JSON integers, not JS Number",
+  "source_revision": "46100f409c314f70dbf9bed486a7e222280c06b8",
+  "code_blob": "05bafb5c31eb93386c76492166541bfcfac0dd50",
+  "parameters": {
+    "n": 1292,
+    "h": 305,
+    "K": "1.1813714997082354",
+    "dps": 65
+  },
+  "files": [
+    {
+      "path": "orbit.json",
+      "size": 1194,
+      "sha256": "94b978fc9a6bbed883a088e1111fed61f143b2f9c91f4a81142306cda2dc1be9"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-020/c20.py",
+      "blob": "05bafb5c31eb93386c76492166541bfcfac0dd50"
+    }
+  ],
+  "restore_command": "python research/tracks/functional-codes/scripts/CODE-020/restore.py research/tracks/functional-codes/checkpoints/CODE-020/orbit.json",
+  "next": "Scan nu=1/2 on both unstable signs; preserve actual brackets before refinement."
+}
