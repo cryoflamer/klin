@@ -1,0 +1,56 @@
+ORBIT 17 2 0.5119663357275047309871819 R -0.125856420870466 mu 2.00456411402461 minphys 0.083916446366246085455
+PAIR 17 0 471 nu 2 seed [-2.168185948264671e-08, -1.7508223048026694e-08]
+ITIN 17 0 weight 0.5 labels [0, 1] changes 7 firstlast 368 400 terminal 1
+ITIN 17 0 weight 1.0 labels [0, 1] changes 5 firstlast 368 384 terminal 1
+ITIN 17 0 weight 2.0 labels [0, 1] changes 7 firstlast 368 388 terminal 1
+ITIN 17 0 weight 0.5 labels [0, 1] changes 7 firstlast 368 400 terminal 1
+ITIN 17 0 weight 1.0 labels [0, 1] changes 7 firstlast 369 400 terminal 1
+ITIN 17 0 weight 2.0 labels [0, 1] changes 7 firstlast 369 388 terminal 1
+AREA 17 0 129 1.2426724792554041e-07 margin 0.08060116417604142 det -0.9920136282509909 -0.8686008719637738 interior g changes 0 q monotone False g sign 1 qends 0.6622702739826651 0.6624417625755082
+AREA 17 0 257 1.2426724791014053e-07 margin 0.08060116417604142 det -0.9920136282509909 -0.8686008719637738 interior g changes 0 q monotone False g sign 1 qends 0.6622702739826651 0.6624417625755082
+PAIR 17 1 488 nu 2 seed [-2.2595307395755144e-08, -1.644073998817353e-08]
+ITIN 17 1 weight 0.5 labels [0, 1] changes 7 firstlast 368 400 terminal 1
+ITIN 17 1 weight 1.0 labels [0, 1] changes 5 firstlast 368 384 terminal 1
+ITIN 17 1 weight 2.0 labels [0, 1] changes 5 firstlast 368 384 terminal 1
+ITIN 17 1 weight 0.5 labels [0, 1] changes 9 firstlast 369 400 terminal 1
+ITIN 17 1 weight 1.0 labels [0, 1] changes 9 firstlast 369 401 terminal 1
+ITIN 17 1 weight 2.0 labels [0, 1] changes 9 firstlast 369 401 terminal 1
+AREA 17 1 129 3.6079217417188695e-07 margin 0.08059448347242351 det -0.968161872278897 -0.9421995369591353 interior g changes 0 q monotone False g sign 1 qends 0.6618799362595186 0.6620104136103828
+AREA 17 1 257 3.6079220379088963e-07 margin 0.08059448347242351 det -0.968161872278897 -0.9421995369591353 interior g changes 0 q monotone False g sign 1 qends 0.6618799362595186 0.6620104136103828
+PAIR 17 2 505 nu 2 seed [-2.2798390744358567e-08, -1.6173237229749185e-08]
+ITIN 17 2 weight 0.5 labels [0, 1] changes 7 firstlast 368 400 terminal 1
+ITIN 17 2 weight 1.0 labels [0, 1] changes 5 firstlast 368 384 terminal 1
+ITIN 17 2 weight 2.0 labels [0, 1] changes 5 firstlast 368 384 terminal 1
+ITIN 17 2 weight 0.5 labels [0, 1] changes 9 firstlast 369 400 terminal 1
+ITIN 17 2 weight 1.0 labels [0, 1] changes 9 firstlast 369 401 terminal 1
+ITIN 17 2 weight 2.0 labels [0, 1] changes 11 firstlast 369 401 terminal 1
+AREA 17 2 129 4.3598539342096647e-07 margin 0.08059448278805638 det -0.9619451148116359 -0.9555635982881568 interior g changes 0 q monotone False g sign 1 qends 0.6616979399004103 0.6617687951340342
+AREA 17 2 257 4.3598558405121727e-07 margin 0.08059448278805638 det -0.9619451148116359 -0.9555635982881568 interior g changes 0 q monotone False g sign 1 qends 0.6616979399004103 0.6617687951340342
+ORBIT 305 2 0.5137320835013243364868278 R -0.177268291533532 mu 2.26819371507392 minphys 0.07838918399153030658
+PAIR 305 0 6934 nu 2 seed [-2.0389470539232856e-09, -1.6694691018111828e-09]
+ITIN 305 0 weight 0.5 labels [0, 1] changes 21 firstlast 5445 5641 terminal 1
+ITIN 305 0 weight 1.0 labels [0, 1] changes 23 firstlast 5445 5644 terminal 1
+ITIN 305 0 weight 2.0 labels [0, 1] changes 25 firstlast 5443 5644 terminal 1
+ITIN 305 0 weight 0.5 labels [0, 1] changes 11 firstlast 5445 5677 terminal 1
+ITIN 305 0 weight 1.0 labels [0, 1] changes 9 firstlast 5659 5678 terminal 1
+ITIN 305 0 weight 2.0 labels [0, 1] changes 9 firstlast 5659 5678 terminal 1
+AREA 305 0 129 1.1772051676038418e-11 margin 0.07835567758197819 det -0.2239261684255938 -0.13093079992023543 interior g changes 0 q monotone False g sign 1 qends 0.668736345196842 0.6687372279045043
+AREA 305 0 257 1.1772051643930962e-11 margin 0.07835567758197819 det -0.2239261684255938 -0.13093079992023543 interior g changes 0 q monotone False g sign 1 qends 0.668736345196842 0.6687372279045043
+PAIR 305 1 7239 nu 2 seed [-2.1829749758019875e-09, -1.5015927743515947e-09]
+ITIN 305 1 weight 0.5 labels [0, 1] changes 33 firstlast 5426 5641 terminal 1
+ITIN 305 1 weight 1.0 labels [0, 1] changes 27 firstlast 5426 5627 terminal 1
+ITIN 305 1 weight 2.0 labels [0, 1] changes 27 firstlast 5426 5627 terminal 1
+ITIN 305 1 weight 0.5 labels [0, 1] changes 3 firstlast 5661 5678 terminal 1
+ITIN 305 1 weight 1.0 labels [0, 1] changes 3 firstlast 5661 5678 terminal 1
+ITIN 305 1 weight 2.0 labels [0, 1] changes 5 firstlast 5659 5682 terminal 1
+AREA 305 1 129 6.546842207997403e-11 margin 0.07835567759790096 det -0.1889920041930192 -0.17440434863489224 interior g changes 0 q monotone False g sign 1 qends 0.6687338913863017 0.6687346491137587
+AREA 305 1 257 6.546842755928113e-11 margin 0.0783556775915252 det -0.1889920041930192 -0.17440434863489224 interior g changes 0 q monotone False g sign 1 qends 0.6687338913863017 0.6687346491137587
+PAIR 305 2 7544 nu 2 seed [-2.206321288543177e-09, -1.469243932977839e-09]
+ITIN 305 2 weight 0.5 labels [0, 1] changes 27 firstlast 5409 5627 terminal 1
+ITIN 305 2 weight 1.0 labels [0, 1] changes 27 firstlast 5426 5627 terminal 1
+ITIN 305 2 weight 2.0 labels [0, 1] changes 27 firstlast 5426 5627 terminal 1
+ITIN 305 2 weight 0.5 labels [0, 1] changes 3 firstlast 5661 5678 terminal 1
+ITIN 305 2 weight 1.0 labels [0, 1] changes 1 firstlast 5678 5678 terminal 1
+ITIN 305 2 weight 2.0 labels [0, 1] changes 3 firstlast 5678 5682 terminal 1
+AREA 305 2 129 8.018229110444766e-11 margin 0.07835567763881418 det -0.18500409585186262 -0.18207611443856994 interior g changes 0 q monotone False g sign 1 qends 0.668732916618961 0.6687332836494707
+AREA 305 2 257 8.018233720126413e-11 margin 0.078355677579569 det -0.18500409585186262 -0.18207611443856994 interior g changes 0 q monotone False g sign 1 qends 0.668732916618961 0.6687332836494707
