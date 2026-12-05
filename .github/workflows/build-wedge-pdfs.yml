@@ -1,0 +1,65 @@
+name: Build gravitational wedge PDFs
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/build-wedge-pdfs.yml'
+permissions:
+  contents: write
+concurrency:
+  group: wedge-pdf-build
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+      - name: Install TeX and PDF inspection tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-pictures texlive-lang-cyrillic texlive-fonts-recommended latexmk poppler-utils
+      - name: Build and verify both manuscripts
+        shell: bash
+        run: |
+          set -euo pipefail
+          for lang in uk en; do
+            (
+              cd "papers/01-gravitational-wedge/$lang"
+              latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error main.tex
+              test -s main.pdf
+              if grep -Ei 'undefined references|undefined citations|Citation .* undefined|Reference .* undefined|Missing character:' main.log; then
+                echo "Unresolved references or missing characters in $lang"
+                exit 1
+              fi
+              if grep -E 'Warning--I didn.t find a database entry|Error--' main.blg; then
+                exit 1
+              fi
+              grep -F 'MaslovskyDissertation2015' main.bbl
+              pdfinfo main.pdf | grep -E 'Pages:|Page size:|File size:'
+              pdftotext main.pdf /tmp/wedge-$lang.txt
+              grep -i 'strukturno-slozhnykh' /tmp/wedge-$lang.txt
+              sha256sum main.pdf
+              echo "Layout warnings ($lang):"
+              grep -E 'Overfull|Underfull' main.log || true
+            )
+          done
+      - name: Commit only the compiled PDFs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin master
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f papers/01-gravitational-wedge/{uk,en}/main.pdf
+          git diff --cached --stat
+          if ! git diff --cached --quiet; then
+            git commit -m "Gravitational wedge PDFs were rebuilt" -m "Compiled source revision: $GITHUB_SHA"
+            git push origin HEAD:refs/heads/master
+          fi
