@@ -1,0 +1,50 @@
+{
+  "id": "CODE-023",
+  "status": "accepted finite numerical response; candidate infinite response",
+  "format": "base64(gzip(UTF-8 JSON mapping filenames to original UTF-8 file contents)); nested JSON stores exact mpf tuples as integer arrays",
+  "source_revision": "98e4bae34eb44ba6485a80f29a1b9367ba414a6c",
+  "parameters": {
+    "K": "1.1813714997082354",
+    "n": [
+      17,
+      72
+    ],
+    "dps": 65,
+    "extra": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "g": "q^3",
+    "finite_difference": [
+      "1e-12",
+      "1e-14"
+    ]
+  },
+  "dependencies": [
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-023/c23.py",
+      "blob": "c762a59731d25d4a9ebb9f9e1e9b1bf12de321a5"
+    },
+    {
+      "path": "research/tracks/functional-codes/scripts/CODE-023/c23fd.py",
+      "blob": "6dfd75fc276d2bf034b74b144b7975befde2ed2d"
+    },
+    {
+      "path": "research/tracks/functional-codes/notes/CODE-022-action-response-kernel.md",
+      "revision": "98e4bae34eb44ba6485a80f29a1b9367ba414a6c"
+    }
+  ],
+  "files": [
+    {
+      "path": "state.json.gz.b64",
+      "size": 4861,
+      "sha256": "4c2741c2f8c4e96c90d3c5f42c5764fc5c7a70ddc61eb99b36e444da3614654c",
+      "decoded_size": 8711,
+      "decoded_sha256": "425dfcae12cfc7fb7c3210a89ebbdf0e49850260212433618ecd53e2cd3c1d6f"
+    }
+  ],
+  "restore_command": "python research/tracks/functional-codes/scripts/CODE-023/restore.py research/tracks/functional-codes/checkpoints/CODE-023",
+  "next": "Construct one finite target (hold A17, change A72) using scale and cubic deformation; test local inverse and physical branch."
+}
