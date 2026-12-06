@@ -3,7 +3,7 @@
 Track: MAG
 Workflow: active
 Issue: #10
-Next ID: MAG-032
+Next ID: MAG-033
 Source revision: 74ff88346dd4134899d989676f0471c873344949
 
 ## Goal
@@ -25,7 +25,7 @@ Source revision: 74ff88346dd4134899d989676f0471c873344949
 Прийнятий чисельний масив 263, ревізія 74ff88346dd4134899d989676f0471c873344949. [manifest.json](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/checkpoints/263/manifest.json), [graph-128-512.b64](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/checkpoints/263/graph-128-512.b64); [263-magnetic-borel.py](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/scripts/263-magnetic-borel.py) і [263-magnetic-graph-fixed.py](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/scripts/263-magnetic-graph-fixed.py). Маніфест задає 129 signed 65-byte big-endian integers, zlib/base64, 512 fractional bits, x=t/8; не точні раціональні коефіцієнти. Відновлення з кореня: python research/scripts/263-magnetic-borel.py. #15 перевіряє наявність і Git blob, але не повторює декодування/завантаження; це окремий тест #19 до наступного дорогого етапу. Не дублювати масив.
 
 ## Next
-[#10](https://github.com/cryoflamer/klin/issues/10) — вивести рівняння для 4-борелівського образу точного графового рівняння або чотирьох компонент mod 4, перевірити на збереженій точці 263, виділити лінійний оператор та нелінійні згортки; зафіксувати контрольоване продовження або конкретну перешкоду. Не вимагати розв'язання всього CHM для закриття етапу. Наступний новий запис MAG-032 (MAG-001–031 — окрема інваріантна гілка, не виконання #10). Не починати тут науковий етап в межах #15.
+[#10](https://github.com/cryoflamer/klin/issues/10) — вивести рівняння для 4-борелівського образу точного графового рівняння або чотирьох компонент mod 4, перевірити на збереженій точці 263, виділити лінійний оператор та нелінійні згортки; зафіксувати контрольоване продовження або конкретну перешкоду. Не вимагати розв'язання всього CHM для закриття етапу. Наступний новий запис MAG-033 (MAG-001–032 — окрема інваріантна гілка, не виконання #10). Не починати тут науковий етап в межах #15.
 
 Окрема відкладена гілка [#50](https://github.com/cryoflamer/klin/issues/50): [MAG-001](notes/MAG-001-invariant-coordinate-route.md), інваріантні канонічні координати, квадратура та класифікація калібровок. Після аудиту 210,211,232,243–246 починати зі змішаного інваріанта q=vH(v,w²) та регуляризованого внутрішнього рівняння 246; не повторювати доведені радіальні й фіксовані висотні перешкоди. Не активувати автоматично; #10, прийнята чисельна точка 263 і статус #9 незмінні.
 
@@ -88,6 +88,8 @@ Source revision: 74ff88346dd4134899d989676f0471c873344949
 [MAG-030](notes/MAG-030-physical-return-and-radial-loss.md), коміт b2fba5847cedc89b551a21384b09274f3216e34a: exact axis-normalized Darboux physical log H4=−X²Y²/9,H5=0,H6=−X²Y²(X²+Y²)/108; H6 invariant under axis-pointwise canonical gauge tangent id. Centered discrete response of G_n equals brackets H4,H6 through n+4, six QQ direct tests PASS. After mandatory central projection K_D physical H6-response coefficient a_n=[6−n−2(n+6)β_n]/96, a_n/n→−1/32. Physical operator has remaining radial loss for chosen test input; NOT full coupled physical/CHM variation or divergence proof. [Скрипт](scripts/MAG-030-physical-return-response.py), executed local equivalent. Далі — coupled f/coordinate linearization, target response. #9/#10, checkpoint 263 незмінні; D30 не компенсовано.
 
 [MAG-031](notes/MAG-031-coupled-canonical-return-response.md), коміт c11c30e011d4bf592f997d3368cd5eb98b71c424: canonical target D_f=(X,f'(X)Y) has same H4,H5,H6 as MAG-030; exact differential includes varying chart. Return-only coupled previous-block lift W=K B, next Z={H6,W}−B_(n+4), symmetric even-even projection and mandatory central compensation. Exact minimax at n=12,16,24,32 reduces projected coefficient max to 0.65–1.64% of physical-only, nonzero minima; no asymptotic bound. QQ n=8..32, independent finite target variation n8 PASS. [Скрипт](scripts/MAG-031-coupled-return-response.py). Далі — fixed-offset asymptotics of coupled response and one-step lift; convergence OPEN. #9/#10, checkpoint 263 незмінні; D30 не компенсовано.
+
+[MAG-032](notes/MAG-032-coupled-asymptotic-obstruction.md), коміт 4ca2709e63403f9fc7b4c647165904f1d6b3b266: exact rational fixed-offset stencil for canonical return-only coupled response V_j; limits V_j/(n N_n)=−1/192,−1/480,−3/2240,−1/1008 at j=1..4. Physical A2/A1→1/3 differs from V2/V1→2/5. Rigorous 1/672≤liminf M_n/n≤limsup≤1/32, M_n=Θ(n) for fixed MAG-031 lifting/test input after single code optimization; not divergence proof or all gauges. 12/12 exact comparisons with direct MAG-031 n12,16,24,32 PASS. [Скрипт](scripts/MAG-032-coupled-asymptotic.py). Далі — actual one-step pair lifting/freedom, not mechanical higher jets. #9/#10, checkpoint 263 unchanged; D30 uncorrected; analytic CHM OPEN.
 
 ## Dependencies
 CODE: функціональна форма CHM, Research 03, 260; GEO: фізична геометрія; SEP: комплексна динаміка. Відкладений #9 не поновлювати автоматично. Старий осьовий odd-code obstruction 222 стосується конкретного коду, не всієї теореми 250.
