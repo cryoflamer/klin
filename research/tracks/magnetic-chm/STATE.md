@@ -3,7 +3,7 @@
 Track: MAG
 Workflow: active
 Issue: #10
-Next ID: MAG-027
+Next ID: MAG-028
 Source revision: 74ff88346dd4134899d989676f0471c873344949
 
 ## Goal
@@ -25,7 +25,7 @@ Source revision: 74ff88346dd4134899d989676f0471c873344949
 Прийнятий чисельний масив 263, ревізія 74ff88346dd4134899d989676f0471c873344949. [manifest.json](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/checkpoints/263/manifest.json), [graph-128-512.b64](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/checkpoints/263/graph-128-512.b64); [263-magnetic-borel.py](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/scripts/263-magnetic-borel.py) і [263-magnetic-graph-fixed.py](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/scripts/263-magnetic-graph-fixed.py). Маніфест задає 129 signed 65-byte big-endian integers, zlib/base64, 512 fractional bits, x=t/8; не точні раціональні коефіцієнти. Відновлення з кореня: python research/scripts/263-magnetic-borel.py. #15 перевіряє наявність і Git blob, але не повторює декодування/завантаження; це окремий тест #19 до наступного дорогого етапу. Не дублювати масив.
 
 ## Next
-[#10](https://github.com/cryoflamer/klin/issues/10) — вивести рівняння для 4-борелівського образу точного графового рівняння або чотирьох компонент mod 4, перевірити на збереженій точці 263, виділити лінійний оператор та нелінійні згортки; зафіксувати контрольоване продовження або конкретну перешкоду. Не вимагати розв'язання всього CHM для закриття етапу. Наступний новий запис MAG-027 (MAG-001–026 — окрема інваріантна гілка, не виконання #10). Не починати тут науковий етап в межах #15.
+[#10](https://github.com/cryoflamer/klin/issues/10) — вивести рівняння для 4-борелівського образу точного графового рівняння або чотирьох компонент mod 4, перевірити на збереженій точці 263, виділити лінійний оператор та нелінійні згортки; зафіксувати контрольоване продовження або конкретну перешкоду. Не вимагати розв'язання всього CHM для закриття етапу. Наступний новий запис MAG-028 (MAG-001–027 — окрема інваріантна гілка, не виконання #10). Не починати тут науковий етап в межах #15.
 
 Окрема відкладена гілка [#50](https://github.com/cryoflamer/klin/issues/50): [MAG-001](notes/MAG-001-invariant-coordinate-route.md), інваріантні канонічні координати, квадратура та класифікація калібровок. Після аудиту 210,211,232,243–246 починати зі змішаного інваріанта q=vH(v,w²) та регуляризованого внутрішнього рівняння 246; не повторювати доведені радіальні й фіксовані висотні перешкоди. Не активувати автоматично; #10, прийнята чисельна точка 263 і статус #9 незмінні.
 
@@ -78,6 +78,8 @@ Source revision: 74ff88346dd4134899d989676f0471c873344949
 [MAG-025](notes/MAG-025-two-block-control-and-offset-sensitivity.md), коміт 570953517aaaa01b96c0fb696bd7e04a68c5e1b6: точний двоблоковий min max(p28,p30) через афінність H28,30 у b24. b24*=0.0026389334267653, p28=p30=0.8816133, лише 7.19% покращення максимуму порівняно з central. Повторний QQ run, всі 12 H coefficients PASS, D28 прийнято, D30 виміряно. П'ять fixed-offset символьних sigma_(m,j), точні slopes m24 PASS; границі −25/[1728(2j+1)(2j+3)] при j=0..4, для всіх fixed j CONJECTURE. [Мінімакс](scripts/MAG-025-two-block-minimax.py), [stencil](scripts/MAG-025-offset-sensitivity.py), локальні еквіваленти виконано, wrapper/direct F^4 не запускались. Далі — загальний закон відступів/багатопараметричне керування; аналітичність OPEN. #9/#10 і checkpoint 263 незмінні.
 
 [MAG-026](notes/MAG-026-general-offset-asymptotic.md), коміт 9bbc614c359b91b79b40d807965d7b8476147cbe: symbolic QQ(j) Laurent stencil довів для кожного fixed j>=0 sigma_(m,j)/(m² N_m)→−25/[1728(2j+1)(2j+3)], V_j/m²→(31j−22)/[5184(2j+1)] у допоміжній gauge. Після центральної компенсації partial P_i/sigma_(m,0)→27/[8(2j+1)], тому нормована l1 response необмежена (гармонічний хвіст, не доказ log m rate чи розбіжності Q). П'ять full-stencil limits PASS, повторна обробка MAG-021. [Proof](scripts/MAG-026-general-offset-asymptotic.py), [норми](scripts/MAG-026-profile-norms.py), локальні еквіваленти виконано. Далі — uniform j-range та weighted norms, не висновок про збіжність. D30 не компенсовано. #9/#10 і checkpoint 263 незмінні.
+
+[MAG-027](notes/MAG-027-uniform-harmonic-tail.md), коміт a0ad49fc0f930c4b3d4bda2030332aa781899ee1: exact QQ(m,j) rational V_j, edge checks, uniform p_(m,j)=q_(m,j)[27/(8(2j+1))+O(1/m)], q=central binomial ratio <=exp(-4j²/D). Доведено ||p||1=(27/32)log m+O(1), ||p||2→1.631562, ||p||∞→9/8. 105 noncentral exact slopes PASS, numerical response norms до m=16384 (не повні джети). [Скрипт](scripts/MAG-027-uniform-offset-response.py), локальні еквіваленти виконано. Нелінійна мажоранта OPEN, l2 сам по собі не convolution algebra. D30 не компенсовано. #9/#10 і checkpoint 263 незмінні.
 
 ## Dependencies
 CODE: функціональна форма CHM, Research 03, 260; GEO: фізична геометрія; SEP: комплексна динаміка. Відкладений #9 не поновлювати автоматично. Старий осьовий odd-code obstruction 222 стосується конкретного коду, не всієї теореми 250.
