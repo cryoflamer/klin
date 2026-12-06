@@ -3,7 +3,7 @@
 Track: MAG
 Workflow: active
 Issue: #10
-Next ID: MAG-029
+Next ID: MAG-030
 Source revision: 74ff88346dd4134899d989676f0471c873344949
 
 ## Goal
@@ -25,7 +25,7 @@ Source revision: 74ff88346dd4134899d989676f0471c873344949
 Прийнятий чисельний масив 263, ревізія 74ff88346dd4134899d989676f0471c873344949. [manifest.json](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/checkpoints/263/manifest.json), [graph-128-512.b64](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/checkpoints/263/graph-128-512.b64); [263-magnetic-borel.py](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/scripts/263-magnetic-borel.py) і [263-magnetic-graph-fixed.py](https://github.com/cryoflamer/klin/blob/74ff88346dd4134899d989676f0471c873344949/research/scripts/263-magnetic-graph-fixed.py). Маніфест задає 129 signed 65-byte big-endian integers, zlib/base64, 512 fractional bits, x=t/8; не точні раціональні коефіцієнти. Відновлення з кореня: python research/scripts/263-magnetic-borel.py. #15 перевіряє наявність і Git blob, але не повторює декодування/завантаження; це окремий тест #19 до наступного дорогого етапу. Не дублювати масив.
 
 ## Next
-[#10](https://github.com/cryoflamer/klin/issues/10) — вивести рівняння для 4-борелівського образу точного графового рівняння або чотирьох компонент mod 4, перевірити на збереженій точці 263, виділити лінійний оператор та нелінійні згортки; зафіксувати контрольоване продовження або конкретну перешкоду. Не вимагати розв'язання всього CHM для закриття етапу. Наступний новий запис MAG-029 (MAG-001–028 — окрема інваріантна гілка, не виконання #10). Не починати тут науковий етап в межах #15.
+[#10](https://github.com/cryoflamer/klin/issues/10) — вивести рівняння для 4-борелівського образу точного графового рівняння або чотирьох компонент mod 4, перевірити на збереженій точці 263, виділити лінійний оператор та нелінійні згортки; зафіксувати контрольоване продовження або конкретну перешкоду. Не вимагати розв'язання всього CHM для закриття етапу. Наступний новий запис MAG-030 (MAG-001–029 — окрема інваріантна гілка, не виконання #10). Не починати тут науковий етап в межах #15.
 
 Окрема відкладена гілка [#50](https://github.com/cryoflamer/klin/issues/50): [MAG-001](notes/MAG-001-invariant-coordinate-route.md), інваріантні канонічні координати, квадратура та класифікація калібровок. Після аудиту 210,211,232,243–246 починати зі змішаного інваріанта q=vH(v,w²) та регуляризованого внутрішнього рівняння 246; не повторювати доведені радіальні й фіксовані висотні перешкоди. Не активувати автоматично; #10, прийнята чисельна точка 263 і статус #9 незмінні.
 
@@ -82,6 +82,8 @@ Source revision: 74ff88346dd4134899d989676f0471c873344949
 [MAG-027](notes/MAG-027-uniform-harmonic-tail.md), коміт a0ad49fc0f930c4b3d4bda2030332aa781899ee1: exact QQ(m,j) rational V_j, edge checks, uniform p_(m,j)=q_(m,j)[27/(8(2j+1))+O(1/m)], q=central binomial ratio <=exp(-4j²/D). Доведено ||p||1=(27/32)log m+O(1), ||p||2→1.631562, ||p||∞→9/8. 105 noncentral exact slopes PASS, numerical response norms до m=16384 (не повні джети). [Скрипт](scripts/MAG-027-uniform-offset-response.py), локальні еквіваленти виконано. Нелінійна мажоранта OPEN, l2 сам по собі не convolution algebra. D30 не компенсовано. #9/#10 і checkpoint 263 незмінні.
 
 [MAG-028](notes/MAG-028-bidisk-norm-and-homological-inverse.md), коміт 82129b516811649da8e85289b258d56a7ca371a4: повний антисиметричний нормований response на комплексному бідиску має sup-граничну норму 27π/16 через позитивне біноміальне ядро і синусний ряд. Для довільного некритичного однорідного H_D рівномірне combined inversion ||P||_*≤(2+3π)||H_D||_*/(4|κ|), хоча окрема boundary projection Θ(√D). A_r=sum r^n||F_n||_* — Banach algebra, linear inverse bounded same radius; grad inverse має sharp O(D) loss на модельному H. [Скрипт](scripts/MAG-028-bidisk-response.py), parity assertions і FFT diagnostics до m=16384 виконано локально; повних нових джетів немає. Далі — nonlinear forcing і derivative/radius-loss estimate, не доведення збіжності. #9/#10, checkpoint 263 незмінні; D30 лише виміряно.
+
+[MAG-029](notes/MAG-029-poisson-inverse-and-angular-derivative.md), коміт b314dae0fb04f7377147687e51e9b9efadf820ca: positive-kernel decomposition дає ||β||_L1<8; angular derivative ||(K H)'||_1≤9||h||_1/(2|κ|). Точна angular bracket n f'g−sfg'=n(fg)'−(s+n)fg' дає combined K{F,K H} bound O(s+n) замість O(sn), one-radius-loss; sharp linear obstruction у допустимому модельному сімействі з fixed MAG-009 inverse. 1296+63+31 exact tests PASS, [скрипт](scripts/MAG-029-poisson-inverse.py). Далі — actual nonlinear physical cancellation, не висновок про збіжність. #9/#10, checkpoint 263 незмінні, D30 не компенсовано.
 
 ## Dependencies
 CODE: функціональна форма CHM, Research 03, 260; GEO: фізична геометрія; SEP: комплексна динаміка. Відкладений #9 не поновлювати автоматично. Старий осьовий odd-code obstruction 222 стосується конкретного коду, не всієї теореми 250.
